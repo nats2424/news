@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-28T14:41:06.207Z",
+  "updatedAt": "2026-11-28T23:03:30.001Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "publishedAt": "2026-11-28T21:00:32.000Z",
+      "excerpt": "Community Wisdom 307",
+      "titleJa": "コミュニティの知恵：下位レベルでの採用から製品感覚の構築まで",
+      "summaryJa": "Lennyのニュースレター307号。採用、エンジニアとしての製品センス構築、低価格以外での成長戦略、エージェントトレースからの学習など、プロダクトマネジメントとキャリアに関する実践的な知見をコミュニティから集約。"
+    },
     {
       "category": "PdM",
       "sourceName": "Product Coalition",
@@ -140,16 +150,6 @@
       "excerpt": "Sherif Mansour on why PMs are thriving in the AI era, the artist PM advantage, and why juniors are your secret weapon now",
       "titleJa": "AI時代のプロダクトマネージャーに求められるもの",
       "summaryJa": "AI時代におけるプロダクトマネージャーの役割と成功要因について論じた記事。PMが今の時代で活躍する理由、アーティスト的思考を持つPMの強み、そしてジュニアPMが組織の重要な戦力になりうることを解説しています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
-      "publishedAt": "2026-11-21T16:49:56.000Z",
-      "excerpt": "Community Wisdom 306",
-      "titleJa": "コミュニティの知恵：複数エージェント間のコンテキストスイッチング、AI生成デザインへのフィードバック、PMが本当の業務を共有しない理由",
-      "summaryJa": "Lennyのニュースレター第306号。複数のAIエージェント間でのコンテキスト切り替え管理、AI生成デザインに対する効果的なフィードバック方法、AI生成コンテンツの自然さ向上、PMが実際の業務内容を共有しない背景など、コミュニティから寄せられた多角的な実務知見を集約した記事。"
     },
     {
       "category": "PdM",
