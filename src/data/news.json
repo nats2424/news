@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:41:28.766Z",
+  "updatedAt": "2026-11-29T23:27:03.315Z",
   "items": [
     {
       "category": "PdM",
@@ -280,16 +280,6 @@
       "excerpt": "About This Episode: Is your Playwright suite slowing you down instead of speeding you up? In this episode, Oliver Stenbom, […]",
       "titleJa": "Playwrightを大規模実行：500個のテストを数分で実行",
       "summaryJa": "テストギルドのエピソードでは、Playwright自動化スイートのパフォーマンス課題に対する解決策を紹介しています。Oliver Stenbomが、テストスイートが開発を遅延させる代わりに加速させるための最適化手法を解説します。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "The Author Pays",
-      "url": "https://qahiccupps.blogspot.com/2026/11/the-author-pays.html",
-      "publishedAt": "2026-11-08T16:50:06.000Z",
-      "excerpt": "Java was famously promoted with the idealistic Write Once Run Anywhere and simultaneously derided with the sardonic Write Once Debug Everywhere. Neither is correct, of course, but the idea that one implementation can work for all consumers continues to be attractive, and the fact that it doesn't continues to frustrate. all been there ... on both sides of the problem, sometimes as the author and, months later, confused recipient of the same miserable text. Which is where today's post comes in. Last year's Heuristics for Working Today was a presentation I gave at work listing nine practices that",
-      "titleJa": "実装者の責任～一度書いたら、どこでも動くはずなのに",
-      "summaryJa": "JavaのWrite Once Run Anywhereという理想と、実現の困難さについて論じた記事。実装者が異なるプラットフォームでの動作確認責任をどう負うべきかを、昨年の「今日の実務的ヒューリスティクス」という発表を基に、9つの実践ガイドで解説する。"
     }
   ]
 }
