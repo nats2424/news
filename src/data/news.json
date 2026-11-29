@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:03:30.001Z",
+  "updatedAt": "2026-11-29T04:23:02.408Z",
   "items": [
     {
       "category": "PdM",
@@ -80,6 +80,16 @@
       "excerpt": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on […]",
       "titleJa": "AIコーディングエージェントが書いたテスト、誰が検証する？",
       "summaryJa": "Leapworkの Donovan Brady が、AI コーディングエージェントが自動生成したテストケースの検証プロセスについて解説。自動生成されたテストの品質保証と検証責任の分担について、実践的な観点から議論しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "8 Levers of change: How to make change stick on your project",
+      "url": "https://rebelsguidetopm.com/the-8-levers-of-change/",
+      "publishedAt": "2026-11-24T15:46:31.000Z",
+      "excerpt": "In their book, Leading Successful Change: 8 Keys to Making Change Work, Gregory P. Shea and Cassie A. Solomon talk about the 8 things that you should be targeting if you want the change management effort on your project to stick. They say that if your project isn’t addressing at least 4 of these elements, then the change is doomed to fail. People will slip back into their old ways. Moving any one of these 8 Levers of Change will alter the work environment in specific ways and send a different set of cues to those who inhabit that environment,\" write Shea and Solomon. \"Change enough levers enou",
+      "titleJa": "変化を定着させる8つのレバー：プロジェクトでの変化を成功させる方法",
+      "summaryJa": "プロジェクトマネジメントの専門家が、変化管理を成功させるための8つの重要要素を紹介。これらの要素のうち最低4つに取り組まなければ変化は失敗に終わると指摘。複数のレバーを動かすことで作業環境に具体的な影響を与え、プロジェクトメンバーに適切なシグナルを送ることができます。"
     },
     {
       "category": "QA",
