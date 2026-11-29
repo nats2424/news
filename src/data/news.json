@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-11-29T04:23:02.408Z",
+  "updatedAt": "2026-11-29T14:41:28.766Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "publishedAt": "2026-11-29T13:31:32.000Z",
+      "excerpt": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "titleJa": "コーディングは解決した―その次は？",
+      "summaryJa": "2026年末時点でのソフトウェアエンジニアのキャリアと業務環境について、Simon Willertonが語る74分のポッドキャスト。AIの進展により変わるエンジニアの役割について探討しています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Coalition",
+      "title": "Meet the Product Coalition agents",
+      "url": "https://www.productcoalition.com/p/meet-the-product-coalition-agents",
+      "publishedAt": "2026-11-29T13:20:21.000Z",
+      "excerpt": "Real work, every day. A small team of AI agents helps run the publication, the podcast and the community.",
+      "titleJa": "Product Coalitionを支えるエージェントたち",
+      "summaryJa": "出版物、ポッドキャスト、コミュニティの運営を支援するAIエージェントの小さなチームが紹介されています。これらのエージェントは日々の実務を担当し、プラットフォーム全体を動かしています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Mediocre AI? Why Your Colleagues May Fall Victim to a Sampling Error",
+      "url": "https://www.scrum.org/resources/blog/mediocre-ai-why-your-colleagues-may-fall-victim-sampling-error",
+      "publishedAt": "2026-11-29T13:06:40.000Z",
+      "excerpt": "TL;DR: Your Colleague Judge It by the Free Versions Thesis: The verdict “mediocre AI” usually rests on the free versions of ChatGPT or Claude, which are deliberately limited; this article explains why, which paid plans show the current state, and how agile practitioners test AI on real work. Ask a colleague who dismisses AI as a statistical parrot with glorified autocomplete which version they tested and when; the answer is something like “the free one” and “last year, I think.” That verdict says more about the sample than about the technology, and as a practitioner with career ambitions, you ",
+      "titleJa": "平凡なAI？同僚がサンプリングバイアスの罠にはまっているかも",
+      "summaryJa": "ChatGPTやClaudeの無料版が意図的に機能制限されていることを指摘し、有料プランとの差異を説明しています。アジャイル実践者がAIを実務でテストする方法と、AIを不十分と判断する理由のサンプリング問題を解説しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Product Backlog Is Not the Plan",
+      "url": "https://www.scrum.org/resources/blog/product-backlog-not-plan",
+      "publishedAt": "2026-11-29T07:00:00.000Z",
+      "excerpt": "Image My position is that a team steering by a sequence of Sprint Goals toward a Product Goal will outperform a team that fills the Product Backlog first and derives Sprint Goals from it afterwards. Outcomes come first, and items follow, but only the ones the next outcome needs. Most Sprint Planning sessions I see run the other way. Someone opens the tool, the top fifteen items are read aloud, the Developers pull as many as fit, and then, with ten minutes left, somebody asks what the Sprint Goal is. The answer is a sentence that summarizes the items already chosen, something like \"finish the c",
+      "titleJa": "プロダクトバックログは計画ではない",
+      "summaryJa": "スプリント目標でプロダクト目標に向かうチームが、先にバックログを埋めてからスプリント目標を導き出すチームを上回るパフォーマンスを発揮することを主張しています。成果優先のアプローチの重要性を論じています。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -62,16 +102,6 @@
       "summaryJa": "2026年後半のAIベンチマーク結果。GPT-6.2の性能に失望する一方、Opus 5.5は日常的な使用に適し、Gemini 4 Neonが総合的に最高の評価を獲得。複数の大規模言語モデルを詳細に比較検証した結果が報告されている。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The loudest voice already won before you sat down.",
-      "url": "https://www.scrum.org/resources/blog/loudest-voice-already-won-you-sat-down",
-      "publishedAt": "2026-11-24T23:00:00.000Z",
-      "excerpt": "Image You know this meeting. The data is right there on the screen. Then the most senior person in the room says what they think, and the decision quietly bends to match, evidence or no evidence. Or it's the other version: someone frames the question in the first thirty seconds, a couple of people nod, and the room \"agrees,\" while three people who saw it differently decide this isn't the moment to say so. Either way, the decision got made before the truth was even in the room. Not because anyone was careless. Because most meetings converge on the loudest or most senior voice long before the re",
-      "titleJa": "最も声の大きい人が既に決めている",
-      "summaryJa": "会議では、データよりも上級者や発言力の強い人の意見が優先される傾向がある。正確な意思決定には、全員の視点が必要だが、実際には会議開始直後に方向性が決まり、異なる見方を持つ人も沈黙してしまう実態を指摘。エビデンスに基づく意思決定の重要性を強調しています。"
-    },
-    {
       "category": "QA",
       "sourceName": "TestGuild",
       "title": "Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady",
@@ -112,16 +142,6 @@
       "summaryJa": "AI製品が普及する中で、「バグ」の定義が曖昧になりつつあることを探索するポッドキャスト。Teresa TorresとPetra Willeが、AIプロダクトにおける品質保証と修正可能性の課題について議論している。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Organisation Owns the Minimum Definition of Done",
-      "url": "https://www.scrum.org/resources/blog/organisation-owns-minimum-definition-done",
-      "publishedAt": "2026-11-24T14:00:00.000Z",
-      "excerpt": "Originally published at Engineering Leadership on 21 October 2026 as The Organisation Owns the Minimum Definition of Done. The minimum Definition of Done exists to protect the business and its customers, so it belongs to the people accountable for them. Engineering informs it, and engineering should not have to set it: when it does, the business has given up a decision that is its own. Name the person who would answer to the board or the regulator if work shipped below it harmed a customer. If you cannot, nobody owns it yet. In the organisations I work with, the Definition of Done is usually l",
-      "titleJa": "DoD(完成の定義)は組織が所有すべき",
-      "summaryJa": "最小限のDefinition of Doneは、ビジネスと顧客を保護するため経営陣が所有すべきであり、エンジニアリングではなく組織全体が決定すべき規約として位置付けている。責任の明確化が重要と強調。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
@@ -150,16 +170,6 @@
       "excerpt": "Watch now (31 mins) | 🎙️ Ankit Maheshwari (CTO, Innovaccer) walks me through the OpenClaw Jarvis he runs on a Mac Mini to clear every 1% annoyance in his life",
       "titleJa": "OpenClaw Jarvisで仕事の小さなストレスを自動化する実例",
       "summaryJa": "Innovaccer CTO Ankit Maheshwari氏が、Mac MiniでOpenClaw Jarvisを運用し、日常業務の1%単位の煩わしさを自動化している実践例を紹介。31分間のポッドキャスト。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
-      "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
-      "publishedAt": "2026-11-22T13:31:53.000Z",
-      "excerpt": "Sherif Mansour on why PMs are thriving in the AI era, the artist PM advantage, and why juniors are your secret weapon now",
-      "titleJa": "AI時代のプロダクトマネージャーに求められるもの",
-      "summaryJa": "AI時代におけるプロダクトマネージャーの役割と成功要因について論じた記事。PMが今の時代で活躍する理由、アーティスト的思考を持つPMの強み、そしてジュニアPMが組織の重要な戦力になりうることを解説しています。"
     },
     {
       "category": "PdM",
