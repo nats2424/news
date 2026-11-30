@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-11-30T04:54:39.906Z",
+  "updatedAt": "2026-11-30T17:40:07.836Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "publishedAt": "2026-11-30T16:02:00.000Z",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "titleJa": "🎙️ How I AI:2026年後期モデルベンチと実践的なAIビデオワークフロー5選",
+      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズ。最新のAIモデルベンチマークと、実務で活用できるAIビデオ制作ワークフロー5つを紹介する週刊リスニングコンテンツです。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+      "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+      "publishedAt": "2026-11-30T14:00:00.000Z",
+      "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
+      "titleJa": "第12・13章:ディスカバリーサイクルの管理と成果の見える化",
+      "summaryJa": "『Continuous Discovery Habits』出版5周年を記念して、毎月章ごとの詳細ガイドを公開。今月は第12・13章で、重要概念の解説、関連動画、ディスカバリーサイクルの実践的な管理方法と、取り組みの可視化について学びます。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "publishedAt": "2026-11-30T13:04:13.000Z",
+      "excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
+      "titleJa": "私のAIビデオスタック:Gemini 4 NeonとClaude Opus 5.5を活用した5つのワークフロー",
+      "summaryJa": "Claude、Gemini 4 Neon、Suno、HyperFramesを組み合わせて、録音をショート動画に、変更ログをポップパンク風プロダクト動画に、ブログ投稿をアニメーション化されたポッドキャストに変換する5つの実践的なAIビデオ制作ワークフローを解説します。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "AI has not killed Scrum (Read this before)",
+      "url": "https://www.scrum.org/resources/blog/ai-has-not-killed-scrum-read",
+      "publishedAt": "2026-11-30T09:52:27.000Z",
+      "excerpt": "Every few weeks someone announces that AI has killed Scrum. If Scrum were a way of handing out tasks in two-week Sprints, they would be right: boards, Kanban and agents already coordinate tasks faster. But Scrum was never that. It was born to deal with complex work, it has changed with every wave of software and, with AI, it makes more sense than before. Not the mechanical Scrum, though, but one that steers the work towards outcomes. Scrum is built around goals, not tasks In 1986, Hirotaka Takeuchi and Ikujiro Nonaka described in Harvard Business Review how companies such as Honda and Canon de",
+      "titleJa": "AIはScrum を殺していない(その前に読むべき理由)",
+      "summaryJa": "AIの登場によってScrum は不要になったという声が多いが、実際にはScrum は複雑な仕事を扱うために生まれた手法であり、AI時代こそその価値が増す。タスク中心から成果中心へシフトした、現代的なScrum の本質と役割を解説します。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "La IA no ha matado Scrum (lee esto antes)",
+      "url": "https://www.scrum.org/resources/blog/la-ia-no-ha-matado-scrum-lee-esto-antes",
+      "publishedAt": "2026-11-30T09:32:42.000Z",
+      "excerpt": "Cada pocas semanas alguien anuncia que la IA ha matado a Scrum. Si Scrum fuera una forma de repartir tareas en Sprints de dos semanas, tendría razón: para coordinar tareas ya hay tableros, Kanban y agentes que lo hacen más rápido. Pero Scrum nunca fue eso. Nació para trabajar en lo complejo, ha cambiado con cada ola del software y, con la IA, tiene más sentido que antes. Eso sí: no el Scrum mecánico, sino uno que dirige el trabajo hacia resultados. Scrum está pensado para metas, no para tareas En 1986, Hirotaka Takeuchi e Ikujiro Nonaka describieron en Harvard Business Review cómo desarrollaba",
+      "titleJa": "AIはScrum を殺していない(これを読んでから判断しよう)",
+      "summaryJa": "AIの登場によってScrum が廃れたという議論が絶えないが、Scrum の本質はタスク管理ではなく複雑な仕事への対応にある。AI時代だからこそ、タスク中心から成果志向へのシフトを伴った現代的なScrum の価値がより重要になります。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -72,26 +122,6 @@
       "summaryJa": "ほとんどのチームはリリース日を把握していますが、ユーザーが実際に利益を得たかどうかを確認する日付を設定していません。Scrum Guideでは価値と成果の実現を重視していますが、実務ではリリースで完了と見なされることが多いです。真の価値実現はユーザーの手に渡った後に始まることを、チームが認識する必要があります。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Planning Poker",
-      "url": "https://www.scrum.org/resources/blog/planning-poker",
-      "publishedAt": "2026-11-26T09:30:02.000Z",
-      "excerpt": "Image One of the practical activities that Scrum Teams do is Estimation, which helps the team pick an appropriate amount of work for the Sprint based on their real capacity. One of the widely used estimation techniques is Planning Poker. Let’s see how to play Planning Poker. Planning Poker When we estimate, we need to use some units for estimation. Here, units like Story Points, T-shirt Size, and Fruit Size come to life. So, you use Planning Poker to do estimation, and results will be based on one of those relative units. First of all, you need a deck of cards. The most famous deck of cards ha",
-      "titleJa": "プランニングポーカー",
-      "summaryJa": "Scrumチームが実施する見積もり活動の中で、プランニングポーカーは widely に使用されている手法です。ストーリーポイント、Tシャツサイズ、フルーツサイズなどの相対的な単位を用いてスプリントの適切な作業量を見積もるためにカードを使用します。チーム全体で合意可能な見積もり結果を得ることが目的です。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "What Do You Want to Learn in 2027?",
-      "url": "https://www.scrum.org/resources/blog/what-do-you-want-learn-2027",
-      "publishedAt": "2026-11-25T15:42:39.000Z",
-      "excerpt": "A lot of what agile practitioners learned about AI in 2026 seems to have arrived by accident: a tool a colleague started using, a model release that changed how the team works, or a manager who suddenly wanted \"an AI strategy\" by Friday. For 2027, I would rather plan my courses, workshops, and free material around what you need at work than around whatever made the headlines. So, I put together six questions that take about 2 minutes. They ask about your role, where your organization stands with AI, what you want to improve, and how you prefer to learn. Your answers stay anonymous, and I plan ",
-      "titleJa": "2027年に学ぶべきことは何か：AIスキル学習の実践的ニーズ調査",
-      "summaryJa": "アジャイルプラクティショナーがAIについて学んだことの多くが2026年に偶然的に導入された経験から、2027年は意図的かつ体系的な学習計画を立案すべきと提唱。組織のAIスタンス、改善課題、学習方法の選好などを把握する6つの質問を提示し、実務レベルのニーズに基づいた教育プログラム開発を促進している。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
@@ -142,16 +172,6 @@
       "summaryJa": "AI製品が普及する中で、「バグ」の定義が曖昧になりつつあることを探索するポッドキャスト。Teresa TorresとPetra Willeが、AIプロダクトにおける品質保証と修正可能性の課題について議論している。"
     },
     {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
-      "publishedAt": "2026-11-23T16:01:48.000Z",
-      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "titleJa": "How I AI: 経営層向けOpenClaw - 1%の煩雑さを自動化",
-      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズ。AIツール「OpenClaw」を活用して、日々の小さな煩わしさを自動化する方法について紹介するポッドキャストエピソード。"
-    },
-    {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
       "title": "ROM estimates: Example and calculator",
@@ -160,16 +180,6 @@
       "excerpt": "What is a ROM estimate? A rough order of magnitude estimate is used to give you a very high level view of potential project costs. Ideally, you’d be able to provide a definitive estimate, carefully created from loads of input from subject matter experts and plenty of research on past projects and their budgets. But in reality, we rarely have the time or luxury of being able to provide that level of estimate at the earliest stage of project. A ROM estimate is useful when you need to make a decision before you have enough information for a detailed estimate. It gives you an early indication of l",
       "titleJa": "ROM見積もり: 事例と計算ツール",
       "summaryJa": "プロジェクトの初期段階で用いるざっくり見積もり(ROM見積もり)の目的と活用方法を解説。詳細情報が不足している状況での意思決定を支援する見積もり手法を紹介。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
-      "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
-      "publishedAt": "2026-11-23T13:04:43.000Z",
-      "excerpt": "Watch now (31 mins) | 🎙️ Ankit Maheshwari (CTO, Innovaccer) walks me through the OpenClaw Jarvis he runs on a Mac Mini to clear every 1% annoyance in his life",
-      "titleJa": "OpenClaw Jarvisで仕事の小さなストレスを自動化する実例",
-      "summaryJa": "Innovaccer CTO Ankit Maheshwari氏が、Mac MiniでOpenClaw Jarvisを運用し、日常業務の1%単位の煩わしさを自動化している実践例を紹介。31分間のポッドキャスト。"
     },
     {
       "category": "PdM",
@@ -230,16 +240,6 @@
       "excerpt": "About This Episode: What’s new with Playwright MCP? Can you trust tests that AI keeps rewriting? Have you seen the […]",
       "titleJa": "信頼できないAIテスト？不安定なエージェント、Playwright MCP、Google EGM TGNS",
       "summaryJa": "Playwright MCPの最新動向と、AIが継続的に書き直すテストの信頼性について議論。フレーキーなエージェントの問題とAIテスト自動化の課題を探ります。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "Ch. 11: Measuring Impact",
-      "url": "https://www.producttalk.org/ch-11-measuring-impact/",
-      "publishedAt": "2026-11-16T14:00:00.000Z",
-      "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
-      "titleJa": "第11章：インパクトの測定",
-      "summaryJa": "「Continuous Discovery Habits」の5周年を記念した読書ガイド。毎月各章の深掘り解説、重要概念の紹介、動画コンテンツを通じて、プロダクト開発における継続的な発見と測定について学べる企画。"
     },
     {
       "category": "QA",
