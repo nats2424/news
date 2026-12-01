@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:40:07.836Z",
+  "updatedAt": "2026-12-01T08:01:44.563Z",
   "items": [
     {
       "category": "PdM",
@@ -30,6 +30,16 @@
       "excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
       "titleJa": "私のAIビデオスタック:Gemini 4 NeonとClaude Opus 5.5を活用した5つのワークフロー",
       "summaryJa": "Claude、Gemini 4 Neon、Suno、HyperFramesを組み合わせて、録音をショート動画に、変更ログをポップパンク風プロダクト動画に、ブログ投稿をアニメーション化されたポッドキャストに変換する5つの実践的なAIビデオ制作ワークフローを解説します。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "8 années en tant que PST",
+      "url": "https://www.scrum.org/resources/blog/8-annees-en-tant-que-pst",
+      "publishedAt": "2026-11-30T13:01:01.000Z",
+      "excerpt": "Image 8 années en tant que Professional Scrum Trainer en 8 leçons Voilà, nous y sommes ! Aujourd'hui est mon dernier jour en tant que Professional Scrum Trainer (PST) chez Scrum.org, après 8 années au sein de cette belle communauté. 8 années durant lesquelles j'ai eu la chance de former plusieurs centaines de personnes, d'accompagner de nombreuses organisations dans leurs transformations, de rencontrer des personnes passionnantes, d'expérimenter et d'évoluer dans des rôles de Scrum Master, Coach Agile & Produit, Practice Lead, Lead Product Manager... Pour ce dernier article en tant que PST, je",
+      "titleJa": "Professional Scrum Trainer 8年間の経験から学んだこと",
+      "summaryJa": "Scrum.orgのProfessional Scrum Trainer(PST)として8年間の活動を終える著者が、その経験を8つの教訓にまとめた記事。数百人の研修、組織のアジャイル変革支援、Scrum Master・Coach・Product Manager等の多様なロールでの経験を通じて得た知見を共有しています。"
     },
     {
       "category": "PjM",
@@ -110,16 +120,6 @@
       "excerpt": "Benzinga's newsroom needed financial datasets before those datasets became products customers could buy separately.",
       "titleJa": "独自データを製品化する：Benzinga APIビジネスの教訓",
       "summaryJa": "Benzingaの事例から、企業が保有する専有データをビジネス機会に転換するプロセスを学ぶ。ニュースルーム向けの財務データセットが、やがて独立した顧客向け製品として展開されるまでの戦略と実装について、プロダクト開発の視点から解説されている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Released isn't Realized",
-      "url": "https://www.scrum.org/resources/blog/released-isnt-realized",
-      "publishedAt": "2026-11-26T23:00:00.000Z",
-      "excerpt": "Most teams have a pretty good view on their next release date. Almost no team has a date to check whether users got the benefit. From the Scrum Guide: \"Each element of the framework serves a specific purpose that is essential to the overall value and results realized with Scrum.\" The Cambridge Dictionary defines realize as \"to achieve things you hope for or plan for.\" Hold that against how teams usually count. They plan an item, build it, release it and call it done. A release puts something in the hands of users, and that's where realizing value and results can start. Value is realized when t",
-      "titleJa": "リリースと価値実現は別物",
-      "summaryJa": "ほとんどのチームはリリース日を把握していますが、ユーザーが実際に利益を得たかどうかを確認する日付を設定していません。Scrum Guideでは価値と成果の実現を重視していますが、実務ではリリースで完了と見なされることが多いです。真の価値実現はユーザーの手に渡った後に始まることを、チームが認識する必要があります。"
     },
     {
       "category": "PdM",
