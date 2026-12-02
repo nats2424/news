@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-01T08:01:44.563Z",
+  "updatedAt": "2026-12-02T09:40:42.082Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Zip It! Part vs Whole",
+      "url": "https://qahiccupps.blogspot.com/2026/12/zip-it-part-vs-whole.html",
+      "publishedAt": "2026-12-02T06:33:45.000Z",
+      "excerpt": "completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Create a diagram showing at least four different uses of zippers, and the demands each use places on them. Step back and reflect on the perspective shift and what else could be added to the mo",
+      "titleJa": "ファスナーを分解する：部分と全体",
+      "summaryJa": "システム思考の実践練習として、ファスナーの複数の用途と各用途での要件を図解する課題。異なる視点の転換と関連する要素の追加を検討することで、全体的な理解を深めます。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "One team went from months to two weeks. It started with the leader.",
+      "url": "https://www.scrum.org/resources/blog/one-team-went-months-two-weeks-it-started-leader",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "excerpt": "Image Strobbo was doing everything right on paper. The events, the roles, the words. And getting very little back. Planning ate a full day while people zoned out. One person prepared and answered everything. Reviews had no real audience, so they collapsed into technical detail. When something broke in production, nobody felt like it was theirs to fix. A year later, go-to-market time was down, the teams owned their own deployments, and the mood in the building had gone from pressure to pride. A new team folded in from the parent group went from that group's typical several-month delivery cycle ",
+      "titleJa": "リーダーシップ次第で数ヶ月が2週間に短縮",
+      "summaryJa": "計画から本番リリースまでのサイクルを大幅に短縮したチーム変革の事例。リーダーの関わり方が、チームの所有意識と実行スピードにいかに影響するかを示します。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
+      "url": "https://testguild.com/podcast/a614-imran/",
+      "publishedAt": "2026-12-01T15:07:15.000Z",
+      "excerpt": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
+      "titleJa": "AIテスト、一度のパスで十分ではない理由",
+      "summaryJa": "AIはすでに本番環境で広く使われているが、適切なテストが行われているのか。本エピソードではAIシステムのテストの課題と実践的なアプローチについて、Imran Aliをゲストに議論します。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "Be brief. Be brilliant. Be gone.",
+      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "publishedAt": "2026-12-01T14:03:50.000Z",
+      "excerpt": "How to communicate effectively to executives in high-stakes situations",
+      "titleJa": "簡潔に。鮮烈に。去りよ。",
+      "summaryJa": "高リスク状況下での経営幹部への効果的なコミュニケーション方法について解説。限られた時間での説得力あるメッセージの伝え方を学びます。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "excerpt": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity. Recorded at the tail end of annual planning season, this episode has Petra Wille and Teresa Torres comparing notes on what they saw",
+      "titleJa": "クラリティ：Podcastで学ぶプロダクト戦略",
+      "summaryJa": "急速な変化の中でリーダーがチームに提供すべき最も重要なもの、それが「明確さ」。Teresa TorresとPetra Willeが年間計画シーズンの経験をもとに、効果的なリーダーシップについて対談します。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Definition of Done is a Commitment to Quality",
+      "url": "https://www.scrum.org/resources/blog/definition-done-commitment-quality",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "excerpt": "Originally published at Engineering Leadership on 28 July 2025 as The Definition of Done is a Commitment to Quality. Every Scrum Team must explicitly define what “Done” means. Without it, you are not doing Scrum. Let’s be clear: if your product increment cannot be shipped, tested, and validated at least every 30 days, you’re missing the point. Scrum is a social technology for adaptive solutions, and the Definition of Done (DoD) is the core commitment to quality that enables reliable, transparent, and releasable increments. How Does the Agile Manifesto Relate? While the Definition of Done is sp",
+      "titleJa": "完了の定義は品質へのコミットメント",
+      "summaryJa": "Scrumチームの必須要素である「完了の定義（DoD）」について解説。30日以内にリリース可能な製品インクリメント実現のための品質基準とその重要性を論じます。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Zip It! A System Seeing Adventure",
+      "url": "https://qahiccupps.blogspot.com/2026/12/zip-it-system-seeing-adventure.html",
+      "publishedAt": "2026-12-01T13:03:25.000Z",
+      "excerpt": "completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Day 1 Use sketches and words to explain how a zipper works. Note questions along the way, then reflect and think about how we perceive and understand the world. Reflect also on using sketches ",
+      "titleJa": "ファスナーで学ぶシステム思考",
+      "summaryJa": "Ruth Malanの「Advent of System Seeing」の実践練習。スケッチと言葉を使ってファスナーの仕組みを説明し、世界の知覚と理解方法を深く考察する基礎的な学習課題です。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Issue #4 - Scrum Team Magazine - December 2026",
+      "url": "https://www.scrum.org/resources/blog/issue-4-scrum-team-magazine-december-2026",
+      "publishedAt": "2026-12-01T09:34:17.000Z",
+      "excerpt": "Image Click here to read and download the magazine. The first high-quality magazine for the Scrum world is now live. This is the fourth issue, December 2026. WHY SCRUM TEAM MAGAZINE? Many sectors like jewellery, watches, decoration, film, and fashion already have their own exquisite, luxurious, high-quality publications, yet the Scrum community has no such equivalent. To address this, I have decided to create a publication that not only meets but exceeds the expectations of Scrum professionals. Something that significantly raises the bar. My goal is to produce a magazine that serves those who ",
+      "titleJa": "Scrum Team Magazine 第4号（2026年12月号）",
+      "summaryJa": "Scrum業界初の高品質フル・カラー月刊誌の第4号。Scrumプロフェッショナル向けに業界水準を高めることを目指した、新しい出版物の紹介です。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -44,22 +124,12 @@
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
-      "title": "AI has not killed Scrum (Read this before)",
-      "url": "https://www.scrum.org/resources/blog/ai-has-not-killed-scrum-read",
+      "title": "AI Has Not Killed Scrum. Here Is Why.",
+      "url": "https://www.scrum.org/resources/blog/ai-has-not-killed-scrum-here-why",
       "publishedAt": "2026-11-30T09:52:27.000Z",
       "excerpt": "Every few weeks someone announces that AI has killed Scrum. If Scrum were a way of handing out tasks in two-week Sprints, they would be right: boards, Kanban and agents already coordinate tasks faster. But Scrum was never that. It was born to deal with complex work, it has changed with every wave of software and, with AI, it makes more sense than before. Not the mechanical Scrum, though, but one that steers the work towards outcomes. Scrum is built around goals, not tasks In 1986, Hirotaka Takeuchi and Ikujiro Nonaka described in Harvard Business Review how companies such as Honda and Canon de",
-      "titleJa": "AIはScrum を殺していない(その前に読むべき理由)",
-      "summaryJa": "AIの登場によってScrum は不要になったという声が多いが、実際にはScrum は複雑な仕事を扱うために生まれた手法であり、AI時代こそその価値が増す。タスク中心から成果中心へシフトした、現代的なScrum の本質と役割を解説します。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "La IA no ha matado Scrum (lee esto antes)",
-      "url": "https://www.scrum.org/resources/blog/la-ia-no-ha-matado-scrum-lee-esto-antes",
-      "publishedAt": "2026-11-30T09:32:42.000Z",
-      "excerpt": "Cada pocas semanas alguien anuncia que la IA ha matado a Scrum. Si Scrum fuera una forma de repartir tareas en Sprints de dos semanas, tendría razón: para coordinar tareas ya hay tableros, Kanban y agentes que lo hacen más rápido. Pero Scrum nunca fue eso. Nació para trabajar en lo complejo, ha cambiado con cada ola del software y, con la IA, tiene más sentido que antes. Eso sí: no el Scrum mecánico, sino uno que dirige el trabajo hacia resultados. Scrum está pensado para metas, no para tareas En 1986, Hirotaka Takeuchi e Ikujiro Nonaka describieron en Harvard Business Review cómo desarrollaba",
-      "titleJa": "AIはScrum を殺していない(これを読んでから判断しよう)",
-      "summaryJa": "AIの登場によってScrum が廃れたという議論が絶えないが、Scrum の本質はタスク管理ではなく複雑な仕事への対応にある。AI時代だからこそ、タスク中心から成果志向へのシフトを伴った現代的なScrum の価値がより重要になります。"
+      "titleJa": "AIはScrumを殺していない。その理由",
+      "summaryJa": "AIの登場によってScrum不要論が浮上するが、Scrumは複雑な仕事に対応するために設計されており、AIとの組み合わせでさらに有効性が高まる。タスク管理ではなく成果志向のScrumの本質を解説します。"
     },
     {
       "category": "PdM",
@@ -82,26 +152,6 @@
       "summaryJa": "出版物、ポッドキャスト、コミュニティの運営を支援するAIエージェントの小さなチームが紹介されています。これらのエージェントは日々の実務を担当し、プラットフォーム全体を動かしています。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Mediocre AI? Why Your Colleagues May Fall Victim to a Sampling Error",
-      "url": "https://www.scrum.org/resources/blog/mediocre-ai-why-your-colleagues-may-fall-victim-sampling-error",
-      "publishedAt": "2026-11-29T13:06:40.000Z",
-      "excerpt": "TL;DR: Your Colleague Judge It by the Free Versions Thesis: The verdict “mediocre AI” usually rests on the free versions of ChatGPT or Claude, which are deliberately limited; this article explains why, which paid plans show the current state, and how agile practitioners test AI on real work. Ask a colleague who dismisses AI as a statistical parrot with glorified autocomplete which version they tested and when; the answer is something like “the free one” and “last year, I think.” That verdict says more about the sample than about the technology, and as a practitioner with career ambitions, you ",
-      "titleJa": "平凡なAI？同僚がサンプリングバイアスの罠にはまっているかも",
-      "summaryJa": "ChatGPTやClaudeの無料版が意図的に機能制限されていることを指摘し、有料プランとの差異を説明しています。アジャイル実践者がAIを実務でテストする方法と、AIを不十分と判断する理由のサンプリング問題を解説しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Product Backlog Is Not the Plan",
-      "url": "https://www.scrum.org/resources/blog/product-backlog-not-plan",
-      "publishedAt": "2026-11-29T07:00:00.000Z",
-      "excerpt": "Image My position is that a team steering by a sequence of Sprint Goals toward a Product Goal will outperform a team that fills the Product Backlog first and derives Sprint Goals from it afterwards. Outcomes come first, and items follow, but only the ones the next outcome needs. Most Sprint Planning sessions I see run the other way. Someone opens the tool, the top fifteen items are read aloud, the Developers pull as many as fit, and then, with ten minutes left, somebody asks what the Sprint Goal is. The answer is a sentence that summarizes the items already chosen, something like \"finish the c",
-      "titleJa": "プロダクトバックログは計画ではない",
-      "summaryJa": "スプリント目標でプロダクト目標に向かうチームが、先にバックログを埋めてからスプリント目標を導き出すチームを上回るパフォーマンスを発揮することを主張しています。成果優先のアプローチの重要性を論じています。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
@@ -120,16 +170,6 @@
       "excerpt": "Benzinga's newsroom needed financial datasets before those datasets became products customers could buy separately.",
       "titleJa": "独自データを製品化する：Benzinga APIビジネスの教訓",
       "summaryJa": "Benzingaの事例から、企業が保有する専有データをビジネス機会に転換するプロセスを学ぶ。ニュースルーム向けの財務データセットが、やがて独立した顧客向け製品として展開されるまでの戦略と実装について、プロダクト開発の視点から解説されている。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
-      "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
-      "publishedAt": "2026-11-25T13:04:21.000Z",
-      "excerpt": "Watch now (32 mins) | 🎙️ My late-2026 How I AI bench: GPT-6.2 disappointed me, Opus 5.5 is my least annoying daily driver, and Gemini 4 Neon is now my top pick",
-      "titleJa": "Gemini 4 NeonがGPT-6.2とClaudeを上回る：25タスクAIベンチマーク結果",
-      "summaryJa": "2026年後半のAIベンチマーク結果。GPT-6.2の性能に失望する一方、Opus 5.5は日常的な使用に適し、Gemini 4 Neonが総合的に最高の評価を獲得。複数の大規模言語モデルを詳細に比較検証した結果が報告されている。"
     },
     {
       "category": "QA",
@@ -222,16 +262,6 @@
       "summaryJa": "Robot Frameworkは医療機器からローコード自動化ツール、モニタリングシステム、組込みシステムまで幅広いテスト対象に対応できる柔軟性を持つテスト自動化フレームワークです。その汎用性と拡張性が、多様な分野でのテスト自動化を可能にしています。"
     },
     {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "The Sharing Gap - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/the-sharing-gap-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "publishedAt": "2026-11-17T14:00:00.000Z",
-      "excerpt": "Listen to this episode on: Spotify | Apple Podcasts Why has everyone stopped sharing their real product work — and what do we lose when the field goes quiet? Petra Wille and Teresa Torres return to the never-ending social-media question, this time from a trend angle: the genuinely useful",
-      "titleJa": "プロダクト情報共有の断絶——Teresa Torres & Petra Willeが語る業界の変化",
-      "summaryJa": "プロダクト開発の実務情報がソーシャルメディアで共有されなくなった現象と、その影響について、業界の第一人者2名が考察するポッドキャストエピソード。有用な知見の流通が減少する中で、プロダクト業界が失うものについて掘り下げる。"
-    },
-    {
       "category": "QA",
       "sourceName": "TestGuild",
       "title": "AI Tests You Can’t Trust? Flaky Agents, Playwright MCP, Google EGM TGNS",
@@ -270,16 +300,6 @@
       "excerpt": "What did I do? why me? kind of a way. I'm good at my job and was valuable to the company and I understand that the business will always do what it believes benefits the business. But if there's no soul-searching right now, there is sadness, just as there was in previous rounds of downsizing at the company. Then, I was sad for those who were let go but this time I find that I'm feeling all the feelings for the people I've left behind. What did I do? what have I accomplished? What brought me pleasure? What did I learn? Perhaps the answers will influence where I go next, or perhaps it'll just be ",
       "titleJa": "私は何をしたのか？",
       "summaryJa": "リストラの対象になった著者の内省的なエッセイ。自分の仕事ぶりと貢献への疑問、そして取り残された同僚への共感と複雑な感情について述べています。今後の方向性を決める上で、これらの問い自体が重要な意味を持つかもしれないという考察。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "Playwright at Scale: Run 500 Tests in Minutes with Oliver Stenbom",
-      "url": "https://testguild.com/podcast/a611-oliver/",
-      "publishedAt": "2026-11-10T21:28:15.000Z",
-      "excerpt": "About This Episode: Is your Playwright suite slowing you down instead of speeding you up? In this episode, Oliver Stenbom, […]",
-      "titleJa": "Playwrightを大規模実行：500個のテストを数分で実行",
-      "summaryJa": "テストギルドのエピソードでは、Playwright自動化スイートのパフォーマンス課題に対する解決策を紹介しています。Oliver Stenbomが、テストスイートが開発を遅延させる代わりに加速させるための最適化手法を解説します。"
     }
   ]
 }
