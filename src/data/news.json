@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-02T09:40:42.082Z",
+  "updatedAt": "2026-12-03T14:02:15.895Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Mittelmäßige KI? Warum Ihre Kollegen einem Stichprobenfehler aufsitzen 🇩🇪",
+      "url": "https://www.scrum.org/resources/blog/mittelmassige-ki-warum-ihre-kollegen-einem-stichprobenfehler-aufsitzen",
+      "publishedAt": "2026-12-03T08:34:20.000Z",
+      "excerpt": "In Kürze: Ihre Kollegen beurteilen KI anhand der Gratisversionen These: Das Urteil „mittelmäßige KI“ beruht meist auf den Gratisversionen von ChatGPT oder Claude, die bewusst eingeschränkt sind. Dieser Artikel erklärt, warum dies der Fall ist, welche bezahlten Tarife den aktuellen Stand zeigen und wie agile Praktiker KI an echter Arbeit testen können. Fragen Sie einen Kollegen, der KI als stochastischen Papagei oder als bessere Autovervollständigung abtut, welche Version er getestet hat und wann. Die Antworten lauten meist „die kostenlose Version“ und „letztes Jahr, glaube ich“. Dieses Urteil ",
+      "titleJa": "無料版AIの落とし穴：サンプリングエラーに陥る同僚たち",
+      "summaryJa": "無料版ChatGPTやClaudeの利用に基づいた「AI評価は中程度」という判断の問題を指摘。有料プランが実際の最新性能を示す点を解説し、アジャイル実践者が実務でAIを適切にテストする方法を提案しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "May the Force Field be with You",
+      "url": "https://qahiccupps.blogspot.com/2026/12/may-force-field-be-with-you.html",
+      "publishedAt": "2026-12-03T06:56:14.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Day 3 Use force field analysis to identify forces for (driving, facilitating, motivating) and against (impeding, restraining, demotivating) a situation. Choose your own, or",
+      "titleJa": "フォースフィールド分析でシステム思考を磨く",
+      "summaryJa": "システム思考の実践的な学習に取り組む記事。フォースフィールド分析を使用して、ある状況を推進する力と阻害する力を識別し、視覚化するアプローチを紹介。限定された時間内での演習を通じてスキル習得を目指す取り組みが描かれています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Wenn das Projekt-Tetris nicht mehr aufgeht",
+      "url": "https://www.scrum.org/resources/blog/wenn-das-projekt-tetris-nicht-mehr-aufgeht",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "excerpt": "Serie Produktorganisation, Teil 1: Überblick Viele Organisationen verteilen ihre Mitarbeitenden auf Projekte und sind dabei zunehmend überfordert durch die hohe Geschwindigkeit technologischer Entwicklungen. Diese Serie zeigt eine Alternative auf: Die Produktorganisation. Dieser erste Teil gibt den Überblick über fünf Dimensionen und zeigt damit den Unterschied zwischen Projektorganisation und Produktorganisation. Projekt-Tetris Viele Organisationen, die ich begleite, spielen Tetris. Irgendwo sitzt jemand, der all die laufenden Projekte auflistet. Diese Person zerbricht sich den Kopf darüber, ",
+      "titleJa": "プロジェクト型組織の限界と製品型組織への転換",
+      "summaryJa": "多くの組織が複数プロジェクト間で人員配置する「プロジェクト・テトリス」に直面している課題を提示。シリーズ第1部として、プロジェクト組織と製品組織の違いを5つの視点から解説し、スケーラブルな組織構造への転換の必要性を論じています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Coalition",
+      "title": "When Shipping Stopped Meaning Launching",
+      "url": "https://www.productcoalition.com/p/when-shipping-stopped-meaning-launching",
+      "publishedAt": "2026-12-02T10:10:35.000Z",
+      "excerpt": "From launch announcements to selective exposure, the release decision still needs an owner.",
+      "titleJa": "リリース定義の曖昧化とリリース判断の責任所在",
+      "summaryJa": "「シップ」の意味が変化し、単なるローンチから選別的な露出へシフトしている現状を分析。リリース判断に対して明確なオーナーシップを持つ必要性を提唱しており、プロダクト組織における重要な意思決定プロセスについて論じています。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -110,26 +150,6 @@
       "excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
       "titleJa": "私のAIビデオスタック:Gemini 4 NeonとClaude Opus 5.5を活用した5つのワークフロー",
       "summaryJa": "Claude、Gemini 4 Neon、Suno、HyperFramesを組み合わせて、録音をショート動画に、変更ログをポップパンク風プロダクト動画に、ブログ投稿をアニメーション化されたポッドキャストに変換する5つの実践的なAIビデオ制作ワークフローを解説します。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "8 années en tant que PST",
-      "url": "https://www.scrum.org/resources/blog/8-annees-en-tant-que-pst",
-      "publishedAt": "2026-11-30T13:01:01.000Z",
-      "excerpt": "Image 8 années en tant que Professional Scrum Trainer en 8 leçons Voilà, nous y sommes ! Aujourd'hui est mon dernier jour en tant que Professional Scrum Trainer (PST) chez Scrum.org, après 8 années au sein de cette belle communauté. 8 années durant lesquelles j'ai eu la chance de former plusieurs centaines de personnes, d'accompagner de nombreuses organisations dans leurs transformations, de rencontrer des personnes passionnantes, d'expérimenter et d'évoluer dans des rôles de Scrum Master, Coach Agile & Produit, Practice Lead, Lead Product Manager... Pour ce dernier article en tant que PST, je",
-      "titleJa": "Professional Scrum Trainer 8年間の経験から学んだこと",
-      "summaryJa": "Scrum.orgのProfessional Scrum Trainer(PST)として8年間の活動を終える著者が、その経験を8つの教訓にまとめた記事。数百人の研修、組織のアジャイル変革支援、Scrum Master・Coach・Product Manager等の多様なロールでの経験を通じて得た知見を共有しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "AI Has Not Killed Scrum. Here Is Why.",
-      "url": "https://www.scrum.org/resources/blog/ai-has-not-killed-scrum-here-why",
-      "publishedAt": "2026-11-30T09:52:27.000Z",
-      "excerpt": "Every few weeks someone announces that AI has killed Scrum. If Scrum were a way of handing out tasks in two-week Sprints, they would be right: boards, Kanban and agents already coordinate tasks faster. But Scrum was never that. It was born to deal with complex work, it has changed with every wave of software and, with AI, it makes more sense than before. Not the mechanical Scrum, though, but one that steers the work towards outcomes. Scrum is built around goals, not tasks In 1986, Hirotaka Takeuchi and Ikujiro Nonaka described in Harvard Business Review how companies such as Honda and Canon de",
-      "titleJa": "AIはScrumを殺していない。その理由",
-      "summaryJa": "AIの登場によってScrum不要論が浮上するが、Scrumは複雑な仕事に対応するために設計されており、AIとの組み合わせでさらに有効性が高まる。タスク管理ではなく成果志向のScrumの本質を解説します。"
     },
     {
       "category": "PdM",
@@ -290,16 +310,6 @@
       "excerpt": "I wanted to understand why teams can add people and process, then ship less.",
       "titleJa": "チームに人を増やすと速度が落ちる理由：Thanos DiacakisとJay Stansellと共に脱却するチケット工場",
       "summaryJa": "人員とプロセスを増加させても配信速度が低下する逆説的な現象を探究するエピソード。組織拡大が必ずしも生産性向上につながらないメカニズムと、その改善方法について議論します。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "What Did I Do?",
-      "url": "https://qahiccupps.blogspot.com/2026/11/what-did-i-do.html",
-      "publishedAt": "2026-11-13T08:02:40.000Z",
-      "excerpt": "What did I do? why me? kind of a way. I'm good at my job and was valuable to the company and I understand that the business will always do what it believes benefits the business. But if there's no soul-searching right now, there is sadness, just as there was in previous rounds of downsizing at the company. Then, I was sad for those who were let go but this time I find that I'm feeling all the feelings for the people I've left behind. What did I do? what have I accomplished? What brought me pleasure? What did I learn? Perhaps the answers will influence where I go next, or perhaps it'll just be ",
-      "titleJa": "私は何をしたのか？",
-      "summaryJa": "リストラの対象になった著者の内省的なエッセイ。自分の仕事ぶりと貢献への疑問、そして取り残された同僚への共感と複雑な感情について述べています。今後の方向性を決める上で、これらの問い自体が重要な意味を持つかもしれないという考察。"
     }
   ]
 }
