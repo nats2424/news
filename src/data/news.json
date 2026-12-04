@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-04T09:21:30.268Z",
+  "updatedAt": "2026-12-04T20:01:09.621Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Experimenter: What’s Your Product’s R Number?",
+      "url": "https://www.scrum.org/resources/blog/experimenter-whats-your-products-r-number",
+      "publishedAt": "2026-12-04T10:19:58.000Z",
+      "excerpt": "Image A couple of weekends ago, we were sat around the kitchen table having breakfast. It was the run-up to Christmas, and we were starting to feel overwhelmed. There was lots going on and lots to organise. It got me thinking that this is exactly what we see at work. When there’s lots to coordinate, lots of dependencies and lots of pressure, the thing you need to do is make the work visible. You need to see what’s going on and where all the tasks are. Once you can see it, you can understand it, manage it and take the action you need. A few hours later, I’d made a bespoke app to do just that, j",
+      "titleJa": "実験者の視点：プロダクトのR値とは何か",
+      "summaryJa": "複雑なプロジェクトで多くの依存関係と圧力がある場合、作業の可視化が重要であることを説明しています。作業内容と進捗状況を見える化することで、状況を理解し、効果的に管理し、必要なアクションを取ることができるようになります。複雑さを管理するための実践的なアプローチを紹介します。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -80,16 +90,6 @@
       "excerpt": "completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Create a diagram showing at least four different uses of zippers, and the demands each use places on them. Step back and reflect on the perspective shift and what else could be added to the mo",
       "titleJa": "ファスナーを分解する：部分と全体",
       "summaryJa": "システム思考の実践練習として、ファスナーの複数の用途と各用途での要件を図解する課題。異なる視点の転換と関連する要素の追加を検討することで、全体的な理解を深めます。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "One team went from months to two weeks. It started with the leader.",
-      "url": "https://www.scrum.org/resources/blog/one-team-went-months-two-weeks-it-started-leader",
-      "publishedAt": "2026-12-01T23:00:00.000Z",
-      "excerpt": "Image Strobbo was doing everything right on paper. The events, the roles, the words. And getting very little back. Planning ate a full day while people zoned out. One person prepared and answered everything. Reviews had no real audience, so they collapsed into technical detail. When something broke in production, nobody felt like it was theirs to fix. A year later, go-to-market time was down, the teams owned their own deployments, and the mood in the building had gone from pressure to pride. A new team folded in from the parent group went from that group's typical several-month delivery cycle ",
-      "titleJa": "リーダーシップ次第で数ヶ月が2週間に短縮",
-      "summaryJa": "計画から本番リリースまでのサイクルを大幅に短縮したチーム変革の事例。リーダーの関わり方が、チームの所有意識と実行スピードにいかに影響するかを示します。"
     },
     {
       "category": "QA",
@@ -290,16 +290,6 @@
       "excerpt": "About This Episode: What’s new with Playwright MCP? Can you trust tests that AI keeps rewriting? Have you seen the […]",
       "titleJa": "信頼できないAIテスト？不安定なエージェント、Playwright MCP、Google EGM TGNS",
       "summaryJa": "Playwright MCPの最新動向と、AIが継続的に書き直すテストの信頼性について議論。フレーキーなエージェントの問題とAIテスト自動化の課題を探ります。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "12 BEST AI Test Automation Tools for 2026 The Third Wave",
-      "url": "https://testguild.com/7-innovative-ai-test-automation-tools-future-third-wave/",
-      "publishedAt": "2026-11-13T13:57:20.000Z",
-      "excerpt": "The Bottom Line for 2026: The best AI test automation tools for 2026, by category: agentic testing with no script […]",
-      "titleJa": "2026年のAIテスト自動化ツール12選",
-      "summaryJa": "2026年における最高のAIテスト自動化ツルを、スクリプト不要のエージェンティック・テストなどのカテゴリ別に紹介。AI技術の進展に伴い、テスト自動化の新たなアプローチが注目されている。"
     }
   ]
 }
