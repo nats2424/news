@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-03T14:02:15.895Z",
+  "updatedAt": "2026-12-04T09:21:30.268Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Not an Ackoff Fan?",
+      "url": "https://qahiccupps.blogspot.com/2026/12/not-ackoff-fan.html",
+      "publishedAt": "2026-12-04T08:00:37.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. Day 4 Make sketchnotes for If Russ Ackoff had given a Ted Talk from 3:02 until 8:10. If you have time: identify its key characteristics of systems, identify missing characteristics, think about how to distinguish different types of systems, list any takeaways. (Full description) Sketchnotes I watched the video twice sketching as Ackoff spoke, then redrew my notes tidily. Characteristics Key elements of a system acc",
+      "titleJa": "システム思考でアックオフを読み解く",
+      "summaryJa": "ラス・アックオフのTEDトーク演説をスケッチノーツで分析する演習を通じて、システム思考を深掘り。システムの重要な特性を抽出し、異なるシステムタイプの区別方法やキーテイクアウェイを整理し、システムシンキングのスキルを磨く実践的なアプローチ。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "How AI Changes the Strategy Development Process",
+      "url": "https://www.scrum.org/resources/blog/how-ai-changes-strategy-development-process",
+      "publishedAt": "2026-12-04T07:36:53.000Z",
+      "excerpt": "Written by Robbin Schuurman, Product Leadership Consultant at Xebia, and Hamza El Uamari, Head of Product Decision Intelligence at KLM. AI speeds up product strategy development by accelerating research, synthesis, and critique. It can surface patterns, challenge assumptions, and generate competing explanations. It cannot take responsibility for the diagnosis, the trade-offs, or the final calls. In AI-First Product Strategy, those decisions and their consequences remain with the product leader. That brings us to the next question. If product strategy is not a document, a roadmap, or a feature ",
+      "titleJa": "AI時代のプロダクト戦略開発プロセス",
+      "summaryJa": "AIはリサーチ、統合、批評を加速させることで、プロダクト戦略開発を高速化する。パターン認識や前提条件への異議唱え、複数の解釈を生成できる一方、診断や判断の責任はプロダクトリーダーにある。AI時代のプロダクト戦略では、意思決定と結果の責任が重要な役割を占める。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Scrum Requires Someone to Work on the Environment",
+      "url": "https://www.scrum.org/resources/blog/scrum-requires-someone-work-environment",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "excerpt": "Open your Scrum Master's calendar. If it's mostly team ceremonies, then know that the Scrum Guide is asking for something else. From the Scrum Guide: \"In a nutshell, Scrum requires a Scrum Master to foster an environment where:\" The Cambridge Dictionary defines require as \"to make it officially necessary for someone to do something.\" So Scrum makes it officially necessary for someone to work on the environment. Not to run a set of meetings. Read the lines that follow \"where\". The Product Owner orders the work in a Product Backlog. The Scrum Team turns a selection of it into an Increment of val",
+      "titleJa": "スクラムマスターは環境整備に注力すべき",
+      "summaryJa": "スクラムガイドはスクラムマスターにミーティング進行ではなく環境構築を求めている。チーム内の協働文化やサイロの排除など、プロダクトオーナーとスクラムチームが効果的に機能する環境づくりこそが、真のスクラムマスターの役割。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -92,16 +122,6 @@
       "summaryJa": "急速な変化の中でリーダーがチームに提供すべき最も重要なもの、それが「明確さ」。Teresa TorresとPetra Willeが年間計画シーズンの経験をもとに、効果的なリーダーシップについて対談します。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Definition of Done is a Commitment to Quality",
-      "url": "https://www.scrum.org/resources/blog/definition-done-commitment-quality",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "excerpt": "Originally published at Engineering Leadership on 28 July 2025 as The Definition of Done is a Commitment to Quality. Every Scrum Team must explicitly define what “Done” means. Without it, you are not doing Scrum. Let’s be clear: if your product increment cannot be shipped, tested, and validated at least every 30 days, you’re missing the point. Scrum is a social technology for adaptive solutions, and the Definition of Done (DoD) is the core commitment to quality that enables reliable, transparent, and releasable increments. How Does the Agile Manifesto Relate? While the Definition of Done is sp",
-      "titleJa": "完了の定義は品質へのコミットメント",
-      "summaryJa": "Scrumチームの必須要素である「完了の定義（DoD）」について解説。30日以内にリリース可能な製品インクリメント実現のための品質基準とその重要性を論じます。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Zip It! A System Seeing Adventure",
@@ -110,16 +130,6 @@
       "excerpt": "completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Day 1 Use sketches and words to explain how a zipper works. Note questions along the way, then reflect and think about how we perceive and understand the world. Reflect also on using sketches ",
       "titleJa": "ファスナーで学ぶシステム思考",
       "summaryJa": "Ruth Malanの「Advent of System Seeing」の実践練習。スケッチと言葉を使ってファスナーの仕組みを説明し、世界の知覚と理解方法を深く考察する基礎的な学習課題です。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Issue #4 - Scrum Team Magazine - December 2026",
-      "url": "https://www.scrum.org/resources/blog/issue-4-scrum-team-magazine-december-2026",
-      "publishedAt": "2026-12-01T09:34:17.000Z",
-      "excerpt": "Image Click here to read and download the magazine. The first high-quality magazine for the Scrum world is now live. This is the fourth issue, December 2026. WHY SCRUM TEAM MAGAZINE? Many sectors like jewellery, watches, decoration, film, and fashion already have their own exquisite, luxurious, high-quality publications, yet the Scrum community has no such equivalent. To address this, I have decided to create a publication that not only meets but exceeds the expectations of Scrum professionals. Something that significantly raises the bar. My goal is to produce a magazine that serves those who ",
-      "titleJa": "Scrum Team Magazine 第4号（2026年12月号）",
-      "summaryJa": "Scrum業界初の高品質フル・カラー月刊誌の第4号。Scrumプロフェッショナル向けに業界水準を高めることを目指した、新しい出版物の紹介です。"
     },
     {
       "category": "PdM",
@@ -263,16 +273,6 @@
     },
     {
       "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "What Did They Say?",
-      "url": "https://qahiccupps.blogspot.com/2026/11/what-did-they-say.html",
-      "publishedAt": "2026-11-17T16:59:21.000Z",
-      "excerpt": "The other day in What Did I Do? I reflected on redundancy and the end of my five years at Ada Health. There was a heartwarming reaction to it and I thought a companion piece collecting some of the feedback from other people on that same period might be interesting. So I went through comments and reposts, LinkedIn recommendations, and some private messages to compile a representative, if very biased, sample. That's OK for here for now. I mean, the original piece was hardly written by a dispassionate observer and these words make me feel like the Ready Brek Kid: toasty inside despite the incleme",
-      "titleJa": "彼らは何と言ったか？：Ada Health勤務を振り返って",
-      "summaryJa": "著者がAda Healthでの5年間を終えた際、周囲からのフィードバックを集めた反応記です。冗長性についての思索を共有した前編の記事に対して、コメント、LinkedInの推薦文、プライベートメッセージから寄せられた声をまとめた、当事者目線での回顧録となっています。"
-    },
-    {
-      "category": "QA",
       "sourceName": "TestGuild",
       "title": "Robot Framework Test Automation: Automate Web, Desktop, Mobile, and Embedded Systems",
       "url": "https://testguild.com/podcast/a612-robocon2027/",
@@ -300,16 +300,6 @@
       "excerpt": "The Bottom Line for 2026: The best AI test automation tools for 2026, by category: agentic testing with no script […]",
       "titleJa": "2026年のAIテスト自動化ツール12選",
       "summaryJa": "2026年における最高のAIテスト自動化ツルを、スクリプト不要のエージェンティック・テストなどのカテゴリ別に紹介。AI技術の進展に伴い、テスト自動化の新たなアプローチが注目されている。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "EP112 Why Adding Engineers Slows You Down: Escaping the Ticket Factory with Thanos Diacakis and Jay Stansell",
-      "url": "https://www.productcoalition.com/p/ep112-why-adding-engineers-slows",
-      "publishedAt": "2026-11-13T09:01:21.000Z",
-      "excerpt": "I wanted to understand why teams can add people and process, then ship less.",
-      "titleJa": "チームに人を増やすと速度が落ちる理由：Thanos DiacakisとJay Stansellと共に脱却するチケット工場",
-      "summaryJa": "人員とプロセスを増加させても配信速度が低下する逆説的な現象を探究するエピソード。組織拡大が必ずしも生産性向上につながらないメカニズムと、その改善方法について議論します。"
     }
   ]
 }
