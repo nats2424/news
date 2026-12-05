@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-05T14:50:45.530Z",
+  "updatedAt": "2026-12-05T23:34:23.550Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "publishedAt": "2026-12-05T17:02:08.000Z",
+      "excerpt": "Community Wisdom 308",
+      "titleJa": "コミュニティの知恵: ものづくりの喜びを失うこと、キャリア成長vs.経済的安定など",
+      "summaryJa": "Lenny's Newsletterのコミュニティ投稿シリーズ第308号。プロダクトマネージャーやPM周辺の職種に関わる実務者からの実践的な悩みと知見を集約。キャリア選択、AI活用、財務担当者とPMとの協働などのテーマを扱い、業界の現場課題を幅広く取り上げている。"
+    },
     {
       "category": "PdM",
       "sourceName": "Product Coalition",
@@ -200,16 +210,6 @@
       "excerpt": "Real work, every day. A small team of AI agents helps run the publication, the podcast and the community.",
       "titleJa": "Product Coalitionを支えるエージェントたち",
       "summaryJa": "出版物、ポッドキャスト、コミュニティの運営を支援するAIエージェントの小さなチームが紹介されています。これらのエージェントは日々の実務を担当し、プラットフォーム全体を動かしています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
-      "publishedAt": "2026-11-28T21:00:32.000Z",
-      "excerpt": "Community Wisdom 307",
-      "titleJa": "コミュニティの知恵：下位レベルでの採用から製品感覚の構築まで",
-      "summaryJa": "Lennyのニュースレター307号。採用、エンジニアとしての製品センス構築、低価格以外での成長戦略、エージェントトレースからの学習など、プロダクトマネジメントとキャリアに関する実践的な知見をコミュニティから集約。"
     },
     {
       "category": "PdM",
