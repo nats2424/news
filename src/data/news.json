@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-05T05:00:06.503Z",
+  "updatedAt": "2026-12-05T14:50:45.530Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Product Coalition",
+      "title": "What Your API Price Has to Cover",
+      "url": "https://www.productcoalition.com/p/what-your-api-price-has-to-cover",
+      "publishedAt": "2026-12-05T09:01:36.000Z",
+      "excerpt": "Licensing data creates continuing obligations that the payload alone cannot explain.",
+      "titleJa": "APIの価格設定が考慮すべきコスト要因",
+      "summaryJa": "APIの価格設定には、ライセンスデータからもたらされる継続的な義務が存在し、ペイロード単体では説明できないコスト要因がある。APIのビジネスモデル構築時に、見落としやすい隠れたコストを含めた価格戦略を立てることの重要性を提示している。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Behind the Zines",
+      "url": "https://qahiccupps.blogspot.com/2026/12/behind-zines.html",
+      "publishedAt": "2026-12-05T08:25:57.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. Day 5 Draft some ideas for the first couple of pages of a zine that pulls out key points from the work done so far (days 1, 2, 3, 4). Start to shape them into a focus and a narrative. (Full description and examples) Ideas I guess most people view most systems at the abstraction level that suits their intended or actual use. We all pull zippers regularly but we mostly don't know much about the components inside the ",
+      "titleJa": "ジン作成を通じたシステム思考の実践",
+      "summaryJa": "著者がRuth Malanの「システム思考アドベント2025」に遅れて取り組み、システム思考、モデリング、スケッチング、ジン制作スキルを磨いた経験を共有。Day 5では、これまでの成果から重要なポイントを抽出し、ジンの最初のページを構成する際のアイデア出しと物語化のプロセスについて取り上げ、人々がシステムを異なる抽象度で認識することについて考察している。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -220,16 +240,6 @@
       "excerpt": "In their book, Leading Successful Change: 8 Keys to Making Change Work, Gregory P. Shea and Cassie A. Solomon talk about the 8 things that you should be targeting if you want the change management effort on your project to stick. They say that if your project isn’t addressing at least 4 of these elements, then the change is doomed to fail. People will slip back into their old ways. Moving any one of these 8 Levers of Change will alter the work environment in specific ways and send a different set of cues to those who inhabit that environment,\" write Shea and Solomon. \"Change enough levers enou",
       "titleJa": "変化を定着させる8つのレバー：プロジェクトでの変化を成功させる方法",
       "summaryJa": "プロジェクトマネジメントの専門家が、変化管理を成功させるための8つの重要要素を紹介。これらの要素のうち最低4つに取り組まなければ変化は失敗に終わると指摘。複数のレバーを動かすことで作業環境に具体的な影響を与え、プロジェクトメンバーに適切なシグナルを送ることができます。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Making an Impact",
-      "url": "https://qahiccupps.blogspot.com/2026/11/making-impact.html",
-      "publishedAt": "2026-11-24T15:14:14.000Z",
-      "excerpt": "Aaaaaaaand breathe out. too cynical, but those kind of circuses are not likely to go away any time soon, so we might as well make them work for us by minimising the pain of trying to remember what the hell we did months ago that might fit into the company framework, deliberately casting our achievements into the shape that the framework wants, and exploiting anything that the framework happens to require that could provide us with some external value. That's what I did at Ada, and the data I gathered formed the basis of What Did I Do?, my reflections on five years of work there. I won't go dee",
-      "titleJa": "成果を上げるために",
-      "summaryJa": "組織のフレームワークに合わせた成果報告は避けられないものとして、いかに効果的に実績データを活用するかを述べている。著者がAdaでの5年間の経験から学んだ、フレームワークの要件を外部価値へ転換させるアプローチについて解説している。"
     },
     {
       "category": "PdM",
