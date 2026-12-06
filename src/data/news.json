@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-06T04:40:57.717Z",
+  "updatedAt": "2026-12-06T14:49:27.114Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "publishedAt": "2026-12-06T13:31:28.000Z",
+      "excerpt": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+      "titleJa": "急速に拡大する職種：なぜテック企業はForward Deployed Engineerを採用するのか",
+      "summaryJa": "Lenny's Newsletterでの94分間のポッドキャスト。Forward Deployed Engineeringがテック業界で最も成長している職種である理由と、その役割の重要性について、業界実践者の視点から解説している。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Coalition",
+      "title": "My Agents Can Call Me. They Still Have to Prove the Work Is Done.",
+      "url": "https://www.productcoalition.com/p/my-agents-can-call-me-they-still",
+      "publishedAt": "2026-12-06T09:00:49.000Z",
+      "excerpt": "The Build: How I connected decisions by phone to work across Product Coalition.",
+      "titleJa": "代理人の電話報告では不十分、実績証明が必須",
+      "summaryJa": "Product Coalitionにおいて、電話を通じた意思決定とその実績証明プロセスの重要性について考察。組織内での信頼構築とアカウンタビリティの向上に向けた具体的なアプローチを紹介している。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Compounding Beats Chatting: Why Your Personal AI Operating System Is Worth the Effort",
+      "url": "https://www.scrum.org/resources/blog/compounding-beats-chatting-why-your-personal-ai-operating-system-worth-effort",
+      "publishedAt": "2026-12-06T08:55:32.000Z",
+      "excerpt": "TL;DR: From Chat Window to System Thesis: A personal AI Operating System, built from plain Markdown files for context, skills, rules, and corrections, is the step beyond chat-based AI use; the article explains how it compounds, what it contains, where practitioners stall, and how to start. After 3-plus years of daily AI work, what I would least like to lose is not a model but several hundred plain-text files, most born from corrections I was tired of repeating. If you use AI daily, you have probably repeated the same corrections and rebuilt parts of your setup from memory whenever a tool chang",
+      "titleJa": "個人AI OSが複利をもたらす：チャットを超える運用システムの構築",
+      "summaryJa": "Markdown形式のプレーンテキストファイルを活用した個人AI Operating Systemの構築について解説。3年以上の実践経験をもとに、AIツールとの連携を単なるチャット利用から体系的な運用へ進化させる方法論と、反復修正の自動化による複利効果を提案している。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Two Sides to Every Story",
+      "url": "https://qahiccupps.blogspot.com/2026/12/two-sides-to-every-story.html",
+      "publishedAt": "2026-12-06T08:49:34.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 6 Pick up the work from Day 5, revise your storyboard, and create pages 2-3 of your zine. (Full description) Sketches I was comfortable with my outline from yesterday and ",
+      "titleJa": "物事には二つの側面がある",
+      "summaryJa": "著者がシステムシンキングのための実践的な練習に取り組む経験を共有。Ruth Malanの「System Seeing」プログラムに参加し、スケッチやストーリーボード作成などの日々の練習を通じてシステム思考スキルを磨いている。各練習は15〜30分で行い、実践とブログ執筆のバランスを取っている。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Rother's Test for a Sprint Goal",
+      "url": "https://www.scrum.org/resources/blog/rothers-test-sprint-goal",
+      "publishedAt": "2026-12-06T07:00:00.000Z",
+      "excerpt": "",
+      "titleJa": "スプリントゴールのためのRotherテスト",
+      "summaryJa": "スプリント目標の妥当性を評価するためのテスト手法を提示。効果的なスプリント計画とゴール設定の重要性について、実践的なフレームワークを通じて解説している。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -72,16 +122,6 @@
       "summaryJa": "スクラムガイドはスクラムマスターにミーティング進行ではなく環境構築を求めている。チーム内の協働文化やサイロの排除など、プロダクトオーナーとスクラムチームが効果的に機能する環境づくりこそが、真のスクラムマスターの役割。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Mittelmäßige KI? Warum Ihre Kollegen einem Stichprobenfehler aufsitzen 🇩🇪",
-      "url": "https://www.scrum.org/resources/blog/mittelmassige-ki-warum-ihre-kollegen-einem-stichprobenfehler-aufsitzen",
-      "publishedAt": "2026-12-03T08:34:20.000Z",
-      "excerpt": "In Kürze: Ihre Kollegen beurteilen KI anhand der Gratisversionen These: Das Urteil „mittelmäßige KI“ beruht meist auf den Gratisversionen von ChatGPT oder Claude, die bewusst eingeschränkt sind. Dieser Artikel erklärt, warum dies der Fall ist, welche bezahlten Tarife den aktuellen Stand zeigen und wie agile Praktiker KI an echter Arbeit testen können. Fragen Sie einen Kollegen, der KI als stochastischen Papagei oder als bessere Autovervollständigung abtut, welche Version er getestet hat und wann. Die Antworten lauten meist „die kostenlose Version“ und „letztes Jahr, glaube ich“. Dieses Urteil ",
-      "titleJa": "無料版AIの落とし穴：サンプリングエラーに陥る同僚たち",
-      "summaryJa": "無料版ChatGPTやClaudeの利用に基づいた「AI評価は中程度」という判断の問題を指摘。有料プランが実際の最新性能を示す点を解説し、アジャイル実践者が実務でAIを適切にテストする方法を提案しています。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "May the Force Field be with You",
@@ -90,16 +130,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Day 3 Use force field analysis to identify forces for (driving, facilitating, motivating) and against (impeding, restraining, demotivating) a situation. Choose your own, or",
       "titleJa": "フォースフィールド分析でシステム思考を磨く",
       "summaryJa": "システム思考の実践的な学習に取り組む記事。フォースフィールド分析を使用して、ある状況を推進する力と阻害する力を識別し、視覚化するアプローチを紹介。限定された時間内での演習を通じてスキル習得を目指す取り組みが描かれています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Wenn das Projekt-Tetris nicht mehr aufgeht",
-      "url": "https://www.scrum.org/resources/blog/wenn-das-projekt-tetris-nicht-mehr-aufgeht",
-      "publishedAt": "2026-12-03T05:00:00.000Z",
-      "excerpt": "Serie Produktorganisation, Teil 1: Überblick Viele Organisationen verteilen ihre Mitarbeitenden auf Projekte und sind dabei zunehmend überfordert durch die hohe Geschwindigkeit technologischer Entwicklungen. Diese Serie zeigt eine Alternative auf: Die Produktorganisation. Dieser erste Teil gibt den Überblick über fünf Dimensionen und zeigt damit den Unterschied zwischen Projektorganisation und Produktorganisation. Projekt-Tetris Viele Organisationen, die ich begleite, spielen Tetris. Irgendwo sitzt jemand, der all die laufenden Projekte auflistet. Diese Person zerbricht sich den Kopf darüber, ",
-      "titleJa": "プロジェクト型組織の限界と製品型組織への転換",
-      "summaryJa": "多くの組織が複数プロジェクト間で人員配置する「プロジェクト・テトリス」に直面している課題を提示。シリーズ第1部として、プロジェクト組織と製品組織の違いを5つの視点から解説し、スケーラブルな組織構造への転換の必要性を論じています。"
     },
     {
       "category": "PdM",
@@ -152,16 +182,6 @@
       "summaryJa": "急速な変化の中でリーダーがチームに提供すべき最も重要なもの、それが「明確さ」。Teresa TorresとPetra Willeが年間計画シーズンの経験をもとに、効果的なリーダーシップについて対談します。"
     },
     {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Zip It! A System Seeing Adventure",
-      "url": "https://qahiccupps.blogspot.com/2026/12/zip-it-system-seeing-adventure.html",
-      "publishedAt": "2026-12-01T13:03:25.000Z",
-      "excerpt": "completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Day 1 Use sketches and words to explain how a zipper works. Note questions along the way, then reflect and think about how we perceive and understand the world. Reflect also on using sketches ",
-      "titleJa": "ファスナーで学ぶシステム思考",
-      "summaryJa": "Ruth Malanの「Advent of System Seeing」の実践練習。スケッチと言葉を使ってファスナーの仕組みを説明し、世界の知覚と理解方法を深く考察する基礎的な学習課題です。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
@@ -190,16 +210,6 @@
       "excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
       "titleJa": "私のAIビデオスタック:Gemini 4 NeonとClaude Opus 5.5を活用した5つのワークフロー",
       "summaryJa": "Claude、Gemini 4 Neon、Suno、HyperFramesを組み合わせて、録音をショート動画に、変更ログをポップパンク風プロダクト動画に、ブログ投稿をアニメーション化されたポッドキャストに変換する5つの実践的なAIビデオ制作ワークフローを解説します。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "Coding is solved—now what do we do? | Simon Willison",
-      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-      "publishedAt": "2026-11-29T13:31:32.000Z",
-      "excerpt": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
-      "titleJa": "コーディングは解決した―その次は？",
-      "summaryJa": "2026年末時点でのソフトウェアエンジニアのキャリアと業務環境について、Simon Willertonが語る74分のポッドキャスト。AIの進展により変わるエンジニアの役割について探討しています。"
     },
     {
       "category": "PdM",
