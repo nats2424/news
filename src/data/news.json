@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-07T04:58:52.415Z",
+  "updatedAt": "2026-12-07T17:46:44.107Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Cubistems Thinking",
+      "url": "https://qahiccupps.blogspot.com/2026/12/cubistems-thinking.html",
+      "publishedAt": "2026-12-07T16:47:54.000Z",
+      "excerpt": "Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 7 Pick a page from Unflattening and study it. Really study it. Take the full 15 minutes and push yourself to notice more and more. Focus on the meaning and what you learn about system seeing, and how t",
+      "titleJa": "システム思考の実践：2025年の日次練習",
+      "summaryJa": "Ruth Malanが提唱する「システム・シーイング」の2025年版アドベントカレンダーに取り組む実践的なレポート。毎日15～30分の制限時間で、システム思考とモデリング、スケッチングスキルを磨く日次エクササイズを通じて、より深い観察と理解を目指す取り組みが紹介されています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "publishedAt": "2026-12-07T16:01:47.000Z",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "titleJa": "AI活用：バスケットボールコーチが意思決定に活かす事例",
+      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、2人のバスケットボールコーチがAIを選手起用やプラクティス計画の意思決定に活用する方法を紹介。実践的なAI導入事例から、プロダクトマネジメントの視点で学べる内容です。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "title": "Chs. 14 & 15: Start Small and Iterate",
+      "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "excerpt": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+      "titleJa": "段階的改善から次へ：『継続的ディスカバリー』最終章",
+      "summaryJa": "Product Talkの「Continuous Discovery Habits」読書会の最終月。第14・15章で扱う段階的改善と反復プロセスについて、1年間の学習を総括しながら、実務でのプロダクト開発継続について考察します。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "publishedAt": "2026-12-07T13:02:54.000Z",
+      "excerpt": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+      "titleJa": "Claude Codeで構築したAIアシスタントコーチ：Hoopsalytics",
+      "summaryJa": "Hoopsalyticsの共同創設者Bill DetteringとMike Murphyが、Claude Codeを使用して開発したAIアシスタントコーチについて解説。スコアボードをゲーム要約、ラインナップ提案、シューティングレポートに変換する機能を備えた、実践的なAI活用事例です。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "How I Enriched The PSPO-AI Essentials Class For Product Owners",
+      "url": "https://www.scrum.org/resources/blog/how-i-enriched-pspo-ai-essentials-class-product-owners",
+      "publishedAt": "2026-12-07T08:20:10.000Z",
+      "excerpt": "Learning from the PSPO-AI Essentials class alone is not enough for Product Owners to immediately shine at work. To effectively apply their AI learnings in the field, they require extra, enriched content and support. So, let’s explore how I enriched the PSPO-AI Essentials class. Image Imagine you join a PSPO-AI Essentials class and you learn a lot from it. However, the day after the class, you suddenly feel alone. You don't know where to start. You don't know which steps you should take first to best serve your Scrum Team with your new AI learnings. This is the reason that I decided to enrich m",
+      "titleJa": "PSPO-AI認定資格：実践的な学習支援の工夫",
+      "summaryJa": "PSPO-AI Essentialsコース受講後、プロダクトオーナーが実務で即座にAI知識を活用できるよう、追加の実践的コンテンツとサポートを提供する方法を紹介。研修と現場のギャップを埋める学習支援戦略について解説しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Don’t Go Backwards on the Board",
+      "url": "https://www.scrum.org/resources/blog/dont-go-backwards-board",
+      "publishedAt": "2026-12-07T05:01:24.000Z",
+      "excerpt": "Image Using practices from Kanban, like limiting Work in Progress (WIP), can help an average Scrum team move towards being a high performing Scrum team. I think most people understand the importance of limiting work in progress because it just makes sense. If you are working on a bunch of things at the same time, it takes you a lot longer to deliver anything, and the lack of focus also means your quality will be lower. But one thing that people have a little more resistance to is the idea that work - once started - should not be moved backwards on the board. What does this mean? It means that ",
+      "titleJa": "Kanbanの実践：ボード上での作業の逆行を防ぐ",
+      "summaryJa": "Kanbanの仕事の進捗制限(WIP制限)を活用し、平均的なスクラムチームから高パフォーマンスチームへの移行を実現する方法を紹介。開始した作業がボード上で逆行しないようにすることの重要性と効果について解説しています。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -40,16 +100,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 6 Pick up the work from Day 5, revise your storyboard, and create pages 2-3 of your zine. (Full description) Sketches I was comfortable with my outline from yesterday and ",
       "titleJa": "物事には二つの側面がある",
       "summaryJa": "著者がシステムシンキングのための実践的な練習に取り組む経験を共有。Ruth Malanの「System Seeing」プログラムに参加し、スケッチやストーリーボード作成などの日々の練習を通じてシステム思考スキルを磨いている。各練習は15〜30分で行い、実践とブログ執筆のバランスを取っている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Rother's Test for a Sprint Goal",
-      "url": "https://www.scrum.org/resources/blog/rothers-test-sprint-goal",
-      "publishedAt": "2026-12-06T07:00:00.000Z",
-      "excerpt": "",
-      "titleJa": "スプリントゴールのためのRotherテスト",
-      "summaryJa": "スプリント目標の妥当性を評価するためのテスト手法を提示。効果的なスプリント計画とゴール設定の重要性について、実践的なフレームワークを通じて解説している。"
     },
     {
       "category": "PdM",
@@ -112,16 +162,6 @@
       "summaryJa": "AIはリサーチ、統合、批評を加速させることで、プロダクト戦略開発を高速化する。パターン認識や前提条件への異議唱え、複数の解釈を生成できる一方、診断や判断の責任はプロダクトリーダーにある。AI時代のプロダクト戦略では、意思決定と結果の責任が重要な役割を占める。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Scrum Requires Someone to Work on the Environment",
-      "url": "https://www.scrum.org/resources/blog/scrum-requires-someone-work-environment",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
-      "excerpt": "Open your Scrum Master's calendar. If it's mostly team ceremonies, then know that the Scrum Guide is asking for something else. From the Scrum Guide: \"In a nutshell, Scrum requires a Scrum Master to foster an environment where:\" The Cambridge Dictionary defines require as \"to make it officially necessary for someone to do something.\" So Scrum makes it officially necessary for someone to work on the environment. Not to run a set of meetings. Read the lines that follow \"where\". The Product Owner orders the work in a Product Backlog. The Scrum Team turns a selection of it into an Increment of val",
-      "titleJa": "スクラムマスターは環境整備に注力すべき",
-      "summaryJa": "スクラムガイドはスクラムマスターにミーティング進行ではなく環境構築を求めている。チーム内の協働文化やサイロの排除など、プロダクトオーナーとスクラムチームが効果的に機能する環境づくりこそが、真のスクラムマスターの役割。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "May the Force Field be with You",
@@ -140,16 +180,6 @@
       "excerpt": "From launch announcements to selective exposure, the release decision still needs an owner.",
       "titleJa": "リリース定義の曖昧化とリリース判断の責任所在",
       "summaryJa": "「シップ」の意味が変化し、単なるローンチから選別的な露出へシフトしている現状を分析。リリース判断に対して明確なオーナーシップを持つ必要性を提唱しており、プロダクト組織における重要な意思決定プロセスについて論じています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Zip It! Part vs Whole",
-      "url": "https://qahiccupps.blogspot.com/2026/12/zip-it-part-vs-whole.html",
-      "publishedAt": "2026-12-02T06:33:45.000Z",
-      "excerpt": "completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Create a diagram showing at least four different uses of zippers, and the demands each use places on them. Step back and reflect on the perspective shift and what else could be added to the mo",
-      "titleJa": "ファスナーを分解する：部分と全体",
-      "summaryJa": "システム思考の実践練習として、ファスナーの複数の用途と各用途での要件を図解する課題。異なる視点の転換と関連する要素の追加を検討することで、全体的な理解を深めます。"
     },
     {
       "category": "QA",
@@ -183,16 +213,6 @@
     },
     {
       "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-      "publishedAt": "2026-11-30T16:02:00.000Z",
-      "excerpt": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-      "titleJa": "🎙️ How I AI:2026年後期モデルベンチと実践的なAIビデオワークフロー5選",
-      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズ。最新のAIモデルベンチマークと、実務で活用できるAIビデオ制作ワークフロー5つを紹介する週刊リスニングコンテンツです。"
-    },
-    {
-      "category": "PdM",
       "sourceName": "Product Talk (Teresa Torres)",
       "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
       "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
@@ -200,16 +220,6 @@
       "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
       "titleJa": "第12・13章:ディスカバリーサイクルの管理と成果の見える化",
       "summaryJa": "『Continuous Discovery Habits』出版5周年を記念して、毎月章ごとの詳細ガイドを公開。今月は第12・13章で、重要概念の解説、関連動画、ディスカバリーサイクルの実践的な管理方法と、取り組みの可視化について学びます。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-      "publishedAt": "2026-11-30T13:04:13.000Z",
-      "excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-      "titleJa": "私のAIビデオスタック:Gemini 4 NeonとClaude Opus 5.5を活用した5つのワークフロー",
-      "summaryJa": "Claude、Gemini 4 Neon、Suno、HyperFramesを組み合わせて、録音をショート動画に、変更ログをポップパンク風プロダクト動画に、ブログ投稿をアニメーション化されたポッドキャストに変換する5つの実践的なAIビデオ制作ワークフローを解説します。"
     },
     {
       "category": "PdM",
@@ -280,16 +290,6 @@
       "excerpt": "",
       "titleJa": "個人年間レビュー用Claudeコードプラグインを入手",
       "summaryJa": "プロダクトマネージャーの年間振り返りと計画策定に使えるClaudeコードプラグインの紹介。Teresa Torresによる個人用の年間レビュープロセスをプラグイン化し、効率的な自己評価を支援するツール。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "My Personal Annual Review Process (Now a Claude Code Plugin)",
-      "url": "https://www.producttalk.org/personal-annual-review/",
-      "publishedAt": "2026-11-18T14:00:00.000Z",
-      "excerpt": "Every December, I reflect on my year and plan the next. I share 4 exercises in my personal annual review, plus a Claude Code plugin.",
-      "titleJa": "個人年間レビュープロセス（Claudeコードプラグイン化）",
-      "summaryJa": "Teresa Torresが毎年12月に実施する個人の年間レビュープロセスを公開。1年の振り返りと翌年の計画立案に活用できる4つのエクササイズと、それをプラグイン化したClaudeコードツールを紹介する。"
     },
     {
       "category": "QA",
