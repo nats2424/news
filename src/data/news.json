@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-07T17:46:44.107Z",
+  "updatedAt": "2026-12-08T05:52:06.062Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
+      "url": "https://testguild.com/podcast/n201-dec07/",
+      "publishedAt": "2026-12-07T21:15:36.000Z",
+      "excerpt": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
+      "titleJa": "AWSの新ツール、他のAIモデルが見落とした800以上のバグを発見",
+      "summaryJa": "AWSが開発した新しいツールが、高度なAIモデルでも見落とす800以上のバグを検出したと発表。QAテストの精度向上を実現し、業界内で注目を集めている取り組みについて紹介される。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -300,16 +310,6 @@
       "excerpt": "About This Episode: What makes Robot Framework flexible enough to test medical devices, low code bots, monitoring systems, and embedded […]",
       "titleJa": "Robot Framework：Web・デスクトップ・モバイル・組込みシステムの統合テスト自動化",
       "summaryJa": "Robot Frameworkは医療機器からローコード自動化ツール、モニタリングシステム、組込みシステムまで幅広いテスト対象に対応できる柔軟性を持つテスト自動化フレームワークです。その汎用性と拡張性が、多様な分野でのテスト自動化を可能にしています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "AI Tests You Can’t Trust? Flaky Agents, Playwright MCP, Google EGM TGNS",
-      "url": "https://testguild.com/podcast/n200-nov16/",
-      "publishedAt": "2026-11-16T19:36:18.000Z",
-      "excerpt": "About This Episode: What’s new with Playwright MCP? Can you trust tests that AI keeps rewriting? Have you seen the […]",
-      "titleJa": "信頼できないAIテスト？不安定なエージェント、Playwright MCP、Google EGM TGNS",
-      "summaryJa": "Playwright MCPの最新動向と、AIが継続的に書き直すテストの信頼性について議論。フレーキーなエージェントの問題とAIテスト自動化の課題を探ります。"
     }
   ]
 }
