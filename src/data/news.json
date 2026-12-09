@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-08T17:22:31.192Z",
+  "updatedAt": "2026-12-09T02:59:25.194Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Not just software. Not just small teams.",
+      "url": "https://www.scrum.org/resources/blog/not-just-software-not-just-small-teams",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "excerpt": "Image There's an objection that shows up the moment you talk about fixing how a team works. \"Sure, that works for a small software team. It won't work here. We're bigger. We build real things. We're different.\" It's a fair thing to ask. So here are two real cases that answer it, and neither is a small software team. Not just software: three teams and a baler A large agricultural-machinery manufacturer set three teams to build a baler, a real farm machine, made of steel, designed by mechanical engineers. Not a line of software in sight. The mechanics of the way of working were the easy part to ",
+      "titleJa": "小規模チームだけではない。ソフトウェアだけではない。",
+      "summaryJa": "チーム運営の改善は小規模ソフトウェアチームに限らず、大規模な製造業など他の分野でも有効であることを実例で示した記事。農業機械メーカーの実践例など、異なる業界での適用可能性を提示しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Job Application",
+      "url": "https://qahiccupps.blogspot.com/2026/12/job-application.html",
+      "publishedAt": "2026-12-08T21:43:42.000Z",
+      "excerpt": "Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 8 Full description) Situation For that I am grateful but it does mean that I will bring mostly second-hand (via friends, talking to applicants, reading articles, and so on) perspectives to my sketch. I",
+      "titleJa": "求人応募",
+      "summaryJa": "2025年度のシステムシンキングに関する実践的な取り組みと、日々の演習を通じたスキル向上についての記録。限られた時間の中で系統的思考とモデリング、スケッチ作成能力を磨くプロセスを紹介しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "EBM: How to Measure Product Value Instead of Just Counting Delivered Features",
+      "url": "https://www.scrum.org/resources/blog/ebm-how-measure-product-value-instead-just-counting-delivered-features",
+      "publishedAt": "2026-12-08T20:00:54.000Z",
+      "excerpt": "Imagine your product is developing according to plan. Developers regularly deliver new features, the backlog is well organized, new releases reach users, and stakeholders can see progress. Does this mean the product is becoming more valuable? Not necessarily. We can deliver more, faster, and more efficiently while still failing to solve users' most important problems. We may invest in features nobody uses or optimize our delivery process without asking whether what we deliver actually matters. This is where Evidence-Based Management (EBM) comes in; an approach that helps organizations make pro",
+      "titleJa": "EBM：配信機能数ではなく製品価値を測定する方法",
+      "summaryJa": "Evidence-Based Management（EBM）により、機能配信の効率化だけでなく、実際のユーザー価値創造に焦点を当てる重要性を解説。プロダクト開発において本当に重要な問題を解決しているかを検証するアプローチを紹介しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
+      "url": "https://testguild.com/podcast/a615-tommy/",
+      "publishedAt": "2026-12-08T18:01:46.000Z",
+      "excerpt": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
+      "titleJa": "AI生成テストがCIを遅くしている？削除するのは間違った対策です",
+      "summaryJa": "AIエージェントが何も検出しないテストを書いている場合、その対策について解説するエピソード。単にテストを削除するのではなく、AI生成テストの質と有効性を見直す必要があることを強調しています。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -132,16 +172,6 @@
       "summaryJa": "Product Coalitionにおいて、電話を通じた意思決定とその実績証明プロセスの重要性について考察。組織内での信頼構築とアカウンタビリティの向上に向けた具体的なアプローチを紹介している。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Compounding Beats Chatting: Why Your Personal AI Operating System Is Worth the Effort",
-      "url": "https://www.scrum.org/resources/blog/compounding-beats-chatting-why-your-personal-ai-operating-system-worth-effort",
-      "publishedAt": "2026-12-06T08:55:32.000Z",
-      "excerpt": "TL;DR: From Chat Window to System Thesis: A personal AI Operating System, built from plain Markdown files for context, skills, rules, and corrections, is the step beyond chat-based AI use; the article explains how it compounds, what it contains, where practitioners stall, and how to start. After 3-plus years of daily AI work, what I would least like to lose is not a model but several hundred plain-text files, most born from corrections I was tired of repeating. If you use AI daily, you have probably repeated the same corrections and rebuilt parts of your setup from memory whenever a tool chang",
-      "titleJa": "個人AI OSが複利をもたらす：チャットを超える運用システムの構築",
-      "summaryJa": "Markdown形式のプレーンテキストファイルを活用した個人AI Operating Systemの構築について解説。3年以上の実践経験をもとに、AIツールとの連携を単なるチャット利用から体系的な運用へ進化させる方法論と、反復修正の自動化による複利効果を提案している。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Two Sides to Every Story",
@@ -182,16 +212,6 @@
       "summaryJa": "著者がRuth Malanの「システム思考アドベント2025」に遅れて取り組み、システム思考、モデリング、スケッチング、ジン制作スキルを磨いた経験を共有。Day 5では、これまでの成果から重要なポイントを抽出し、ジンの最初のページを構成する際のアイデア出しと物語化のプロセスについて取り上げ、人々がシステムを異なる抽象度で認識することについて考察している。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Experimenter: What’s Your Product’s R Number?",
-      "url": "https://www.scrum.org/resources/blog/experimenter-whats-your-products-r-number",
-      "publishedAt": "2026-12-04T10:19:58.000Z",
-      "excerpt": "Image A couple of weekends ago, we were sat around the kitchen table having breakfast. It was the run-up to Christmas, and we were starting to feel overwhelmed. There was lots going on and lots to organise. It got me thinking that this is exactly what we see at work. When there’s lots to coordinate, lots of dependencies and lots of pressure, the thing you need to do is make the work visible. You need to see what’s going on and where all the tasks are. Once you can see it, you can understand it, manage it and take the action you need. A few hours later, I’d made a bespoke app to do just that, j",
-      "titleJa": "実験者の視点：プロダクトのR値とは何か",
-      "summaryJa": "複雑なプロジェクトで多くの依存関係と圧力がある場合、作業の可視化が重要であることを説明しています。作業内容と進捗状況を見える化することで、状況を理解し、効果的に管理し、必要なアクションを取ることができるようになります。複雑さを管理するための実践的なアプローチを紹介します。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Not an Ackoff Fan?",
@@ -200,16 +220,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. Day 4 Make sketchnotes for If Russ Ackoff had given a Ted Talk from 3:02 until 8:10. If you have time: identify its key characteristics of systems, identify missing characteristics, think about how to distinguish different types of systems, list any takeaways. (Full description) Sketchnotes I watched the video twice sketching as Ackoff spoke, then redrew my notes tidily. Characteristics Key elements of a system acc",
       "titleJa": "システム思考でアックオフを読み解く",
       "summaryJa": "ラス・アックオフのTEDトーク演説をスケッチノーツで分析する演習を通じて、システム思考を深掘り。システムの重要な特性を抽出し、異なるシステムタイプの区別方法やキーテイクアウェイを整理し、システムシンキングのスキルを磨く実践的なアプローチ。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "May the Force Field be with You",
-      "url": "https://qahiccupps.blogspot.com/2026/12/may-force-field-be-with-you.html",
-      "publishedAt": "2026-12-03T06:56:14.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is just starting and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Let's see how it goes. Day 3 Use force field analysis to identify forces for (driving, facilitating, motivating) and against (impeding, restraining, demotivating) a situation. Choose your own, or",
-      "titleJa": "フォースフィールド分析でシステム思考を磨く",
-      "summaryJa": "システム思考の実践的な学習に取り組む記事。フォースフィールド分析を使用して、ある状況を推進する力と阻害する力を識別し、視覚化するアプローチを紹介。限定された時間内での演習を通じてスキル習得を目指す取り組みが描かれています。"
     },
     {
       "category": "PdM",
