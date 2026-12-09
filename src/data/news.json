@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-09T02:59:25.194Z",
+  "updatedAt": "2026-12-09T19:35:13.332Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Everyone’s Using AI. Why Isn’t It Showing Up in the Results?",
+      "url": "https://www.scrum.org/resources/blog/everyones-using-ai-why-isnt-it-showing-results",
+      "publishedAt": "2026-12-09T16:14:48.000Z",
+      "excerpt": "Image Your teams have AI tools. Most use them every day. Ask around, and people will tell you they are faster than ever. Then the quarterly review comes. Release dates haven’t moved much. The AI bill has. Nobody can quite say what the investment returned. If that gap feels familiar, you are not alone, and the problem is probably not the tools. Here are five versions of it we hear from technology leaders. See how many you recognize. 1. “We’re coding faster. So why aren’t we shipping faster?” Developers say AI has sped them up. Yet features still sit in review queues, wait on testing, and stall ",
+      "titleJa": "AIツール導入なのに成果が見えない理由",
+      "summaryJa": "チームがAIツールを導入して日々使用しているにもかかわらず、リリース時期や生産性に目に見える改善がない実例を紹介し、テクノロジーリーダーが直面する5つの課題パターンを解説しています。ツールではなく、戦略と運用の問題が根本原因である可能性を指摘しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Human Resources",
+      "url": "https://qahiccupps.blogspot.com/2026/12/human-resources.html",
+      "publishedAt": "2026-12-09T14:11:53.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 9 yesterday's system drawing and zoom in on it. Again, add in people, entities, interactions, and annotate with brief details. (Full description) Sketch I decided to focus",
+      "titleJa": "システム思考の実践と人的要素の可視化",
+      "summaryJa": "Ruth Malanのシステム思考トレーニングに取り組む中で、システム図にヒト、エンティティ、相互作用を追加し、詳細にアノテーションを施す練習について述べています。限られた時間内で日々の練習に取り組みながら、ブログ記事にまとめる工夫をしています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "publishedAt": "2026-12-09T13:02:44.000Z",
+      "excerpt": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "titleJa": "Metaview CTOが語るAI導入率90%達成の道のり",
+      "summaryJa": "MetaviewのCTO Nick Mayhewが、Claude CodeセットアップとSlack agentの実装により、わずか1年でAI導入率を20%未満から90%近くまで高めた事例を紹介しています。MCPコネクタの活用が導入加速の鍵となったとのことです。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Scrum and AI: Strategy Matters More Than Tools",
+      "url": "https://www.scrum.org/resources/blog/scrum-and-ai-strategy-matters-more-tools",
+      "publishedAt": "2026-12-09T04:16:50.000Z",
+      "excerpt": "(Written on 25 November 2026, after the Las Vegas Grand Prix) In the 2026 F1 season, as of the Las Vegas race (22 November 2026), Mercedes has 666 points and is 235 points ahead of the fourth team, McLaren (with 431). The interesting point is that Mercedes and McLaren are using the same engine from Mercedes. Analysts have broken down the reasons why Mercedes is different from the other teams: Having a strategy to learn and understand its own engine better: Mercedes has a strategy to optimize the distribution of electric energy in a lap better than the other teams. Preparing and building strate",
+      "titleJa": "Scrumにおけるスタンディングとツール選択：戦略の重要性",
+      "summaryJa": "F1の2026年シーズンにおけるMercedesとMcLarenの成績差を例に、同じエンジンを使用していながら差が生まれる理由を分析しています。エレクトリックエネルギー配分最適化への戦略的アプローチが、ツール以上に重要であることを示唆しています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -132,26 +172,6 @@
       "summaryJa": "Hoopsalyticsの共同創設者Bill DetteringとMike Murphyが、Claude Codeを使用して開発したAIアシスタントコーチについて解説。スコアボードをゲーム要約、ラインナップ提案、シューティングレポートに変換する機能を備えた、実践的なAI活用事例です。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "How I Enriched The PSPO-AI Essentials Class For Product Owners",
-      "url": "https://www.scrum.org/resources/blog/how-i-enriched-pspo-ai-essentials-class-product-owners",
-      "publishedAt": "2026-12-07T08:20:10.000Z",
-      "excerpt": "Learning from the PSPO-AI Essentials class alone is not enough for Product Owners to immediately shine at work. To effectively apply their AI learnings in the field, they require extra, enriched content and support. So, let’s explore how I enriched the PSPO-AI Essentials class. Image Imagine you join a PSPO-AI Essentials class and you learn a lot from it. However, the day after the class, you suddenly feel alone. You don't know where to start. You don't know which steps you should take first to best serve your Scrum Team with your new AI learnings. This is the reason that I decided to enrich m",
-      "titleJa": "PSPO-AI認定資格：実践的な学習支援の工夫",
-      "summaryJa": "PSPO-AI Essentialsコース受講後、プロダクトオーナーが実務で即座にAI知識を活用できるよう、追加の実践的コンテンツとサポートを提供する方法を紹介。研修と現場のギャップを埋める学習支援戦略について解説しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Don’t Go Backwards on the Board",
-      "url": "https://www.scrum.org/resources/blog/dont-go-backwards-board",
-      "publishedAt": "2026-12-07T05:01:24.000Z",
-      "excerpt": "Image Using practices from Kanban, like limiting Work in Progress (WIP), can help an average Scrum team move towards being a high performing Scrum team. I think most people understand the importance of limiting work in progress because it just makes sense. If you are working on a bunch of things at the same time, it takes you a lot longer to deliver anything, and the lack of focus also means your quality will be lower. But one thing that people have a little more resistance to is the idea that work - once started - should not be moved backwards on the board. What does this mean? It means that ",
-      "titleJa": "Kanbanの実践：ボード上での作業の逆行を防ぐ",
-      "summaryJa": "Kanbanの仕事の進捗制限(WIP制限)を活用し、平均的なスクラムチームから高パフォーマンスチームへの移行を実現する方法を紹介。開始した作業がボード上で逆行しないようにすることの重要性と効果について解説しています。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
@@ -183,16 +203,6 @@
     },
     {
       "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-      "publishedAt": "2026-12-05T17:02:08.000Z",
-      "excerpt": "Community Wisdom 308",
-      "titleJa": "コミュニティの知恵: ものづくりの喜びを失うこと、キャリア成長vs.経済的安定など",
-      "summaryJa": "Lenny's Newsletterのコミュニティ投稿シリーズ第308号。プロダクトマネージャーやPM周辺の職種に関わる実務者からの実践的な悩みと知見を集約。キャリア選択、AI活用、財務担当者とPMとの協働などのテーマを扱い、業界の現場課題を幅広く取り上げている。"
-    },
-    {
-      "category": "PdM",
       "sourceName": "Product Coalition",
       "title": "What Your API Price Has to Cover",
       "url": "https://www.productcoalition.com/p/what-your-api-price-has-to-cover",
@@ -210,16 +220,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. Day 5 Draft some ideas for the first couple of pages of a zine that pulls out key points from the work done so far (days 1, 2, 3, 4). Start to shape them into a focus and a narrative. (Full description and examples) Ideas I guess most people view most systems at the abstraction level that suits their intended or actual use. We all pull zippers regularly but we mostly don't know much about the components inside the ",
       "titleJa": "ジン作成を通じたシステム思考の実践",
       "summaryJa": "著者がRuth Malanの「システム思考アドベント2025」に遅れて取り組み、システム思考、モデリング、スケッチング、ジン制作スキルを磨いた経験を共有。Day 5では、これまでの成果から重要なポイントを抽出し、ジンの最初のページを構成する際のアイデア出しと物語化のプロセスについて取り上げ、人々がシステムを異なる抽象度で認識することについて考察している。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Not an Ackoff Fan?",
-      "url": "https://qahiccupps.blogspot.com/2026/12/not-ackoff-fan.html",
-      "publishedAt": "2026-12-04T08:00:37.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. Day 4 Make sketchnotes for If Russ Ackoff had given a Ted Talk from 3:02 until 8:10. If you have time: identify its key characteristics of systems, identify missing characteristics, think about how to distinguish different types of systems, list any takeaways. (Full description) Sketchnotes I watched the video twice sketching as Ackoff spoke, then redrew my notes tidily. Characteristics Key elements of a system acc",
-      "titleJa": "システム思考でアックオフを読み解く",
-      "summaryJa": "ラス・アックオフのTEDトーク演説をスケッチノーツで分析する演習を通じて、システム思考を深掘り。システムの重要な特性を抽出し、異なるシステムタイプの区別方法やキーテイクアウェイを整理し、システムシンキングのスキルを磨く実践的なアプローチ。"
     },
     {
       "category": "PdM",
