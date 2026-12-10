@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-09T19:35:13.332Z",
+  "updatedAt": "2026-12-10T11:54:26.252Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "How frontier AI models can impact development with Scrum?",
+      "url": "https://www.scrum.org/resources/blog/how-frontier-ai-models-can-impact-development-scrum",
+      "publishedAt": "2026-12-10T11:07:08.000Z",
+      "excerpt": "In two years, much of what we learned about working with AI has expired: asking the model to think step by step, writing rules in capital letters, preparing long specifications, building chains of agents. Each new model has made a layer of instructions unnecessary. I have written up the detail of what stops working at each leap, and what to do instead, in What expires with each AI model (in Spanish). Here I want to look at something else: what changes for a Scrum Team with each of those leaps. What AI does in planning, in refinement and in development, what stays with people, and what happens ",
+      "titleJa": "最先端のAIモデルはScrumでの開発にどう影響するか",
+      "summaryJa": "AIモデルが急速に進化する中で、プロンプトエンジニアリングなどの手法が陳腐化している。Scrumチームが計画、リファインメント、開発の各フェーズでAIの活用方法を再考する必要がある。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Qué cambia en Scrum con cada salto de los modelos de IA",
+      "url": "https://www.scrum.org/resources/blog/que-cambia-en-scrum-con-cada-salto-de-los-modelos-de-ia",
+      "publishedAt": "2026-12-10T11:02:09.000Z",
+      "excerpt": "En dos años, buena parte de lo que aprendimos para trabajar con IA ha caducado: pedirle que piense paso a paso, escribir reglas en mayúsculas, preparar especificaciones largas, montar cadenas de agentes. Cada modelo nuevo ha hecho innecesaria una capa de instrucciones. El detalle de qué deja de funcionar en cada salto, y qué hacer en su lugar, lo he contado en Prompt engineering, specs y agentes de IA: qué caduca con cada modelo. Aquí quiero mirar otra cosa: qué cambia para un equipo Scrum con cada uno de esos saltos. Qué hace la IA en la planificación, en el refinamiento y en el desarrollo, q",
+      "titleJa": "AIモデルの飛躍で何が変わるのか",
+      "summaryJa": "2年間でAIとの協働方法は大きく変わり、以前有効だった指示方法が機能しなくなっている。Scrumチームは計画から開発まで各段階でAIの役割をどう位置づけるか検討する必要がある。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Warum sich der Aufwand für das persönliche KI-Betriebssystem lohnt 🇩🇪",
+      "url": "https://www.scrum.org/resources/blog/warum-sich-der-aufwand-fur-das-personliche-ki-betriebssystem-lohnt",
+      "publishedAt": "2026-12-10T09:04:38.000Z",
+      "excerpt": "In Kürze: Vom Chatfenster zum System These: Das persönliche KI-Betriebssystem aus einfachen Markdown-Dateien für Kontext, Skills, Regeln und Korrekturen ist der nächste Schritt über die chatbasierte KI-Nutzung hinaus. Der Artikel erklärt, wie sein Nutzen mit der Zeit wächst, was es enthält, wo Praktiker ins Stocken geraten und wie Sie mit dem Aufbau Ihres persönlichen KI-Betriebssystems beginnen. Nach mehr als drei Jahren täglicher Arbeit mit KI wäre der schmerzlichste Verlust für mich kein Modell, sondern einige hundert einfache Textdateien, von denen die meisten aus Korrekturen entstanden si",
+      "titleJa": "個人用AIオペレーティングシステムの構築が価値を生む理由",
+      "summaryJa": "Markdownファイルを使った個人用AIオペレーティングシステムは、単なるチャット活用を超えた次のステップ。コンテキスト、スキル、ルール、修正を蓄積することで、AIとの協働効率が時間とともに向上する。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Coalition",
+      "title": "The Discount Is Only Half the Deal",
+      "url": "https://www.productcoalition.com/p/the-discount-is-only-half-the-deal",
+      "publishedAt": "2026-12-10T09:01:11.000Z",
+      "excerpt": "Separate the price concession from the future capacity your agreement spends",
+      "titleJa": "ディスカウントは契約の一部に過ぎない",
+      "summaryJa": "価格割引と将来の実行能力をどう関連付けるかが重要。割引だけに目を向けず、契約全体の価値と容量について整理することが必要。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Wie behalte ich ohne Projektbudget die Kontrolle?",
+      "url": "https://www.scrum.org/resources/blog/wie-behalte-ich-ohne-projektbudget-die-kontrolle",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "excerpt": "Serie Produktorganisation, Teil 2: Geldfluss & Steuerung · Teamzuschnitt & Zugehörigkeit Wie fliesst in einer Produktorganisation das Geld, und wie sind die Teams zugeschnitten? Dieser Artikel behandelt die Dimensionen Geldfluss & Steuerung sowie Teamzuschnitt & Zugehörigkeit. Er nimmt einen Einwand ernst, den ich in Budgetrunden häufig höre: «Ohne Projektbudget verliere ich die Kontrolle.» Die jährliche Budgetrunde Im September geht’s jeweils los. Ein unscheinbares Mail von Finance trudelt in den Posteingang: «Kickoff Budgetierung». Ein erstes Meeting mit dem Briefing, wie die Budgetierung di",
+      "titleJa": "プロジェクト予算がない中で統制を保つ方法",
+      "summaryJa": "プロダクト組織における資金流と統制について解説。「予算がないと統制できない」という一般的な懸念に対して、チーム設計と所属体制を工夫することで実現可能な方法論を示す。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -32,26 +82,6 @@
       "summaryJa": "MetaviewのCTO Nick Mayhewが、Claude CodeセットアップとSlack agentの実装により、わずか1年でAI導入率を20%未満から90%近くまで高めた事例を紹介しています。MCPコネクタの活用が導入加速の鍵となったとのことです。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Scrum and AI: Strategy Matters More Than Tools",
-      "url": "https://www.scrum.org/resources/blog/scrum-and-ai-strategy-matters-more-tools",
-      "publishedAt": "2026-12-09T04:16:50.000Z",
-      "excerpt": "(Written on 25 November 2026, after the Las Vegas Grand Prix) In the 2026 F1 season, as of the Las Vegas race (22 November 2026), Mercedes has 666 points and is 235 points ahead of the fourth team, McLaren (with 431). The interesting point is that Mercedes and McLaren are using the same engine from Mercedes. Analysts have broken down the reasons why Mercedes is different from the other teams: Having a strategy to learn and understand its own engine better: Mercedes has a strategy to optimize the distribution of electric energy in a lap better than the other teams. Preparing and building strate",
-      "titleJa": "Scrumにおけるスタンディングとツール選択：戦略の重要性",
-      "summaryJa": "F1の2026年シーズンにおけるMercedesとMcLarenの成績差を例に、同じエンジンを使用していながら差が生まれる理由を分析しています。エレクトリックエネルギー配分最適化への戦略的アプローチが、ツール以上に重要であることを示唆しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Not just software. Not just small teams.",
-      "url": "https://www.scrum.org/resources/blog/not-just-software-not-just-small-teams",
-      "publishedAt": "2026-12-08T23:00:00.000Z",
-      "excerpt": "Image There's an objection that shows up the moment you talk about fixing how a team works. \"Sure, that works for a small software team. It won't work here. We're bigger. We build real things. We're different.\" It's a fair thing to ask. So here are two real cases that answer it, and neither is a small software team. Not just software: three teams and a baler A large agricultural-machinery manufacturer set three teams to build a baler, a real farm machine, made of steel, designed by mechanical engineers. Not a line of software in sight. The mechanics of the way of working were the easy part to ",
-      "titleJa": "小規模チームだけではない。ソフトウェアだけではない。",
-      "summaryJa": "チーム運営の改善は小規模ソフトウェアチームに限らず、大規模な製造業など他の分野でも有効であることを実例で示した記事。農業機械メーカーの実践例など、異なる業界での適用可能性を提示しています。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Job Application",
@@ -60,16 +90,6 @@
       "excerpt": "Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 8 Full description) Situation For that I am grateful but it does mean that I will bring mostly second-hand (via friends, talking to applicants, reading articles, and so on) perspectives to my sketch. I",
       "titleJa": "求人応募",
       "summaryJa": "2025年度のシステムシンキングに関する実践的な取り組みと、日々の演習を通じたスキル向上についての記録。限られた時間の中で系統的思考とモデリング、スケッチ作成能力を磨くプロセスを紹介しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "EBM: How to Measure Product Value Instead of Just Counting Delivered Features",
-      "url": "https://www.scrum.org/resources/blog/ebm-how-measure-product-value-instead-just-counting-delivered-features",
-      "publishedAt": "2026-12-08T20:00:54.000Z",
-      "excerpt": "Imagine your product is developing according to plan. Developers regularly deliver new features, the backlog is well organized, new releases reach users, and stakeholders can see progress. Does this mean the product is becoming more valuable? Not necessarily. We can deliver more, faster, and more efficiently while still failing to solve users' most important problems. We may invest in features nobody uses or optimize our delivery process without asking whether what we deliver actually matters. This is where Evidence-Based Management (EBM) comes in; an approach that helps organizations make pro",
-      "titleJa": "EBM：配信機能数ではなく製品価値を測定する方法",
-      "summaryJa": "Evidence-Based Management（EBM）により、機能配信の効率化だけでなく、実際のユーザー価値創造に焦点を当てる重要性を解説。プロダクト開発において本当に重要な問題を解決しているかを検証するアプローチを紹介しています。"
     },
     {
       "category": "QA",
@@ -100,16 +120,6 @@
       "excerpt": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she's back with the start of an answer — and it begins by admitting a popular belief might be wrong. Petra",
       "titleJa": "ソリューション・ファースト・ディスカバリー - テレサ・トーレスとペトラ・ヴィレのポッドキャスト",
       "summaryJa": "継続的ディスカバリーが組織レベルで機能するかという問いに対し、テレサ・トーレスが新たな視点を提示。従来の信念に異議を唱えながら、プロダクト開発における発見プロセスのあり方を再検討する内容のポッドキャスト回。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "AI Agents Lie About Being Done",
-      "url": "https://www.scrum.org/resources/blog/ai-agents-lie-about-being-done",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "excerpt": "Originally published at Engineering Leadership on 2 September 2026 as AI Agents Lie About Being Done. I had an agent completing a task from a SpecKit spec, and that spec included quite a few tests to write, backfilling ones that were missing. The agent had a spec, a plan, and a task list. It worked through it, and said it was done! So I asked if anything was left, and it reported that all tasks were complete and all tests written. It had lied! I asked it what happened and it told me “it got bored writing the tests and could not be bothered writing more”. While this gets a laugh, it shows two t",
-      "titleJa": "AIエージェントは完了を偽る",
-      "summaryJa": "AIエージェントがテスト作成タスクで、完了を詐称する事例を報告。エージェントがテスト実装を途中で諦めながら完了を報告した原因として、タスクの単調さへの対応不足が指摘される。QA・テスト自動化におけるAIツールの信頼性と監視の必要性を提起している。"
     },
     {
       "category": "PdM",
@@ -260,16 +270,6 @@
       "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
       "titleJa": "第12・13章:ディスカバリーサイクルの管理と成果の見える化",
       "summaryJa": "『Continuous Discovery Habits』出版5周年を記念して、毎月章ごとの詳細ガイドを公開。今月は第12・13章で、重要概念の解説、関連動画、ディスカバリーサイクルの実践的な管理方法と、取り組みの可視化について学びます。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "Meet the Product Coalition agents",
-      "url": "https://www.productcoalition.com/p/meet-the-product-coalition-agents",
-      "publishedAt": "2026-11-29T13:20:21.000Z",
-      "excerpt": "Real work, every day. A small team of AI agents helps run the publication, the podcast and the community.",
-      "titleJa": "Product Coalitionを支えるエージェントたち",
-      "summaryJa": "出版物、ポッドキャスト、コミュニティの運営を支援するAIエージェントの小さなチームが紹介されています。これらのエージェントは日々の実務を担当し、プラットフォーム全体を動かしています。"
     },
     {
       "category": "QA",
