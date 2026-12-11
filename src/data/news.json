@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-10T11:54:26.252Z",
+  "updatedAt": "2026-12-11T04:56:27.846Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Empiricism Asserts Itself Every Time Evidence Changes a Decision",
+      "url": "https://www.scrum.org/resources/blog/empiricism-asserts-itself-every-time-evidence-changes-decision",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "excerpt": "Think of the last Sprint Review that showed something the plan didn't expect. Did the plan change afterwards, or did someone explain the evidence away? From the Scrum Guide: \"Empiricism asserts that knowledge comes from experience and making decisions based on what is observed.\" In that sentence, asserts means stating something firmly. Cambridge gives the word a second meaning that shows what such a statement asks of you. To assert yourself is \"to behave in a way that expresses your confidence, importance, or power and earns you respect from others.\" Behave. Nobody earns respect by announcing ",
+      "titleJa": "経験的証拠がスプリントレビューの意思決定を左右する",
+      "summaryJa": "Scrum Guideの「経験主義」の原則を解説した記事。スプリントレビューで予期しない成果が現れた際、計画を改訂するか証拠を説明で済ませるかという選択が、真の経験主義の実践を示す。エビデンスに基づく意思決定とそれを実行する自信を持つことの重要性を強調している。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Zoom Call",
+      "url": "https://qahiccupps.blogspot.com/2026/12/zoom-call.html",
+      "publishedAt": "2026-12-10T16:56:37.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 10 Powers of 10 video and think about what kinds of systems play a role at the different scales. (Full description) Thoughts I've created a rough \"conceptual scale\" across",
+      "titleJa": "システム思考の実践：スケール視点の演習",
+      "summaryJa": "Ruth Malanのシステム思考学習プログラム「Advent of System Seeing」に取り組む記事。Day 10の「Powers of 10」演習を通じて、異なるスケールレベルで機能するシステムを認識するための思考方法を探索し、スケッチやモデリングスキルを磨いている。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -50,16 +70,6 @@
       "excerpt": "Serie Produktorganisation, Teil 2: Geldfluss & Steuerung · Teamzuschnitt & Zugehörigkeit Wie fliesst in einer Produktorganisation das Geld, und wie sind die Teams zugeschnitten? Dieser Artikel behandelt die Dimensionen Geldfluss & Steuerung sowie Teamzuschnitt & Zugehörigkeit. Er nimmt einen Einwand ernst, den ich in Budgetrunden häufig höre: «Ohne Projektbudget verliere ich die Kontrolle.» Die jährliche Budgetrunde Im September geht’s jeweils los. Ein unscheinbares Mail von Finance trudelt in den Posteingang: «Kickoff Budgetierung». Ein erstes Meeting mit dem Briefing, wie die Budgetierung di",
       "titleJa": "プロジェクト予算がない中で統制を保つ方法",
       "summaryJa": "プロダクト組織における資金流と統制について解説。「予算がないと統制できない」という一般的な懸念に対して、チーム設計と所属体制を工夫することで実現可能な方法論を示す。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Everyone’s Using AI. Why Isn’t It Showing Up in the Results?",
-      "url": "https://www.scrum.org/resources/blog/everyones-using-ai-why-isnt-it-showing-results",
-      "publishedAt": "2026-12-09T16:14:48.000Z",
-      "excerpt": "Image Your teams have AI tools. Most use them every day. Ask around, and people will tell you they are faster than ever. Then the quarterly review comes. Release dates haven’t moved much. The AI bill has. Nobody can quite say what the investment returned. If that gap feels familiar, you are not alone, and the problem is probably not the tools. Here are five versions of it we hear from technology leaders. See how many you recognize. 1. “We’re coding faster. So why aren’t we shipping faster?” Developers say AI has sped them up. Yet features still sit in review queues, wait on testing, and stall ",
-      "titleJa": "AIツール導入なのに成果が見えない理由",
-      "summaryJa": "チームがAIツールを導入して日々使用しているにもかかわらず、リリース時期や生産性に目に見える改善がない実例を紹介し、テクノロジーリーダーが直面する5つの課題パターンを解説しています。ツールではなく、戦略と運用の問題が根本原因である可能性を指摘しています。"
     },
     {
       "category": "QA",
@@ -220,16 +230,6 @@
       "excerpt": "Licensing data creates continuing obligations that the payload alone cannot explain.",
       "titleJa": "APIの価格設定が考慮すべきコスト要因",
       "summaryJa": "APIの価格設定には、ライセンスデータからもたらされる継続的な義務が存在し、ペイロード単体では説明できないコスト要因がある。APIのビジネスモデル構築時に、見落としやすい隠れたコストを含めた価格戦略を立てることの重要性を提示している。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Behind the Zines",
-      "url": "https://qahiccupps.blogspot.com/2026/12/behind-zines.html",
-      "publishedAt": "2026-12-05T08:25:57.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. Day 5 Draft some ideas for the first couple of pages of a zine that pulls out key points from the work done so far (days 1, 2, 3, 4). Start to shape them into a focus and a narrative. (Full description and examples) Ideas I guess most people view most systems at the abstraction level that suits their intended or actual use. We all pull zippers regularly but we mostly don't know much about the components inside the ",
-      "titleJa": "ジン作成を通じたシステム思考の実践",
-      "summaryJa": "著者がRuth Malanの「システム思考アドベント2025」に遅れて取り組み、システム思考、モデリング、スケッチング、ジン制作スキルを磨いた経験を共有。Day 5では、これまでの成果から重要なポイントを抽出し、ジンの最初のページを構成する際のアイデア出しと物語化のプロセスについて取り上げ、人々がシステムを異なる抽象度で認識することについて考察している。"
     },
     {
       "category": "PdM",
