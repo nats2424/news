@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-11T04:56:27.846Z",
+  "updatedAt": "2026-12-11T22:35:44.139Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "publishedAt": "2026-12-11T19:15:38.000Z",
+      "excerpt": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "titleJa": "GPT-6.3 Astraのレビュー：生産性革命の実態",
+      "summaryJa": "最新のAIモデルGPT-6.3 Astraの実践的なレビューです。Codex Persistent ModeやSubagent機能により、膨大なコード削除やBlenderアニメーション生成が自動化される様子を検証。開発効率の劇的な向上を実証しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Plan the project before you pick the solution: an eight-step roadmap",
+      "url": "https://rebelsguidetopm.com/plan-before-solution/",
+      "publishedAt": "2026-12-11T14:27:16.000Z",
+      "excerpt": "An extract from Plan It on Purpose for Business: A Project Planning and Process Design Playbook, by Greg Johll Greg Johll Many projects start with a solution. Someone says “we need a new system” or “fix the onboarding process,” and the project manager is asked for a plan and a date before anyone has agreed what the work is for or how success will be judged. Months later, people argue about whether the project worked, because they never agreed what “worked” meant. Scope creep, shifting requirements and a disappointed sponsor often trace back to that first week. The method in my book puts those ",
+      "titleJa": "ソリューション選択前にプロジェクト企画を：8ステップのロードマップ",
+      "summaryJa": "プロジェクト開始時に陥りやすい失敗パターンから学ぶ企画立案法を紹介しています。ソリューション優先ではなく、目的と成功定義の合意を最初に確立することで、スコープクリープや要件変更を防止できます。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Essential Role of Product Leaders When Transforming to AI-First Companies",
+      "url": "https://www.scrum.org/resources/blog/essential-role-product-leaders-when-transforming-ai-first-companies",
+      "publishedAt": "2026-12-11T09:35:39.000Z",
+      "excerpt": "Written by Robbin Schuurman, Head of Product - Xebia Academy BeNeLux at Xebia, and Hamza El Uamari, Head of Product Decision Intelligence at KLM Royal Dutch Airlines. In part two of this series, How we develop(ed) Product Strategy in the past, and how AI changes that, we looked at how product strategy is made, why a full backlog on its own does not prove any value, and how AI can be used as a research assistant, a thinking partner, and a critic. We closed off with a question: if AI can already generate more options, more research summaries, and more critique than your team can produce alone, w",
+      "titleJa": "AI時代のプロダクトリーダーに求められる役割",
+      "summaryJa": "AI活用を前提とした企業戦略に転換する際の、プロダクトリーダーの重要な役割を解説した記事です。AIが提供できる選択肢、リサーチ、批判的視点が人間のチーム能力を大きく超える現在、プロダクト戦略の立案方法はどう変わるべきかを考察しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Working Hard",
+      "url": "https://qahiccupps.blogspot.com/2026/12/working-hard.html",
+      "publishedAt": "2026-12-11T07:13:03.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 11 here, here) and find a way to represent a narrative that shows how it came to be. This can be textual or graphical. (Full description) Timeline I am interested in the h",
+      "titleJa": "システム思考を磨く：Ruth Malanの実践的アドベントカレンダー",
+      "summaryJa": "QAのプロフェッショナルがRuth Malanのシステムシーキング実践プログラムに取り組んでいます。システム思考、モデリング、スケッチングなどのスキルを日々のエクササイズを通じて習得しており、各課題を15～30分で完了させながら実践的な学びを得ています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -60,16 +100,6 @@
       "excerpt": "Separate the price concession from the future capacity your agreement spends",
       "titleJa": "ディスカウントは契約の一部に過ぎない",
       "summaryJa": "価格割引と将来の実行能力をどう関連付けるかが重要。割引だけに目を向けず、契約全体の価値と容量について整理することが必要。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Wie behalte ich ohne Projektbudget die Kontrolle?",
-      "url": "https://www.scrum.org/resources/blog/wie-behalte-ich-ohne-projektbudget-die-kontrolle",
-      "publishedAt": "2026-12-10T05:00:00.000Z",
-      "excerpt": "Serie Produktorganisation, Teil 2: Geldfluss & Steuerung · Teamzuschnitt & Zugehörigkeit Wie fliesst in einer Produktorganisation das Geld, und wie sind die Teams zugeschnitten? Dieser Artikel behandelt die Dimensionen Geldfluss & Steuerung sowie Teamzuschnitt & Zugehörigkeit. Er nimmt einen Einwand ernst, den ich in Budgetrunden häufig höre: «Ohne Projektbudget verliere ich die Kontrolle.» Die jährliche Budgetrunde Im September geht’s jeweils los. Ein unscheinbares Mail von Finance trudelt in den Posteingang: «Kickoff Budgetierung». Ein erstes Meeting mit dem Briefing, wie die Budgetierung di",
-      "titleJa": "プロジェクト予算がない中で統制を保つ方法",
-      "summaryJa": "プロダクト組織における資金流と統制について解説。「予算がないと統制できない」という一般的な懸念に対して、チーム設計と所属体制を工夫することで実現可能な方法論を示す。"
     },
     {
       "category": "QA",
@@ -193,16 +223,6 @@
     },
     {
       "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-      "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-      "publishedAt": "2026-12-06T13:31:28.000Z",
-      "excerpt": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
-      "titleJa": "急速に拡大する職種：なぜテック企業はForward Deployed Engineerを採用するのか",
-      "summaryJa": "Lenny's Newsletterでの94分間のポッドキャスト。Forward Deployed Engineeringがテック業界で最も成長している職種である理由と、その役割の重要性について、業界実践者の視点から解説している。"
-    },
-    {
-      "category": "PdM",
       "sourceName": "Product Coalition",
       "title": "My Agents Can Call Me. They Still Have to Prove the Work Is Done.",
       "url": "https://www.productcoalition.com/p/my-agents-can-call-me-they-still",
@@ -210,16 +230,6 @@
       "excerpt": "The Build: How I connected decisions by phone to work across Product Coalition.",
       "titleJa": "代理人の電話報告では不十分、実績証明が必須",
       "summaryJa": "Product Coalitionにおいて、電話を通じた意思決定とその実績証明プロセスの重要性について考察。組織内での信頼構築とアカウンタビリティの向上に向けた具体的なアプローチを紹介している。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Two Sides to Every Story",
-      "url": "https://qahiccupps.blogspot.com/2026/12/two-sides-to-every-story.html",
-      "publishedAt": "2026-12-06T08:49:34.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 6 Pick up the work from Day 5, revise your storyboard, and create pages 2-3 of your zine. (Full description) Sketches I was comfortable with my outline from yesterday and ",
-      "titleJa": "物事には二つの側面がある",
-      "summaryJa": "著者がシステムシンキングのための実践的な練習に取り組む経験を共有。Ruth Malanの「System Seeing」プログラムに参加し、スケッチやストーリーボード作成などの日々の練習を通じてシステム思考スキルを磨いている。各練習は15〜30分で行い、実践とブログ執筆のバランスを取っている。"
     },
     {
       "category": "PdM",
