@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-11T22:35:44.139Z",
+  "updatedAt": "2026-12-12T12:48:43.877Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Bending the Tools",
+      "url": "https://qahiccupps.blogspot.com/2026/12/bending-tools.html",
+      "publishedAt": "2026-12-12T08:38:56.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 12 Over the next two days create pages 4 and 5 of your zine. (See pages 2 and 3.) The suggestion is: reflect on the advent(ure), draw out insights, and ideas, and begin to",
+      "titleJa": "ツールを使いこなす",
+      "summaryJa": "Ruth Malanの「Advent of System Seeing」に参加した著者の経験から、システム思考とモデリングスキルを磨く実践について紹介。2026年版では1日15～30分の制限時間でシステム思考の日々の練習に取り組み、その過程をブログで発信している。ジン作成やスケッチを通じて、洞察やアイデアを引き出すプロセスを探索している。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -180,16 +190,6 @@
       "excerpt": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
       "titleJa": "AWSの新ツール、他のAIモデルが見落とした800以上のバグを発見",
       "summaryJa": "AWSが開発した新しいツールが、高度なAIモデルでも見落とす800以上のバグを検出したと発表。QAテストの精度向上を実現し、業界内で注目を集めている取り組みについて紹介される。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Cubistems Thinking",
-      "url": "https://qahiccupps.blogspot.com/2026/12/cubistems-thinking.html",
-      "publishedAt": "2026-12-07T16:47:54.000Z",
-      "excerpt": "Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 7 Pick a page from Unflattening and study it. Really study it. Take the full 15 minutes and push yourself to notice more and more. Focus on the meaning and what you learn about system seeing, and how t",
-      "titleJa": "システム思考の実践：2025年の日次練習",
-      "summaryJa": "Ruth Malanが提唱する「システム・シーイング」の2025年版アドベントカレンダーに取り組む実践的なレポート。毎日15～30分の制限時間で、システム思考とモデリング、スケッチングスキルを磨く日次エクササイズを通じて、より深い観察と理解を目指す取り組みが紹介されています。"
     },
     {
       "category": "PdM",
