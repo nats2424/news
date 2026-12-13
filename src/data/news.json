@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-12T12:48:43.877Z",
+  "updatedAt": "2026-12-13T07:09:55.455Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The First Missed Goal Shapes the Next Number",
+      "url": "https://www.scrum.org/resources/blog/first-missed-goal-shapes-next-number",
+      "publishedAt": "2026-12-13T07:00:00.000Z",
+      "excerpt": "Image Last week, in \"Rother's Test for a Sprint Goal,\" I admitted that no card or template fixes a Sprint Goal when a leader punishes missed goals. A team blamed for its first honest miss writes its next goal with a safe number, or with none, and I had no mechanism to offer. What I have instead, from the work I am part of right now, is a director who got that moment right. We missed a Sprint Goal. Mostly it was the environment, with vendor and integration trouble on top, and people were out. Everyone who was there worked long hours. The miss turned into a delay, and the delay came out in the S",
+      "titleJa": "最初のスプリントゴール未達が次のゴール設定に影響する",
+      "summaryJa": "リーダーがスプリントゴール未達を罰する組織では、チームが最初の失敗後に安全な目標を設定する傾向がある。著者は実例から、未達を建設的に受け止めたディレクターの対応が、チームの信頼と次のゴール設定にどう影響するかを分析している。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "McElligot's Tool",
+      "url": "https://qahiccupps.blogspot.com/2026/12/mcelligots-tool.html",
+      "publishedAt": "2026-12-13T06:56:59.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 13 Turn yesterday's drafts into pages 4 and 5 of your zine. (Full description) Zine My sketches turned reasonably faithfully into these two pages. Because I've been burned",
+      "titleJa": "システム思考を深める:McElligotのツール",
+      "summaryJa": "著者がRuth Malanのシステム思考実践プログラムに取り組み、スケッチやジン制作を通じてシステムモデリングスキルを磨いている。2026年版も進行中で、日々の練習課題に15〜30分の制限時間内で取り組みながら、その経験をブログで発信している。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "MPlaza PRINCE2® Practitioner Online Course Review (for 2027)",
+      "url": "https://rebelsguidetopm.com/mplaza-prince2-practitioner-online-course-review/",
+      "publishedAt": "2026-12-12T17:38:31.000Z",
+      "excerpt": "Welcome to my Mplaza PRINCE2® Practitioner review! I gained a lot of project management knowledge and confidence from doing my PRINCE2 course. It was a few years ago now, but the experience gave me the vocab, structure, and processes to confidently deliver projects. My PRINCE2 training experience I first passed the PRINCE2 exams in 2004, so I've got a lot of experience with both the training materials, content and using the approach in real life. BUT… it’s hugely important to choose a good quality PRINCE2 course. If I remember rightly, the training firm I used when I took the course again when",
+      "titleJa": "MPlaza PRINCE2実務者オンラインコース評価(2027年版)",
+      "summaryJa": "2004年にPRINCE2資格を取得した著者が、MplazaのPRINCE2実務者コースをレビューしている。長年の実務経験に基づき、プロジェクト管理の体系と実践スキルを習得するための質の高いコース選択の重要性を述べている。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Top 15 Books on Change Management (2027 edition)",
+      "url": "https://rebelsguidetopm.com/change-management-books/",
+      "publishedAt": "2026-12-12T17:36:59.000Z",
+      "excerpt": "Change management is so important for making sure that the change you deliver is embedded in the organization. In other words, if you want people to use what you create -- or to shift their ways of working to the new standards and processes you implement -- then you have to help them through the transition. Here's my list of top change management books for leaders. See this list (and some extras) on Amazon. Short on time? Buy Leading Change by John P. Kotter. It's my top pick. Managing Transitions by William and Susan Bridges is the next one I'd pick up if I were you or for a practical 'how to",
+      "titleJa": "変更管理の必読書トップ15(2027年版)",
+      "summaryJa": "組織に変化を定着させるために重要な変更管理に関する推奨書籍15冊を紹介。John P. KotterのLeading Changeをトップピックとし、実装した新プロセスへの移行を人々がスムーズに進めるための関連書籍をリストアップしている。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "publishedAt": "2026-12-12T16:54:41.000Z",
+      "excerpt": "Community Wisdom 309",
+      "titleJa": "コミュニティの知恵:昇進後の不安、B2B調査参加者の確保、他",
+      "summaryJa": "Lennyのニュースレター309号では、ディレクターへの昇進後の対応、B2B調査参加者のリクルーティング、LinkedInでの退職発表など、プロダクトマネージャーが直面する実践的な課題と解決策をコミュニティの経験から紹介している。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -92,16 +142,6 @@
       "summaryJa": "2年間でAIとの協働方法は大きく変わり、以前有効だった指示方法が機能しなくなっている。Scrumチームは計画から開発まで各段階でAIの役割をどう位置づけるか検討する必要がある。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Warum sich der Aufwand für das persönliche KI-Betriebssystem lohnt 🇩🇪",
-      "url": "https://www.scrum.org/resources/blog/warum-sich-der-aufwand-fur-das-personliche-ki-betriebssystem-lohnt",
-      "publishedAt": "2026-12-10T09:04:38.000Z",
-      "excerpt": "In Kürze: Vom Chatfenster zum System These: Das persönliche KI-Betriebssystem aus einfachen Markdown-Dateien für Kontext, Skills, Regeln und Korrekturen ist der nächste Schritt über die chatbasierte KI-Nutzung hinaus. Der Artikel erklärt, wie sein Nutzen mit der Zeit wächst, was es enthält, wo Praktiker ins Stocken geraten und wie Sie mit dem Aufbau Ihres persönlichen KI-Betriebssystems beginnen. Nach mehr als drei Jahren täglicher Arbeit mit KI wäre der schmerzlichste Verlust für mich kein Modell, sondern einige hundert einfache Textdateien, von denen die meisten aus Korrekturen entstanden si",
-      "titleJa": "個人用AIオペレーティングシステムの構築が価値を生む理由",
-      "summaryJa": "Markdownファイルを使った個人用AIオペレーティングシステムは、単なるチャット活用を超えた次のステップ。コンテキスト、スキル、ルール、修正を蓄積することで、AIとの協働効率が時間とともに向上する。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Product Coalition",
       "title": "The Discount Is Only Half the Deal",
@@ -130,16 +170,6 @@
       "excerpt": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
       "titleJa": "Metaview CTOが語るAI導入率90%達成の道のり",
       "summaryJa": "MetaviewのCTO Nick Mayhewが、Claude CodeセットアップとSlack agentの実装により、わずか1年でAI導入率を20%未満から90%近くまで高めた事例を紹介しています。MCPコネクタの活用が導入加速の鍵となったとのことです。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Job Application",
-      "url": "https://qahiccupps.blogspot.com/2026/12/job-application.html",
-      "publishedAt": "2026-12-08T21:43:42.000Z",
-      "excerpt": "Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 8 Full description) Situation For that I am grateful but it does mean that I will bring mostly second-hand (via friends, talking to applicants, reading articles, and so on) perspectives to my sketch. I",
-      "titleJa": "求人応募",
-      "summaryJa": "2025年度のシステムシンキングに関する実践的な取り組みと、日々の演習を通じたスキル向上についての記録。限られた時間の中で系統的思考とモデリング、スケッチ作成能力を磨くプロセスを紹介しています。"
     },
     {
       "category": "QA",
@@ -210,16 +240,6 @@
       "excerpt": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
       "titleJa": "段階的改善から次へ：『継続的ディスカバリー』最終章",
       "summaryJa": "Product Talkの「Continuous Discovery Habits」読書会の最終月。第14・15章で扱う段階的改善と反復プロセスについて、1年間の学習を総括しながら、実務でのプロダクト開発継続について考察します。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-      "publishedAt": "2026-12-07T13:02:54.000Z",
-      "excerpt": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
-      "titleJa": "Claude Codeで構築したAIアシスタントコーチ：Hoopsalytics",
-      "summaryJa": "Hoopsalyticsの共同創設者Bill DetteringとMike Murphyが、Claude Codeを使用して開発したAIアシスタントコーチについて解説。スコアボードをゲーム要約、ラインナップ提案、シューティングレポートに変換する機能を備えた、実践的なAI活用事例です。"
     },
     {
       "category": "PdM",
