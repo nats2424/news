@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-13T07:09:55.455Z",
+  "updatedAt": "2026-12-14T02:49:33.710Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "How to keep people coming back to the Sprint Review",
+      "url": "https://www.scrum.org/resources/blog/how-keep-people-coming-back-sprint-review",
+      "publishedAt": "2026-12-13T20:53:56.000Z",
+      "excerpt": "Image When you first started your Sprint Reviews, everybody came to them. But after a while, people stop coming. The good news is that this is usually fixable. Here’s how to make it worth their time again. 1) Keep it short I once went to a Sprint Review that was four hours long. The team had clearly put a lot of effort into it, but it was just soooo long. Afterward I asked one of the customers what she thought. She told me she stopped paying attention and multitasked for most of the meeting. The Scrum Guide sets a maximum timebox of four hours for a one-month Sprint. That’s a ceiling, not a ta",
+      "titleJa": "スプリントレビューに人を呼び戻す方法",
+      "summaryJa": "スプリントレビューの参加者減少という一般的な課題に対し、実践的な解決策を提示した記事。タイムボックスの最適化やステークホルダーの関与の工夫を含め、効果的で価値のあるレビュー運営の具体的なアプローチを説明しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Setting the Product Goal: A Practical Guide",
+      "url": "https://www.scrum.org/resources/blog/setting-product-goal-practical-guide",
+      "publishedAt": "2026-12-13T14:51:27.000Z",
+      "excerpt": "Image Summary A Product Goal works only when the people who must deliver it and the people who must back it have shaped it together. The 2020 Scrum Guide made the Product Goal the commitment for the Product Backlog, but says nothing about how one is created. This paper fills that gap with a practical approach drawn from helping many client teams set their Product Goals. It covers three things: Who should be involved: stakeholders, the Product Owner and the Developers, each represented and none acting alone. Two properties worth adding: a cadence, the timebox the Scrum Team and stakeholders giv",
+      "titleJa": "プロダクトゴール設定の実践ガイド",
+      "summaryJa": "2020年Scrum Guideでプロダクトゴールがプロダクトバックログのコミットメントとして定義されたが、その作成方法については未説明。本記事は、ステークホルダー・プロダクトオーナー・開発者が協働でプロダクトゴールを策定する実践的なアプローチを提供しています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "publishedAt": "2026-12-13T13:31:59.000Z",
+      "excerpt": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+      "titleJa": "AIが変えていないもの：Jeff Pattonの視点",
+      "summaryJa": "Lenny's Newsletterでのポッドキャスト対談。Jeff Pattonがユーザーストーリーテンプレートの廃止や「踊るクマウェア」という概念、優れたプロダクトチームが実践すべき2つの重要事項について議論しており、AI時代におけるプロダクト開発の本質に焦点を当てています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Coalition",
+      "title": "The Answer Was Right. How Much Help Did It Take?",
+      "url": "https://www.productcoalition.com/p/the-answer-was-right-how-much-help",
+      "publishedAt": "2026-12-13T09:00:57.000Z",
+      "excerpt": "The Build: What question-led agents are teaching me about observing learning.",
+      "titleJa": "正しい答えにたどり着くまで、どれだけのサポートが必要か",
+      "summaryJa": "質問主導型エージェントがどのように学習を観察することに貢献するかについて考察した記事。エージェントの意思決定プロセスと支援の程度に関する洞察を提供し、プロダクト開発における学習観察の重要性を解説しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Taylor Was Right About Your AI Agents: Six Management Thinkers for the People Who Run Them",
+      "url": "https://www.scrum.org/resources/blog/taylor-was-right-about-your-ai-agents-six-management-thinkers-people-who-run-them",
+      "publishedAt": "2026-12-13T08:28:49.000Z",
+      "excerpt": "TL;DR: Taylorism and AI If you specify your AI agents loosely and measure your people by license usage, prompt volume, and AI-generated output, you have applied Taylor’s Scientific Management to the wrong half of the system. Taylorism is based on explicit tasks, defined standards, and systematic experiments, which fit agents well. However, the people who direct and check those agents need something else, and six other management thinkers describe it: Mary Parker Follett, Peter Drucker, Russell Ackoff, Eliyahu M. Goldratt, Edgar Schein, and Amy Edmondson. Thesis: AI adoption in established orga",
+      "titleJa": "AIエージェント管理に求められる6つの経営思想",
+      "summaryJa": "AIエージェントの導入時に、科学的管理法（テイラリズム）が不適切に適用される課題を指摘。エージェントの指揮・監督者には、Follett、Drucker、Ackoff、Goldratt、Schein、Edmonsonといった6つの経営思想が必要であり、組織全体での適切なAI採用戦略の重要性を論じています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -102,16 +152,6 @@
       "summaryJa": "QAのプロフェッショナルがRuth Malanのシステムシーキング実践プログラムに取り組んでいます。システム思考、モデリング、スケッチングなどのスキルを日々のエクササイズを通じて習得しており、各課題を15～30分で完了させながら実践的な学びを得ています。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Empiricism Asserts Itself Every Time Evidence Changes a Decision",
-      "url": "https://www.scrum.org/resources/blog/empiricism-asserts-itself-every-time-evidence-changes-decision",
-      "publishedAt": "2026-12-10T23:00:00.000Z",
-      "excerpt": "Think of the last Sprint Review that showed something the plan didn't expect. Did the plan change afterwards, or did someone explain the evidence away? From the Scrum Guide: \"Empiricism asserts that knowledge comes from experience and making decisions based on what is observed.\" In that sentence, asserts means stating something firmly. Cambridge gives the word a second meaning that shows what such a statement asks of you. To assert yourself is \"to behave in a way that expresses your confidence, importance, or power and earns you respect from others.\" Behave. Nobody earns respect by announcing ",
-      "titleJa": "経験的証拠がスプリントレビューの意思決定を左右する",
-      "summaryJa": "Scrum Guideの「経験主義」の原則を解説した記事。スプリントレビューで予期しない成果が現れた際、計画を改訂するか証拠を説明で済ませるかという選択が、真の経験主義の実践を示す。エビデンスに基づく意思決定とそれを実行する自信を持つことの重要性を強調している。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Zoom Call",
@@ -120,26 +160,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 10 Powers of 10 video and think about what kinds of systems play a role at the different scales. (Full description) Thoughts I've created a rough \"conceptual scale\" across",
       "titleJa": "システム思考の実践：スケール視点の演習",
       "summaryJa": "Ruth Malanのシステム思考学習プログラム「Advent of System Seeing」に取り組む記事。Day 10の「Powers of 10」演習を通じて、異なるスケールレベルで機能するシステムを認識するための思考方法を探索し、スケッチやモデリングスキルを磨いている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "How frontier AI models can impact development with Scrum?",
-      "url": "https://www.scrum.org/resources/blog/how-frontier-ai-models-can-impact-development-scrum",
-      "publishedAt": "2026-12-10T11:07:08.000Z",
-      "excerpt": "In two years, much of what we learned about working with AI has expired: asking the model to think step by step, writing rules in capital letters, preparing long specifications, building chains of agents. Each new model has made a layer of instructions unnecessary. I have written up the detail of what stops working at each leap, and what to do instead, in What expires with each AI model (in Spanish). Here I want to look at something else: what changes for a Scrum Team with each of those leaps. What AI does in planning, in refinement and in development, what stays with people, and what happens ",
-      "titleJa": "最先端のAIモデルはScrumでの開発にどう影響するか",
-      "summaryJa": "AIモデルが急速に進化する中で、プロンプトエンジニアリングなどの手法が陳腐化している。Scrumチームが計画、リファインメント、開発の各フェーズでAIの活用方法を再考する必要がある。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Qué cambia en Scrum con cada salto de los modelos de IA",
-      "url": "https://www.scrum.org/resources/blog/que-cambia-en-scrum-con-cada-salto-de-los-modelos-de-ia",
-      "publishedAt": "2026-12-10T11:02:09.000Z",
-      "excerpt": "En dos años, buena parte de lo que aprendimos para trabajar con IA ha caducado: pedirle que piense paso a paso, escribir reglas en mayúsculas, preparar especificaciones largas, montar cadenas de agentes. Cada modelo nuevo ha hecho innecesaria una capa de instrucciones. El detalle de qué deja de funcionar en cada salto, y qué hacer en su lugar, lo he contado en Prompt engineering, specs y agentes de IA: qué caduca con cada modelo. Aquí quiero mirar otra cosa: qué cambia para un equipo Scrum con cada uno de esos saltos. Qué hace la IA en la planificación, en el refinamiento y en el desarrollo, q",
-      "titleJa": "AIモデルの飛躍で何が変わるのか",
-      "summaryJa": "2年間でAIとの協働方法は大きく変わり、以前有効だった指示方法が機能しなくなっている。Scrumチームは計画から開発まで各段階でAIの役割をどう位置づけるか検討する必要がある。"
     },
     {
       "category": "PdM",
@@ -223,16 +243,6 @@
     },
     {
       "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-      "publishedAt": "2026-12-07T16:01:47.000Z",
-      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "titleJa": "AI活用：バスケットボールコーチが意思決定に活かす事例",
-      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、2人のバスケットボールコーチがAIを選手起用やプラクティス計画の意思決定に活用する方法を紹介。実践的なAI導入事例から、プロダクトマネジメントの視点で学べる内容です。"
-    },
-    {
-      "category": "PdM",
       "sourceName": "Product Talk (Teresa Torres)",
       "title": "Chs. 14 & 15: Start Small and Iterate",
       "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
@@ -260,16 +270,6 @@
       "excerpt": "Licensing data creates continuing obligations that the payload alone cannot explain.",
       "titleJa": "APIの価格設定が考慮すべきコスト要因",
       "summaryJa": "APIの価格設定には、ライセンスデータからもたらされる継続的な義務が存在し、ペイロード単体では説明できないコスト要因がある。APIのビジネスモデル構築時に、見落としやすい隠れたコストを含めた価格戦略を立てることの重要性を提示している。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "When Shipping Stopped Meaning Launching",
-      "url": "https://www.productcoalition.com/p/when-shipping-stopped-meaning-launching",
-      "publishedAt": "2026-12-02T10:10:35.000Z",
-      "excerpt": "From launch announcements to selective exposure, the release decision still needs an owner.",
-      "titleJa": "リリース定義の曖昧化とリリース判断の責任所在",
-      "summaryJa": "「シップ」の意味が変化し、単なるローンチから選別的な露出へシフトしている現状を分析。リリース判断に対して明確なオーナーシップを持つ必要性を提唱しており、プロダクト組織における重要な意思決定プロセスについて論じています。"
     },
     {
       "category": "QA",
