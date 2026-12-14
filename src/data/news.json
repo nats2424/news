@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-14T02:49:33.710Z",
+  "updatedAt": "2026-12-14T23:46:25.569Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "The AI-ready PMO: what to track when part of your workforce is software",
+      "url": "https://rebelsguidetopm.com/ai-ready-pmo/",
+      "publishedAt": "2026-12-14T16:54:22.000Z",
+      "excerpt": "Something is changing in portfolio reporting, and it’s about who is doing the work. Or rather, what is doing the work. AI in the PMO is a given today, and yet your dashboards were probably built for a human-only workforce. I know I’m not alone in using AI tools for project work. I have scheduled jobs that run weekly and monthly, doing tasks like checking for updates in one place then taking action in another tool if an update is found, and drafting documentation to a regular schedule. The State of AI in Portfolio Management report from Tempo concludes that while 91% of organizations are piloti",
+      "titleJa": "AI時代のPMOダッシュボード設計",
+      "summaryJa": "ポートフォリオ管理においてAIツールが組み込まれる時代に、既存の人間中心のダッシュボード設計では対応不十分であることを指摘。AIが定期的に実行するタスクや自動化されたワークフローの可視化方法について考察し、Tempo社のレポートを引用している。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "publishedAt": "2026-12-14T16:01:57.000Z",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "titleJa": "AI導入企業の実例から学ぶ最新活用法",
+      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、GPT-6.3 Astraのレビューと、AI導入率90%を達成したMetaviewの事例を紹介。エンタープライズレベルでのAI活用の実態について探索するポッドキャストの週間コンテンツ。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Remarkably Difficult",
+      "url": "https://qahiccupps.blogspot.com/2026/12/remarkably-difficult.html",
+      "publishedAt": "2026-12-14T08:26:28.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 14 Full description) Signals and Levers Day 6 last year) and I have Signals and Levers sitting next in the To Read pile I went with option 2, on chapter 5's Visualizing In",
+      "titleJa": "システム思考の実践的スキルを磨く",
+      "summaryJa": "Ruth Malanのシステム思考トレーニングに取り組む著者の経験を綹介。1日15〜30分の制約のなか、モデリングやスケッチなどのシステム思考スキルを日々実践している。思考を整理しながらブログで発信する試みについて述べられている。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -10,6 +40,36 @@
       "excerpt": "Image When you first started your Sprint Reviews, everybody came to them. But after a while, people stop coming. The good news is that this is usually fixable. Here’s how to make it worth their time again. 1) Keep it short I once went to a Sprint Review that was four hours long. The team had clearly put a lot of effort into it, but it was just soooo long. Afterward I asked one of the customers what she thought. She told me she stopped paying attention and multitasked for most of the meeting. The Scrum Guide sets a maximum timebox of four hours for a one-month Sprint. That’s a ceiling, not a ta",
       "titleJa": "スプリントレビューに人を呼び戻す方法",
       "summaryJa": "スプリントレビューの参加者減少という一般的な課題に対し、実践的な解決策を提示した記事。タイムボックスの最適化やステークホルダーの関与の工夫を含め、効果的で価値のあるレビュー運営の具体的なアプローチを説明しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Brain Sensei CAPM Review (for 2027 exam)",
+      "url": "https://rebelsguidetopm.com/brain-sensei-capm-review/",
+      "publishedAt": "2026-12-13T17:39:00.000Z",
+      "excerpt": "Looking for Certified Associate in Project Management (CAPM)® training for your PMI certification? You’re probably checking out a lot of training options and you’re here because you want to know if Brain Sensei is right for you. It might be… I’ve been through the course and I’ve got opinions about Brain Sensei! In this review of Brain Sensei’s CAPM training, I’ll share who the course is most appropriate for, what to expect, the cost, the pros and cons and all the features you get included. I’ve been working as a project manager for over 20 years (gulp) and I’ve written a pile of books about it",
+      "titleJa": "Brain Sensei CAPM試験対策講座の詳細評価",
+      "summaryJa": "PMI認定資格・CAPM試験対策講座「Brain Sensei」の包括的レビュー。20年以上の実務経験を持つ著者が、コース内容、費用、メリット・デメリット、対象者を詳細に解説。試験合格を目指す受講者の判断材料を提供している。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "MPlaza PRINCE2® Foundation Online Course Review (for 2027)",
+      "url": "https://rebelsguidetopm.com/mplaza-prince2-foundation-online-course/",
+      "publishedAt": "2026-12-13T17:38:11.000Z",
+      "excerpt": "Welcome to my Mplaza PRINCE2® Foundation review! I owe a lot of my confidence as a project manager to the PRINCE2 course I took many years ago (I took it the first time in 2004). The training gave me all the basics, the jargon, and ability to plan and manage a project. BUT… it’s hugely important to choose a good quality course. I’ve lost count of the number of people who have had bad experiences with PRINCE2 training providers… and that’s a lot of wasted money. In this PRINCE2 Foundation Management Plaza review for soon-to-be project managers, I’ll share: Whether the course lives up to the hyp",
+      "titleJa": "MPlaza PRINCE2基礎講座レビューと講座選びのポイント",
+      "summaryJa": "PRINCE2基礎資格取得向けオンライン講座「MPlaza」を、2004年以来のPRINCE2実践者が評価。質の高い講座選択の重要性を強調し、講座の実態が期待値に合致しているかを実務的な視点からレビューしている。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Best PRINCE2 books for 2027 (including PRINCE2 Agile books)",
+      "url": "https://rebelsguidetopm.com/prince2-books/",
+      "publishedAt": "2026-12-13T17:37:29.000Z",
+      "excerpt": "The PRINCE2® certification exam is tricky to pass because of the style of objective testing and the number of questions you have to answer. But PRINCE2® itself is not a difficult method to learn – and the official manual is actually pretty easy to follow and understand. The latest manual, that came out in 2023 (you'll hear this called PRINCE2 7) edition is even easier to read, and I feel like I can say that with some confidence as I was one of the reviewers for the text. When I did my Foundation and Practitioner exams, I only used the two official PRINCE2® handbooks: :arrow: Managing Successfu",
+      "titleJa": "2027年版PRINCE2参考書ガイド（Agile対応）",
+      "summaryJa": "PRINCE2試験対策における推奨参考書を紹介。2023年改訂版（PRINCE2 7）が読みやすくなったこと、公式ハンドブックが実務的で理解しやすいことを強調。著者自身が試験合格時に活用した学習教材について紹介している。"
     },
     {
       "category": "PjM",
@@ -82,16 +142,6 @@
       "summaryJa": "2004年にPRINCE2資格を取得した著者が、MplazaのPRINCE2実務者コースをレビューしている。長年の実務経験に基づき、プロジェクト管理の体系と実践スキルを習得するための質の高いコース選択の重要性を述べている。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "Top 15 Books on Change Management (2027 edition)",
-      "url": "https://rebelsguidetopm.com/change-management-books/",
-      "publishedAt": "2026-12-12T17:36:59.000Z",
-      "excerpt": "Change management is so important for making sure that the change you deliver is embedded in the organization. In other words, if you want people to use what you create -- or to shift their ways of working to the new standards and processes you implement -- then you have to help them through the transition. Here's my list of top change management books for leaders. See this list (and some extras) on Amazon. Short on time? Buy Leading Change by John P. Kotter. It's my top pick. Managing Transitions by William and Susan Bridges is the next one I'd pick up if I were you or for a practical 'how to",
-      "titleJa": "変更管理の必読書トップ15(2027年版)",
-      "summaryJa": "組織に変化を定着させるために重要な変更管理に関する推奨書籍15冊を紹介。John P. KotterのLeading Changeをトップピックとし、実装した新プロセスへの移行を人々がスムーズに進めるための関連書籍をリストアップしている。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
@@ -120,16 +170,6 @@
       "excerpt": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
       "titleJa": "GPT-6.3 Astraのレビュー：生産性革命の実態",
       "summaryJa": "最新のAIモデルGPT-6.3 Astraの実践的なレビューです。Codex Persistent ModeやSubagent機能により、膨大なコード削除やBlenderアニメーション生成が自動化される様子を検証。開発効率の劇的な向上を実証しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "Plan the project before you pick the solution: an eight-step roadmap",
-      "url": "https://rebelsguidetopm.com/plan-before-solution/",
-      "publishedAt": "2026-12-11T14:27:16.000Z",
-      "excerpt": "An extract from Plan It on Purpose for Business: A Project Planning and Process Design Playbook, by Greg Johll Greg Johll Many projects start with a solution. Someone says “we need a new system” or “fix the onboarding process,” and the project manager is asked for a plan and a date before anyone has agreed what the work is for or how success will be judged. Months later, people argue about whether the project worked, because they never agreed what “worked” meant. Scope creep, shifting requirements and a disappointed sponsor often trace back to that first week. The method in my book puts those ",
-      "titleJa": "ソリューション選択前にプロジェクト企画を：8ステップのロードマップ",
-      "summaryJa": "プロジェクト開始時に陥りやすい失敗パターンから学ぶ企画立案法を紹介しています。ソリューション優先ではなく、目的と成功定義の合意を最初に確立することで、スコープクリープや要件変更を防止できます。"
     },
     {
       "category": "PjM",
@@ -172,16 +212,6 @@
       "summaryJa": "価格割引と将来の実行能力をどう関連付けるかが重要。割引だけに目を向けず、契約全体の価値と容量について整理することが必要。"
     },
     {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Human Resources",
-      "url": "https://qahiccupps.blogspot.com/2026/12/human-resources.html",
-      "publishedAt": "2026-12-09T14:11:53.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 9 yesterday's system drawing and zoom in on it. Again, add in people, entities, interactions, and annotate with brief details. (Full description) Sketch I decided to focus",
-      "titleJa": "システム思考の実践と人的要素の可視化",
-      "summaryJa": "Ruth Malanのシステム思考トレーニングに取り組む中で、システム図にヒト、エンティティ、相互作用を追加し、詳細にアノテーションを施す練習について述べています。限られた時間内で日々の練習に取り組みながら、ブログ記事にまとめる工夫をしています。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
@@ -200,16 +230,6 @@
       "excerpt": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
       "titleJa": "AI生成テストがCIを遅くしている？削除するのは間違った対策です",
       "summaryJa": "AIエージェントが何も検出しないテストを書いている場合、その対策について解説するエピソード。単にテストを削除するのではなく、AI生成テストの質と有効性を見直す必要があることを強調しています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "The management training you never got",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "publishedAt": "2026-12-08T14:31:17.000Z",
-      "excerpt": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
-      "titleJa": "あなたが受けなかったマネジメント研修",
-      "summaryJa": "優れたマネージャーに必要なスキル・戦略・視点を評価する「マネジメント・プリズム」という9つの問いを紹介。管理職が実務の中で習得すべき能力を体系的に捉え直し、自己評価や組織開発に活用できるフレームワークを提示している。"
     },
     {
       "category": "PdM",
@@ -312,16 +332,6 @@
       "summaryJa": "Leapworkの Donovan Brady が、AI コーディングエージェントが自動生成したテストケースの検証プロセスについて解説。自動生成されたテストの品質保証と検証責任の分担について、実践的な観点から議論しています。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "8 Levers of change: How to make change stick on your project",
-      "url": "https://rebelsguidetopm.com/the-8-levers-of-change/",
-      "publishedAt": "2026-11-24T15:46:31.000Z",
-      "excerpt": "In their book, Leading Successful Change: 8 Keys to Making Change Work, Gregory P. Shea and Cassie A. Solomon talk about the 8 things that you should be targeting if you want the change management effort on your project to stick. They say that if your project isn’t addressing at least 4 of these elements, then the change is doomed to fail. People will slip back into their old ways. Moving any one of these 8 Levers of Change will alter the work environment in specific ways and send a different set of cues to those who inhabit that environment,\" write Shea and Solomon. \"Change enough levers enou",
-      "titleJa": "変化を定着させる8つのレバー：プロジェクトでの変化を成功させる方法",
-      "summaryJa": "プロジェクトマネジメントの専門家が、変化管理を成功させるための8つの重要要素を紹介。これらの要素のうち最低4つに取り組まなければ変化は失敗に終わると指摘。複数のレバーを動かすことで作業環境に具体的な影響を与え、プロジェクトメンバーに適切なシグナルを送ることができます。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Product Talk (Teresa Torres)",
       "title": "Bugs - All Things Product Podcast with Teresa Torres & Petra Wille",
@@ -330,16 +340,6 @@
       "excerpt": "Listen to this episode on: Spotify | Apple Podcasts In a world of AI products, what even counts as a “bug” — and can you still promise to fix it? Petra Wille and Teresa Torres take on a word that’s quietly breaking down in the age of",
       "titleJa": "AI時代におけるバグの定義を再考する",
       "summaryJa": "AI製品が普及する中で、「バグ」の定義が曖昧になりつつあることを探索するポッドキャスト。Teresa TorresとPetra Willeが、AIプロダクトにおける品質保証と修正可能性の課題について議論している。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "ROM estimates: Example and calculator",
-      "url": "https://rebelsguidetopm.com/rom-estimate/",
-      "publishedAt": "2026-11-23T14:35:11.000Z",
-      "excerpt": "What is a ROM estimate? A rough order of magnitude estimate is used to give you a very high level view of potential project costs. Ideally, you’d be able to provide a definitive estimate, carefully created from loads of input from subject matter experts and plenty of research on past projects and their budgets. But in reality, we rarely have the time or luxury of being able to provide that level of estimate at the earliest stage of project. A ROM estimate is useful when you need to make a decision before you have enough information for a detailed estimate. It gives you an early indication of l",
-      "titleJa": "ROM見積もり: 事例と計算ツール",
-      "summaryJa": "プロジェクトの初期段階で用いるざっくり見積もり(ROM見積もり)の目的と活用方法を解説。詳細情報が不足している状況での意思決定を支援する見積もり手法を紹介。"
     }
   ]
 }
