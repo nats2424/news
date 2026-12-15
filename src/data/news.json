@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-14T23:46:25.569Z",
+  "updatedAt": "2026-12-15T17:25:31.458Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "excerpt": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI. So for the final episode of the year, she and Petra open up their own lab notebooks. In this year-",
+      "titleJa": "2026年振り返り:プロダクトリーダーたちのAI実験ノート",
+      "summaryJa": "Teresa TorresとPetra Willeが、2027年のプロダクト開発で学びたいテーマについてリーダーの意見を集約。すべての回答がAIに関連するもので、両者が自らの実験ノートを開いて知見を共有するエピソードです。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Your Evolving Definition of Done",
+      "url": "https://www.scrum.org/resources/blog/your-evolving-definition-done",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "excerpt": "Originally published at Engineering Leadership on 31 March 2025 as Your Evolving Definition of Done. The Definition of Done (DoD) is not a static artefact; it evolves over time as a Scrum Team gains experience and capability. While the Scrum Guide acknowledges that teams may refine their DoD to improve product quality, there’s an often overlooked piece: Organisations should also provide an organisational Definition of Done that reflects their needs. This organisational perspective ensures that Scrum Teams build on a solid foundation, aligning technical execution with strategic goals. The Defin",
+      "titleJa": "進化するDoD:スクラムチームの品質基準の磨き方",
+      "summaryJa": "定義of Done(DoD)は静的なものではなく、スクラムチームの経験と能力に応じて進化すべきもの。個別チームのDoD改善だけでなく、組織全体の基準を設定することで、技術的実行と戦略目標の整合性を確保する重要性が論じられています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "publishedAt": "2026-12-15T13:31:52.000Z",
+      "excerpt": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+      "titleJa": "Googleの躍進:DeepMindの年間最高モデル「Neon」誕生まで",
+      "summaryJa": "GoogleがDeepMindと共同で開発した年間モデル「Neon」のリリースに至るまでの過程と戦略について掘り下げたエピソード。Googleがどのようにして競争力を回復し、AI領域での優位性を確立したかが語られています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "A Wolf's Tale",
+      "url": "https://qahiccupps.blogspot.com/2026/12/a-wolfs-tale.html",
+      "publishedAt": "2026-12-15T12:48:00.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 15 Practice using causal loop diagrams based on what we learned yesterday. A series of suggested systems to model are provided. If you have time afterwards, step back and ",
+      "titleJa": "システム思考でテスト実践を深掘る",
+      "summaryJa": "Ruth Malanの「System Seeing Advent」に取り組んだ経験をもとに、システム思考とモデリング、スケッチングの実践について語られています。2026年版では毎日の練習に取り組み、因果ループ図の作成などを通じてQAスキルを磨いている様子が紹介されています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Upstream Trap",
+      "url": "https://www.scrum.org/resources/blog/upstream-trap",
+      "publishedAt": "2026-12-14T23:49:20.000Z",
+      "excerpt": "This is part 2 of 4 in a series about product development teams with AI agents (agentic SDLC). The other parts are linked at the end. The slowest part is now upstream of code In companies on the frontier of agentic software production, the slowest part of delivering software is no longer the developers. It is the work done before code is written. * Ideation ↓ * Deciding whether to buy or build ↓ * Procurement or internal resourcing ↓ * Goal alignment ↓ * Requirements alignment ↓ * “Prompt” For decades, large organizations staffed roles and departments that orbit the delivery teams: business an",
+      "titleJa": "AIエージェント時代のボトルネック:コード前工程の肥大化",
+      "summaryJa": "AIエージェント活用の最前線で、ソフトウェア開発最大のボトルネックが開発工程からコード前の準備工程へシフトしている現象を分析。要件定義、目標整合、リソース配置などの上流工程の最適化が、今後の組織課題として浮上しています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
@@ -20,6 +70,16 @@
       "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
       "titleJa": "AI導入企業の実例から学ぶ最新活用法",
       "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、GPT-6.3 Astraのレビューと、AI導入率90%を達成したMetaviewの事例を紹介。エンタープライズレベルでのAI活用の実態について探索するポッドキャストの週間コンテンツ。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "From One Pilot Team to a New Operating Model: A Pharma Commercial Organization's Agile Journey",
+      "url": "https://www.scrum.org/resources/blog/one-pilot-team-new-operating-model-pharma-commercial-organizations-agile-journey",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "excerpt": "It started with a single brand team. About a year later, the whole commercial organization had a new operating model, built around cross-functional teams, quarterly OKRs and Scrum. A few months after that, the pandemic put it to the test. This is the second case study in the series, and the one closest to an enterprise program. In the previous post, I described a field organization that grew from five to more than a hundred cross-functional teams, and let each therapeutic area (or business unit) decide how far to go. This second case is different. It also started small and expanded to dozens o",
+      "titleJa": "医薬品企業のアジャイル変革:パイロットから全社オペレーティングモデルへ",
+      "summaryJa": "1つのブランドチームから始まったアジャイル導入が、約1年で商業組織全体のOKR・スクラムベースの新オペレーティングモデルへ進化。複数の部門にまたがるスケーリング成功事例が、パンデミック下での実践を通じて検証された事例研究です。"
     },
     {
       "category": "QA",
@@ -102,26 +162,6 @@
       "summaryJa": "質問主導型エージェントがどのように学習を観察することに貢献するかについて考察した記事。エージェントの意思決定プロセスと支援の程度に関する洞察を提供し、プロダクト開発における学習観察の重要性を解説しています。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Taylor Was Right About Your AI Agents: Six Management Thinkers for the People Who Run Them",
-      "url": "https://www.scrum.org/resources/blog/taylor-was-right-about-your-ai-agents-six-management-thinkers-people-who-run-them",
-      "publishedAt": "2026-12-13T08:28:49.000Z",
-      "excerpt": "TL;DR: Taylorism and AI If you specify your AI agents loosely and measure your people by license usage, prompt volume, and AI-generated output, you have applied Taylor’s Scientific Management to the wrong half of the system. Taylorism is based on explicit tasks, defined standards, and systematic experiments, which fit agents well. However, the people who direct and check those agents need something else, and six other management thinkers describe it: Mary Parker Follett, Peter Drucker, Russell Ackoff, Eliyahu M. Goldratt, Edgar Schein, and Amy Edmondson. Thesis: AI adoption in established orga",
-      "titleJa": "AIエージェント管理に求められる6つの経営思想",
-      "summaryJa": "AIエージェントの導入時に、科学的管理法（テイラリズム）が不適切に適用される課題を指摘。エージェントの指揮・監督者には、Follett、Drucker、Ackoff、Goldratt、Schein、Edmonsonといった6つの経営思想が必要であり、組織全体での適切なAI採用戦略の重要性を論じています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The First Missed Goal Shapes the Next Number",
-      "url": "https://www.scrum.org/resources/blog/first-missed-goal-shapes-next-number",
-      "publishedAt": "2026-12-13T07:00:00.000Z",
-      "excerpt": "Image Last week, in \"Rother's Test for a Sprint Goal,\" I admitted that no card or template fixes a Sprint Goal when a leader punishes missed goals. A team blamed for its first honest miss writes its next goal with a safe number, or with none, and I had no mechanism to offer. What I have instead, from the work I am part of right now, is a director who got that moment right. We missed a Sprint Goal. Mostly it was the environment, with vendor and integration trouble on top, and people were out. Everyone who was there worked long hours. The miss turned into a delay, and the delay came out in the S",
-      "titleJa": "最初のスプリントゴール未達が次のゴール設定に影響する",
-      "summaryJa": "リーダーがスプリントゴール未達を罰する組織では、チームが最初の失敗後に安全な目標を設定する傾向がある。著者は実例から、未達を建設的に受け止めたディレクターの対応が、チームの信頼と次のゴール設定にどう影響するかを分析している。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "McElligot's Tool",
@@ -172,16 +212,6 @@
       "summaryJa": "最新のAIモデルGPT-6.3 Astraの実践的なレビューです。Codex Persistent ModeやSubagent機能により、膨大なコード削除やBlenderアニメーション生成が自動化される様子を検証。開発効率の劇的な向上を実証しています。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Essential Role of Product Leaders When Transforming to AI-First Companies",
-      "url": "https://www.scrum.org/resources/blog/essential-role-product-leaders-when-transforming-ai-first-companies",
-      "publishedAt": "2026-12-11T09:35:39.000Z",
-      "excerpt": "Written by Robbin Schuurman, Head of Product - Xebia Academy BeNeLux at Xebia, and Hamza El Uamari, Head of Product Decision Intelligence at KLM Royal Dutch Airlines. In part two of this series, How we develop(ed) Product Strategy in the past, and how AI changes that, we looked at how product strategy is made, why a full backlog on its own does not prove any value, and how AI can be used as a research assistant, a thinking partner, and a critic. We closed off with a question: if AI can already generate more options, more research summaries, and more critique than your team can produce alone, w",
-      "titleJa": "AI時代のプロダクトリーダーに求められる役割",
-      "summaryJa": "AI活用を前提とした企業戦略に転換する際の、プロダクトリーダーの重要な役割を解説した記事です。AIが提供できる選択肢、リサーチ、批判的視点が人間のチーム能力を大きく超える現在、プロダクト戦略の立案方法はどう変わるべきかを考察しています。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Working Hard",
@@ -192,16 +222,6 @@
       "summaryJa": "QAのプロフェッショナルがRuth Malanのシステムシーキング実践プログラムに取り組んでいます。システム思考、モデリング、スケッチングなどのスキルを日々のエクササイズを通じて習得しており、各課題を15～30分で完了させながら実践的な学びを得ています。"
     },
     {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Zoom Call",
-      "url": "https://qahiccupps.blogspot.com/2026/12/zoom-call.html",
-      "publishedAt": "2026-12-10T16:56:37.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 10 Powers of 10 video and think about what kinds of systems play a role at the different scales. (Full description) Thoughts I've created a rough \"conceptual scale\" across",
-      "titleJa": "システム思考の実践：スケール視点の演習",
-      "summaryJa": "Ruth Malanのシステム思考学習プログラム「Advent of System Seeing」に取り組む記事。Day 10の「Powers of 10」演習を通じて、異なるスケールレベルで機能するシステムを認識するための思考方法を探索し、スケッチやモデリングスキルを磨いている。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Product Coalition",
       "title": "The Discount Is Only Half the Deal",
@@ -210,16 +230,6 @@
       "excerpt": "Separate the price concession from the future capacity your agreement spends",
       "titleJa": "ディスカウントは契約の一部に過ぎない",
       "summaryJa": "価格割引と将来の実行能力をどう関連付けるかが重要。割引だけに目を向けず、契約全体の価値と容量について整理することが必要。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "publishedAt": "2026-12-09T13:02:44.000Z",
-      "excerpt": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
-      "titleJa": "Metaview CTOが語るAI導入率90%達成の道のり",
-      "summaryJa": "MetaviewのCTO Nick Mayhewが、Claude CodeセットアップとSlack agentの実装により、わずか1年でAI導入率を20%未満から90%近くまで高めた事例を紹介しています。MCPコネクタの活用が導入加速の鍵となったとのことです。"
     },
     {
       "category": "QA",
@@ -330,16 +340,6 @@
       "excerpt": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on […]",
       "titleJa": "AIコーディングエージェントが書いたテスト、誰が検証する？",
       "summaryJa": "Leapworkの Donovan Brady が、AI コーディングエージェントが自動生成したテストケースの検証プロセスについて解説。自動生成されたテストの品質保証と検証責任の分担について、実践的な観点から議論しています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "Bugs - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/bugs-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "publishedAt": "2026-11-24T14:00:00.000Z",
-      "excerpt": "Listen to this episode on: Spotify | Apple Podcasts In a world of AI products, what even counts as a “bug” — and can you still promise to fix it? Petra Wille and Teresa Torres take on a word that’s quietly breaking down in the age of",
-      "titleJa": "AI時代におけるバグの定義を再考する",
-      "summaryJa": "AI製品が普及する中で、「バグ」の定義が曖昧になりつつあることを探索するポッドキャスト。Teresa TorresとPetra Willeが、AIプロダクトにおける品質保証と修正可能性の課題について議論している。"
     }
   ]
 }
