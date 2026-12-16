@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-16T08:13:37.795Z",
+  "updatedAt": "2026-12-16T20:31:03.272Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+      "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+      "publishedAt": "2026-12-16T14:05:00.000Z",
+      "excerpt": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week. That's why I created a discussion guide for Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "titleJa": "ディスカッションガイド：プロダクトディスカバリーは3つの起点から始められる",
+      "summaryJa": "プロダクトディスカバリーの記事を読んだ後、チーム・プロダクト・週次計画にどう活かすかが重要です。Teresa Torresが作成したディスカッションガイドは、ソリューション・ニーズ・アウトカムのいずれかから始めるディスカバリーのアプローチを、チームで実践的に検討するための手引きです。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "url": "https://www.producttalk.org/where-discovery-starts/",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "excerpt": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered. And they feel like they",
+      "titleJa": "プロダクトディスカバリーの3つの起点：ソリューション、ニーズ、アウトカム",
+      "summaryJa": "多くのチームは何から始めるべきか分からず、ステークホルダーから指示されるままになっています。ディスカバリーの習慣がないよりはあった方が良いですが、本来はチームが自律的に判断し、ソリューション・ニーズ・アウトカムのいずれかを起点にディスカバリーを推進することが重要です。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Sprint Validates Goals and Outcomes, Also with Agentic AI",
+      "url": "https://www.scrum.org/resources/blog/sprint-validates-goals-and-outcomes-also-agentic-ai",
+      "publishedAt": "2026-12-16T11:53:12.000Z",
+      "excerpt": "With AI agents, a team builds in an afternoon what used to take days. And in many teams the same proposal comes up, one that sounds logical: if we build faster, let's shorten the Sprint. Before doing it, it is worth separating two things the Sprint easily mixes up: validating what we deliver and validating what we achieve with it. I prepared this infographic to explain it. Two loops, two validations Each small loop is a feature: it is analysed, coded and validated. When we close it, we check that it was delivered well: that it works, that it meets the Definition of Done and that someone on the",
+      "titleJa": "スプリントはゴールと成果を検証する、AI エージェント時代も同様に",
+      "summaryJa": "AIエージェントにより開発速度が大幅に向上する一方で、スプリントを短縮すべきという提案が出ることがあります。しかし成果物の納品検証と実現したアウトカム検証は区別すべきです。スプリント内の小さなループで機能を検証し、その成果が実際のビジネス価値につながったかを別途確認することが重要です。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "El Sprint valida metas y resultados, también con agentes de IA",
+      "url": "https://www.scrum.org/resources/blog/el-sprint-valida-metas-y-resultados-tambien-con-agentes-de-ia",
+      "publishedAt": "2026-12-16T11:46:25.000Z",
+      "excerpt": "Con agentes de IA, un equipo construye en una tarde lo que antes llevaba días. Y en muchos equipos aparece la misma propuesta, que parece lógica: si construimos más rápido, acortemos el Sprint. Antes de hacerlo, merece la pena separar dos cosas que el Sprint mezcla con facilidad: validar lo que entregamos y validar lo que conseguimos con ello. He preparado esta infografía para explicarlo. Dos bucles, dos validaciones Cada bucle pequeño es una funcionalidad: se analiza, se programa y se valida. Al cerrarlo comprobamos que se ha entregado bien: que funciona, que cumple la Definición de Hecho y q",
+      "titleJa": "スプリントはゴールと成果を検証する、AIエージェント時代も同様に",
+      "summaryJa": "AIエージェントにより開発速度が大幅に向上する一方で、スプリントを短縮すべきという提案が出ることがあります。しかし成果物の納品検証と実現したアウトカム検証は区別すべきです。スプリント内の小さなループで機能を検証し、その成果が実際のビジネス価値につながったかを別途確認することが重要です。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -112,16 +152,6 @@
       "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、GPT-6.3 Astraのレビューと、AI導入率90%を達成したMetaviewの事例を紹介。エンタープライズレベルでのAI活用の実態について探索するポッドキャストの週間コンテンツ。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "From One Pilot Team to a New Operating Model: A Pharma Commercial Organization's Agile Journey",
-      "url": "https://www.scrum.org/resources/blog/one-pilot-team-new-operating-model-pharma-commercial-organizations-agile-journey",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "excerpt": "It started with a single brand team. About a year later, the whole commercial organization had a new operating model, built around cross-functional teams, quarterly OKRs and Scrum. A few months after that, the pandemic put it to the test. This is the second case study in the series, and the one closest to an enterprise program. In the previous post, I described a field organization that grew from five to more than a hundred cross-functional teams, and let each therapeutic area (or business unit) decide how far to go. This second case is different. It also started small and expanded to dozens o",
-      "titleJa": "医薬品企業のアジャイル変革:パイロットから全社オペレーティングモデルへ",
-      "summaryJa": "1つのブランドチームから始まったアジャイル導入が、約1年で商業組織全体のOKR・スクラムベースの新オペレーティングモデルへ進化。複数の部門にまたがるスケーリング成功事例が、パンデミック下での実践を通じて検証された事例研究です。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Remarkably Difficult",
@@ -130,16 +160,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 14 Full description) Signals and Levers Day 6 last year) and I have Signals and Levers sitting next in the To Read pile I went with option 2, on chapter 5's Visualizing In",
       "titleJa": "システム思考の実践的スキルを磨く",
       "summaryJa": "Ruth Malanのシステム思考トレーニングに取り組む著者の経験を綹介。1日15〜30分の制約のなか、モデリングやスケッチなどのシステム思考スキルを日々実践している。思考を整理しながらブログで発信する試みについて述べられている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "How to keep people coming back to the Sprint Review",
-      "url": "https://www.scrum.org/resources/blog/how-keep-people-coming-back-sprint-review",
-      "publishedAt": "2026-12-13T20:53:56.000Z",
-      "excerpt": "Image When you first started your Sprint Reviews, everybody came to them. But after a while, people stop coming. The good news is that this is usually fixable. Here’s how to make it worth their time again. 1) Keep it short I once went to a Sprint Review that was four hours long. The team had clearly put a lot of effort into it, but it was just soooo long. Afterward I asked one of the customers what she thought. She told me she stopped paying attention and multitasked for most of the meeting. The Scrum Guide sets a maximum timebox of four hours for a one-month Sprint. That’s a ceiling, not a ta",
-      "titleJa": "スプリントレビューに人を呼び戻す方法",
-      "summaryJa": "スプリントレビューの参加者減少という一般的な課題に対し、実践的な解決策を提示した記事。タイムボックスの最適化やステークホルダーの関与の工夫を含め、効果的で価値のあるレビュー運営の具体的なアプローチを説明しています。"
     },
     {
       "category": "PjM",
@@ -320,26 +340,6 @@
       "excerpt": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
       "titleJa": "AIテスト、一度のパスで十分ではない理由",
       "summaryJa": "AIはすでに本番環境で広く使われているが、適切なテストが行われているのか。本エピソードではAIシステムのテストの課題と実践的なアプローチについて、Imran Aliをゲストに議論します。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "excerpt": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity. Recorded at the tail end of annual planning season, this episode has Petra Wille and Teresa Torres comparing notes on what they saw",
-      "titleJa": "クラリティ：Podcastで学ぶプロダクト戦略",
-      "summaryJa": "急速な変化の中でリーダーがチームに提供すべき最も重要なもの、それが「明確さ」。Teresa TorresとPetra Willeが年間計画シーズンの経験をもとに、効果的なリーダーシップについて対談します。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
-      "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
-      "titleJa": "第12・13章:ディスカバリーサイクルの管理と成果の見える化",
-      "summaryJa": "『Continuous Discovery Habits』出版5周年を記念して、毎月章ごとの詳細ガイドを公開。今月は第12・13章で、重要概念の解説、関連動画、ディスカバリーサイクルの実践的な管理方法と、取り組みの可視化について学びます。"
     }
   ]
 }
