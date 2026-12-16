@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-15T17:25:31.458Z",
+  "updatedAt": "2026-12-16T08:13:37.795Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Great Value?",
+      "url": "https://qahiccupps.blogspot.com/2026/12/great-value.html",
+      "publishedAt": "2026-12-16T06:52:54.000Z",
+      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 16 Full description) Value Network Day 12 and picked entities from my map of the players in the recruitment world to create this: Some thoughts: but my gut reaction is tha",
+      "titleJa": "価値提供のあり方を考える",
+      "summaryJa": "システム思考を学ぶアドベントカレンダーに参加した著者が、採用業界の関係者マップを作成し価値ネットワークを分析。日々のエクササイズを通じてシステム設計と価値提供の本質について考察しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Here's the whole system, and where to start.",
+      "url": "https://www.scrum.org/resources/blog/heres-whole-system-and-where-start",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "excerpt": "Image A status that was green all quarter and then snapped. A retro that changed nothing. A review that was theater. Each one feels like its own problem, and each one traces back to a fundamental underneath. This page puts the whole system in one place: the eight fundamentals, the loop that repairs them, and how to find where your team should start. The one bet The system makes a single bet: behavior creates professionalism, not frameworks. A way of working is a container. What you put in it, whether the team actually does the things the process assumes, is the fundamentals. You can see the be",
+      "titleJa": "スクラムシステムの全体像と着手点",
+      "summaryJa": "プロジェクト成功を左右する8つの基本要素とその修復ループを提示。フレームワークではなく実際の行動が専門性を生み出すという哲学のもと、チームが最初に取り組むべきポイントを明確化しています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "I want your feedback",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "publishedAt": "2026-12-15T20:02:30.000Z",
+      "excerpt": "Take the 2026 readers’ survey—fabulous prizes await!",
+      "titleJa": "2026年読者アンケートにご協力ください",
+      "summaryJa": "Lennyのニュースレターが読者フィードバック調査を実施中。読者からの意見収集を通じて、プロダクト関連情報の質向上を目指しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
+      "url": "https://testguild.com/podcast/a616-dan/",
+      "publishedAt": "2026-12-15T19:21:32.000Z",
+      "excerpt": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
+      "titleJa": "Playwright MCPとAIテスティングエージェント：ツールは実行手段に過ぎない",
+      "summaryJa": "Playwrightとai駆動型テスティングエージェントの違いについて、Dan Belcherへのインタビューを通じて解説。AIテスティングツールにおいて、実際のテスト実行は単なる手段であり、戦略と判断が重要であることを強調しています。"
+    },
     {
       "category": "PdM",
       "sourceName": "Product Talk (Teresa Torres)",
@@ -132,16 +172,6 @@
       "summaryJa": "PRINCE2試験対策における推奨参考書を紹介。2023年改訂版（PRINCE2 7）が読みやすくなったこと、公式ハンドブックが実務的で理解しやすいことを強調。著者自身が試験合格時に活用した学習教材について紹介している。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Setting the Product Goal: A Practical Guide",
-      "url": "https://www.scrum.org/resources/blog/setting-product-goal-practical-guide",
-      "publishedAt": "2026-12-13T14:51:27.000Z",
-      "excerpt": "Image Summary A Product Goal works only when the people who must deliver it and the people who must back it have shaped it together. The 2020 Scrum Guide made the Product Goal the commitment for the Product Backlog, but says nothing about how one is created. This paper fills that gap with a practical approach drawn from helping many client teams set their Product Goals. It covers three things: Who should be involved: stakeholders, the Product Owner and the Developers, each represented and none acting alone. Two properties worth adding: a cadence, the timebox the Scrum Team and stakeholders giv",
-      "titleJa": "プロダクトゴール設定の実践ガイド",
-      "summaryJa": "2020年Scrum Guideでプロダクトゴールがプロダクトバックログのコミットメントとして定義されたが、その作成方法については未説明。本記事は、ステークホルダー・プロダクトオーナー・開発者が協働でプロダクトゴールを策定する実践的なアプローチを提供しています。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "A grounding conversation on what AI is not changing | Jeff Patton",
@@ -200,26 +230,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 12 Over the next two days create pages 4 and 5 of your zine. (See pages 2 and 3.) The suggestion is: reflect on the advent(ure), draw out insights, and ideas, and begin to",
       "titleJa": "ツールを使いこなす",
       "summaryJa": "Ruth Malanの「Advent of System Seeing」に参加した著者の経験から、システム思考とモデリングスキルを磨く実践について紹介。2026年版では1日15～30分の制限時間でシステム思考の日々の練習に取り組み、その過程をブログで発信している。ジン作成やスケッチを通じて、洞察やアイデアを引き出すプロセスを探索している。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "publishedAt": "2026-12-11T19:15:38.000Z",
-      "excerpt": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
-      "titleJa": "GPT-6.3 Astraのレビュー：生産性革命の実態",
-      "summaryJa": "最新のAIモデルGPT-6.3 Astraの実践的なレビューです。Codex Persistent ModeやSubagent機能により、膨大なコード削除やBlenderアニメーション生成が自動化される様子を検証。開発効率の劇的な向上を実証しています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Working Hard",
-      "url": "https://qahiccupps.blogspot.com/2026/12/working-hard.html",
-      "publishedAt": "2026-12-11T07:13:03.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 11 here, here) and find a way to represent a narrative that shows how it came to be. This can be textual or graphical. (Full description) Timeline I am interested in the h",
-      "titleJa": "システム思考を磨く：Ruth Malanの実践的アドベントカレンダー",
-      "summaryJa": "QAのプロフェッショナルがRuth Malanのシステムシーキング実践プログラムに取り組んでいます。システム思考、モデリング、スケッチングなどのスキルを日々のエクササイズを通じて習得しており、各課題を15～30分で完了させながら実践的な学びを得ています。"
     },
     {
       "category": "PdM",
@@ -330,16 +340,6 @@
       "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
       "titleJa": "第12・13章:ディスカバリーサイクルの管理と成果の見える化",
       "summaryJa": "『Continuous Discovery Habits』出版5周年を記念して、毎月章ごとの詳細ガイドを公開。今月は第12・13章で、重要概念の解説、関連動画、ディスカバリーサイクルの実践的な管理方法と、取り組みの可視化について学びます。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady",
-      "url": "https://testguild.com/podcast/a613-donovan/",
-      "publishedAt": "2026-11-24T21:17:30.000Z",
-      "excerpt": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on […]",
-      "titleJa": "AIコーディングエージェントが書いたテスト、誰が検証する？",
-      "summaryJa": "Leapworkの Donovan Brady が、AI コーディングエージェントが自動生成したテストケースの検証プロセスについて解説。自動生成されたテストの品質保証と検証責任の分担について、実践的な観点から議論しています。"
     }
   ]
 }
