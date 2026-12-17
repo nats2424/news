@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-17T12:00:59.944Z",
+  "updatedAt": "2026-12-17T21:35:34.618Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "The SCARF model: what it is and how to use it on projects",
+      "url": "https://rebelsguidetopm.com/how-to-use-the-scarf-framework-to-manage-change-on-projects/",
+      "publishedAt": "2026-12-17T16:40:37.000Z",
+      "excerpt": "Carole Osterweil This article features an edited extract from Project Delivery, Uncertainty and Neuroscience by Carole Osterweil, who explains the SCARF model and the brain science behind it. After Carole’s extract, I’ve added my own take on using SCARF on a live project. Managers should have a basic understanding of how the human brain works because it helps you navigate difficult situations. A bit of brain science goes a long way. Unconvinced? Think about the projects you’re working on. How often have you seen a team member becoming defensive or a client getting wound up and quite aggressive",
+      "titleJa": "SCARFモデルとは何か、プロジェクトでの活用方法",
+      "summaryJa": "SCARFモデルは脳科学に基づいたプロジェクト管理の枠組みです。本記事では、プロジェクトマネージャーが人間の脳の仕組みを理解することの重要性を解説し、難しい状況への対応やチームの防御的な態度、クライアントの感情的な反応を管理する際にSCARFモデルを実践的に活用する方法を紹介しています。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -240,16 +250,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 13 Turn yesterday's drafts into pages 4 and 5 of your zine. (Full description) Zine My sketches turned reasonably faithfully into these two pages. Because I've been burned",
       "titleJa": "システム思考を深める:McElligotのツール",
       "summaryJa": "著者がRuth Malanのシステム思考実践プログラムに取り組み、スケッチやジン制作を通じてシステムモデリングスキルを磨いている。2026年版も進行中で、日々の練習課題に15〜30分の制限時間内で取り組みながら、その経験をブログで発信している。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "MPlaza PRINCE2® Practitioner Online Course Review (for 2027)",
-      "url": "https://rebelsguidetopm.com/mplaza-prince2-practitioner-online-course-review/",
-      "publishedAt": "2026-12-12T17:38:31.000Z",
-      "excerpt": "Welcome to my Mplaza PRINCE2® Practitioner review! I gained a lot of project management knowledge and confidence from doing my PRINCE2 course. It was a few years ago now, but the experience gave me the vocab, structure, and processes to confidently deliver projects. My PRINCE2 training experience I first passed the PRINCE2 exams in 2004, so I've got a lot of experience with both the training materials, content and using the approach in real life. BUT… it’s hugely important to choose a good quality PRINCE2 course. If I remember rightly, the training firm I used when I took the course again when",
-      "titleJa": "MPlaza PRINCE2実務者オンラインコース評価(2027年版)",
-      "summaryJa": "2004年にPRINCE2資格を取得した著者が、MplazaのPRINCE2実務者コースをレビューしている。長年の実務経験に基づき、プロジェクト管理の体系と実践スキルを習得するための質の高いコース選択の重要性を述べている。"
     },
     {
       "category": "PdM",
