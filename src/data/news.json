@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-17T03:46:57.786Z",
+  "updatedAt": "2026-12-17T12:00:59.944Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Dragon Drop",
+      "url": "https://qahiccupps.blogspot.com/2026/12/dragon.html",
+      "publishedAt": "2026-12-17T08:31:02.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 17 Full description) Preparation the blind men and the elephant, a story of (lack of) systems thinking and the (potential) power of collaboration if ever there was one: ... the moral of the parable is that humans have a tendency to claim absolute truth based on their limited, subjective experience as they ignore other people's limited, subjective experi",
+      "titleJa": "システム思考の盲点を越えて—異なる視点の統合",
+      "summaryJa": "Ruth Malanの「2026年システム認識アドベント」の17日目の練習として、「盲人と象」の寓話を通じてシステム思考の欠如と協働の可能性を検討。限定的で主観的な経験のみに基づいた絶対的真実の主張という人間の傾向を指摘し、他者の視点を統合することの重要性を探索する。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Termine zusagen, ohne den Umfang zu kennen",
+      "url": "https://www.scrum.org/resources/blog/termine-zusagen-ohne-den-umfang-zu-kennen",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "excerpt": "Serie Produktorganisation, Teil 3: Planung & Lieferung · Erfolgsmassstab & Ergebnismessung «Ohne klaren Umfang kann ich keinen Termin zusagen.» Dieser Einwand begleitet jede Planung in Projekten. Der Artikel behandelt die Dimensionen Planung & Lieferung sowie Erfolgsmassstab & Ergebnismessung. Ein Kundenprojekt zeigt, wie sich trotzdem ein Termin zusagen lässt und woran Sie danach Erfolg messen. Wenn der Kunde Liefertermine verlangt Vor einigen Jahren traf ich an meinem ersten Arbeitstag in einer neuen Rolle einige Business Analysten in einem Sitzungszimmer an. Sie arbeiteten ebenfalls neu an ",
+      "titleJa": "スコープ不確定下での納期約束—プロダクト組織における計画と成果測定",
+      "summaryJa": "プロダクト組織シリーズ第3部として、スコープが明確でない状況下での納期設定とその成功測定について解説。顧客からの期限要求に対応するための計画と実行アプローチを、実際のプロジェクト事例を通じて提示し、スコープ不確定でも納期を約束するための実践的な方法論を紹介。"
+    },
     {
       "category": "QA",
       "sourceName": "TestGuild",
@@ -133,16 +153,6 @@
     },
     {
       "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Upstream Trap",
-      "url": "https://www.scrum.org/resources/blog/upstream-trap",
-      "publishedAt": "2026-12-14T23:49:20.000Z",
-      "excerpt": "This is part 2 of 4 in a series about product development teams with AI agents (agentic SDLC). The other parts are linked at the end. The slowest part is now upstream of code In companies on the frontier of agentic software production, the slowest part of delivering software is no longer the developers. It is the work done before code is written. * Ideation ↓ * Deciding whether to buy or build ↓ * Procurement or internal resourcing ↓ * Goal alignment ↓ * Requirements alignment ↓ * “Prompt” For decades, large organizations staffed roles and departments that orbit the delivery teams: business an",
-      "titleJa": "AIエージェント時代のボトルネック:コード前工程の肥大化",
-      "summaryJa": "AIエージェント活用の最前線で、ソフトウェア開発最大のボトルネックが開発工程からコード前の準備工程へシフトしている現象を分析。要件定義、目標整合、リソース配置などの上流工程の最適化が、今後の組織課題として浮上しています。"
-    },
-    {
-      "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
       "title": "The AI-ready PMO: what to track when part of your workforce is software",
       "url": "https://rebelsguidetopm.com/ai-ready-pmo/",
@@ -250,16 +260,6 @@
       "excerpt": "Community Wisdom 309",
       "titleJa": "コミュニティの知恵:昇進後の不安、B2B調査参加者の確保、他",
       "summaryJa": "Lennyのニュースレター309号では、ディレクターへの昇進後の対応、B2B調査参加者のリクルーティング、LinkedInでの退職発表など、プロダクトマネージャーが直面する実践的な課題と解決策をコミュニティの経験から紹介している。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Bending the Tools",
-      "url": "https://qahiccupps.blogspot.com/2026/12/bending-tools.html",
-      "publishedAt": "2026-12-12T08:38:56.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 12 Over the next two days create pages 4 and 5 of your zine. (See pages 2 and 3.) The suggestion is: reflect on the advent(ure), draw out insights, and ideas, and begin to",
-      "titleJa": "ツールを使いこなす",
-      "summaryJa": "Ruth Malanの「Advent of System Seeing」に参加した著者の経験から、システム思考とモデリングスキルを磨く実践について紹介。2026年版では1日15～30分の制限時間でシステム思考の日々の練習に取り組み、その過程をブログで発信している。ジン作成やスケッチを通じて、洞察やアイデアを引き出すプロセスを探索している。"
     },
     {
       "category": "PdM",
