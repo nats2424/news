@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-16T20:31:03.272Z",
+  "updatedAt": "2026-12-17T03:46:57.786Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "The Proof Gap: The State of Test Automation 2027",
+      "url": "https://testguild.com/state-of-test-automation-2027/",
+      "publishedAt": "2026-12-16T22:57:52.000Z",
+      "excerpt": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+      "titleJa": "証明されない未来：テストオートメーション2027の現状",
+      "summaryJa": "TestGuildが2027年に実施したテストオートメーション調査から、AI導入状況、Playwrightの選定理由、テスト保守の課題、予算配分、そしてAI生成テストの実効性に関する証拠をまとめた調査レポート。業界のテストオートメーション トレンドを包括的に分析している。"
+    },
     {
       "category": "PdM",
       "sourceName": "Product Talk (Teresa Torres)",
