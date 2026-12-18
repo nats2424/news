@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-18T03:00:03.345Z",
+  "updatedAt": "2026-12-18T11:43:28.625Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Taylor passt zu Ihren KI-Agenten, plus 6 Management-Vordenker für die Menschen, die sie steuern 🇩🇪",
+      "url": "https://www.scrum.org/resources/blog/taylor-passt-zu-ihren-ki-agenten-plus-6-management-vordenker-fur-die-menschen-die-sie-steuern",
+      "publishedAt": "2026-12-18T08:53:43.000Z",
+      "excerpt": "In Kürze: Taylorismus und KI Wenn Sie Ihre KI-Agenten nur vage spezifizieren, während Sie Ihre Mitarbeiter an Lizenznutzung, Prompt-Volumen und KI-generiertem Output messen, dann wenden Sie Taylors Scientific Management auf die falsche Hälfte des Systems an. Der Taylorismus beruht auf expliziten Aufgaben, definierten Standards und systematischen Experimenten, was gut zu KI-Agenten passt. Die Menschen, die diese Agenten steuern und prüfen, brauchen jedoch etwas anderes, was sechs andere Management-Vordenker, Mary Parker Follett, Peter Drucker, Russell Ackoff, Eliyahu M. Goldratt, Edgar Schein u",
+      "titleJa": "AI時代のテーラー経営管理: 人と機構のアンバランス",
+      "summaryJa": "AI・エージェントにテーラー主義(Scientific Management)を適用する場合、仕様定義・基準設定・実験という手法はAIシステムに適しているが、それを操作・検証する人間側には異なるマネジメント思想が必要。Mary Parker Follett、Peter Drucker、Russell Ackoff等の6人の経営思想家の知見が重要であることを指摘している。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Wheel Work it Out",
+      "url": "https://qahiccupps.blogspot.com/2026/12/wheel-work-it-out.html",
+      "publishedAt": "2026-12-18T08:08:56.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 18 Full description) Wheel To be honest I wouldn't like to ride a bike with a wheel this shape 🤪 but... cause of that trend and there's no way to represent it explicitly on the diagram except by adding more words to the centre node. AI bubble expands to Boom in AI use to show how the boom feeds the boom (until it doesn't). But how? I feel like I might ",
+      "titleJa": "ホイール・ワークアウト: システム思考の実践",
+      "summaryJa": "Ruth Malanの「Advent of System Seeing 2026」の18日目の演習に取り組んだ記事。システム図でホイール形状を用いて、AIブームがどのように自己増強されるメカニズムを表現するかを検討。15〜30分の制限時間内に図示の課題と因果関係の表現方法を探索している。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -100,16 +120,6 @@
       "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 16 Full description) Value Network Day 12 and picked entities from my map of the players in the recruitment world to create this: Some thoughts: but my gut reaction is tha",
       "titleJa": "価値提供のあり方を考える",
       "summaryJa": "システム思考を学ぶアドベントカレンダーに参加した著者が、採用業界の関係者マップを作成し価値ネットワークを分析。日々のエクササイズを通じてシステム設計と価値提供の本質について考察しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Here's the whole system, and where to start.",
-      "url": "https://www.scrum.org/resources/blog/heres-whole-system-and-where-start",
-      "publishedAt": "2026-12-15T23:00:00.000Z",
-      "excerpt": "Image A status that was green all quarter and then snapped. A retro that changed nothing. A review that was theater. Each one feels like its own problem, and each one traces back to a fundamental underneath. This page puts the whole system in one place: the eight fundamentals, the loop that repairs them, and how to find where your team should start. The one bet The system makes a single bet: behavior creates professionalism, not frameworks. A way of working is a container. What you put in it, whether the team actually does the things the process assumes, is the fundamentals. You can see the be",
-      "titleJa": "スクラムシステムの全体像と着手点",
-      "summaryJa": "プロジェクト成功を左右する8つの基本要素とその修復ループを提示。フレームワークではなく実際の行動が専門性を生み出すという哲学のもと、チームが最初に取り組むべきポイントを明確化しています。"
     },
     {
       "category": "PdM",
@@ -240,16 +250,6 @@
       "excerpt": "The Build: What question-led agents are teaching me about observing learning.",
       "titleJa": "正しい答えにたどり着くまで、どれだけのサポートが必要か",
       "summaryJa": "質問主導型エージェントがどのように学習を観察することに貢献するかについて考察した記事。エージェントの意思決定プロセスと支援の程度に関する洞察を提供し、プロダクト開発における学習観察の重要性を解説しています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "McElligot's Tool",
-      "url": "https://qahiccupps.blogspot.com/2026/12/mcelligots-tool.html",
-      "publishedAt": "2026-12-13T06:56:59.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 13 Turn yesterday's drafts into pages 4 and 5 of your zine. (Full description) Zine My sketches turned reasonably faithfully into these two pages. Because I've been burned",
-      "titleJa": "システム思考を深める:McElligotのツール",
-      "summaryJa": "著者がRuth Malanのシステム思考実践プログラムに取り組み、スケッチやジン制作を通じてシステムモデリングスキルを磨いている。2026年版も進行中で、日々の練習課題に15〜30分の制限時間内で取り組みながら、その経験をブログで発信している。"
     },
     {
       "category": "PdM",
