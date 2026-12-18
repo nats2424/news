@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-17T21:35:34.618Z",
+  "updatedAt": "2026-12-18T03:00:03.345Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Detailed instructions freeze a team",
+      "url": "https://www.scrum.org/resources/blog/detailed-instructions-freeze-team",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "excerpt": "Look at your team board. Who decided what's on it, and when did the team last change it? From the Scrum Guide: \"Rather than provide people with detailed instructions, the rules of Scrum guide their relationships and interactions.\" The Cambridge Dictionary defines instructions as \"information about how to do, make, or use something.\" Detailed means \"giving a lot of information with many details\", and details are \"exact and complete information about something.\" So detailed instructions are exact and complete information about how to do something. Two sentences earlier, in the same paragraph, th",
+      "titleJa": "細かい指示がチームの活動を硬直させる",
+      "summaryJa": "Scrum Guideでは詳細な指示ではなくScrumのルールがチームの関係性と相互作用を導くべきとされています。チームボードの内容や変更頻度を検証することで、チームが本当に自己組織化できているか、過度な細かい指示によって硬直していないかを評価することが重要です。"
+    },
     {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
@@ -130,16 +140,6 @@
       "excerpt": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI. So for the final episode of the year, she and Petra open up their own lab notebooks. In this year-",
       "titleJa": "2026年振り返り:プロダクトリーダーたちのAI実験ノート",
       "summaryJa": "Teresa TorresとPetra Willeが、2027年のプロダクト開発で学びたいテーマについてリーダーの意見を集約。すべての回答がAIに関連するもので、両者が自らの実験ノートを開いて知見を共有するエピソードです。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Your Evolving Definition of Done",
-      "url": "https://www.scrum.org/resources/blog/your-evolving-definition-done",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "excerpt": "Originally published at Engineering Leadership on 31 March 2025 as Your Evolving Definition of Done. The Definition of Done (DoD) is not a static artefact; it evolves over time as a Scrum Team gains experience and capability. While the Scrum Guide acknowledges that teams may refine their DoD to improve product quality, there’s an often overlooked piece: Organisations should also provide an organisational Definition of Done that reflects their needs. This organisational perspective ensures that Scrum Teams build on a solid foundation, aligning technical execution with strategic goals. The Defin",
-      "titleJa": "進化するDoD:スクラムチームの品質基準の磨き方",
-      "summaryJa": "定義of Done(DoD)は静的なものではなく、スクラムチームの経験と能力に応じて進化すべきもの。個別チームのDoD改善だけでなく、組織全体の基準を設定することで、技術的実行と戦略目標の整合性を確保する重要性が論じられています。"
     },
     {
       "category": "PdM",
