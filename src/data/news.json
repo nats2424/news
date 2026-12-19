@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-19T02:57:10.597Z",
+  "updatedAt": "2026-12-19T11:11:13.602Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Seeya Layer",
+      "url": "https://qahiccupps.blogspot.com/2026/12/seeya-layer.html",
+      "publishedAt": "2026-12-19T06:57:30.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 19 We'll spend two days working on the next two-page spread of our zine, as a mechanism to distil and share what we've been learning. (Full description) Pages I read the description and knew immediately what I wanted to show: the system plus layers of projected analysis. I pulled out the various sketches I've done over the last couple of weeks and made ",
+      "titleJa": "システム思考の可視化レイヤー",
+      "summaryJa": "Ruth Malanの「2026年システム思考アドベント」に参加し、日々の実践課題に取り組む記事。19日目では2ページ分のzineを作成し、学習内容を整理・共有する。システムと分析層の可視化スケッチを通じて、複雑なシステムの理解を深める取り組みを紹介。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -190,16 +200,6 @@
       "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
       "titleJa": "AI導入企業の実例から学ぶ最新活用法",
       "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、GPT-6.3 Astraのレビューと、AI導入率90%を達成したMetaviewの事例を紹介。エンタープライズレベルでのAI活用の実態について探索するポッドキャストの週間コンテンツ。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Remarkably Difficult",
-      "url": "https://qahiccupps.blogspot.com/2026/12/remarkably-difficult.html",
-      "publishedAt": "2026-12-14T08:26:28.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 14 Full description) Signals and Levers Day 6 last year) and I have Signals and Levers sitting next in the To Read pile I went with option 2, on chapter 5's Visualizing In",
-      "titleJa": "システム思考の実践的スキルを磨く",
-      "summaryJa": "Ruth Malanのシステム思考トレーニングに取り組む著者の経験を綹介。1日15〜30分の制約のなか、モデリングやスケッチなどのシステム思考スキルを日々実践している。思考を整理しながらブログで発信する試みについて述べられている。"
     },
     {
       "category": "PjM",
