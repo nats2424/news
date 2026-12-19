@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-19T16:11:45.027Z",
+  "updatedAt": "2026-12-19T20:40:17.036Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "publishedAt": "2026-12-19T16:10:03.000Z",
+      "excerpt": "Community Wisdom 310",
+      "titleJa": "コミュニティの知恵：AI生成コンテンツの制御、AI時代のキャリア不安、非PM職からのPM転職など",
+      "summaryJa": "Lenny's Newsletterのコミュニティセッション310では、AI技術の活用における課題管理、キャリアの不確実性への対処、職種転換時の戦略、企業ツール開発の判断基準など、プロダクトマネジメントにおける複数の実践的なテーマについて、コミュニティからの知見が共有されます。"
+    },
     {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
@@ -172,6 +182,16 @@
       "summaryJa": "Playwrightとai駆動型テスティングエージェントの違いについて、Dan Belcherへのインタビューを通じて解説。AIテスティングツールにおいて、実際のテスト実行は単なる手段であり、戦略と判断が重要であることを強調しています。"
     },
     {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Plan the Year at a Glance: Free Annual Timeline Template for PowerPoint",
+      "url": "https://rebelsguidetopm.com/annual-planning-timeline-template-powerpoint/",
+      "publishedAt": "2026-12-15T17:42:09.000Z",
+      "excerpt": "If you’ve ever sat down to plan the year ahead and thought, “Where do I even start?” you’re not alone. Annual planning can feel overwhelming, especially when you’re balancing long-term strategy with day-to-day delivery. Whether you’re in a PMO, or working as a project manager on a longer-term project and trying to get a sense of what the next 12 months will bring, sometimes we need that bigger picture view. Perhaps you’re preparing an annual strategic planning deck for execs or mapping out team-level initiatives across a portfolio. Having a clear timeline makes it easier to tell the story of w",
+      "titleJa": "年間計画を一目で把握：PowerPoint年間タイムラインテンプレート",
+      "summaryJa": "プロジェクト計画立案の際に活用できる無料の年間タイムラインテンプレートを提供。PMOやプロジェクトマネージャーが12ヶ月の全体像を把握し、長期戦略と日次業務のバランスを取りながら、幹部向けの戦略立案資料やポートフォリオレベルの施策マッピングを効果的に進めるのに役立つツール。"
+    },
+    {
       "category": "PdM",
       "sourceName": "Product Talk (Teresa Torres)",
       "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
@@ -222,16 +242,6 @@
       "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、GPT-6.3 Astraのレビューと、AI導入率90%を達成したMetaviewの事例を紹介。エンタープライズレベルでのAI活用の実態について探索するポッドキャストの週間コンテンツ。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "Brain Sensei CAPM Review (for 2027 exam)",
-      "url": "https://rebelsguidetopm.com/brain-sensei-capm-review/",
-      "publishedAt": "2026-12-13T17:39:00.000Z",
-      "excerpt": "Looking for Certified Associate in Project Management (CAPM)® training for your PMI certification? You’re probably checking out a lot of training options and you’re here because you want to know if Brain Sensei is right for you. It might be… I’ve been through the course and I’ve got opinions about Brain Sensei! In this review of Brain Sensei’s CAPM training, I’ll share who the course is most appropriate for, what to expect, the cost, the pros and cons and all the features you get included. I’ve been working as a project manager for over 20 years (gulp) and I’ve written a pile of books about it",
-      "titleJa": "Brain Sensei CAPM試験対策講座の詳細評価",
-      "summaryJa": "PMI認定資格・CAPM試験対策講座「Brain Sensei」の包括的レビュー。20年以上の実務経験を持つ著者が、コース内容、費用、メリット・デメリット、対象者を詳細に解説。試験合格を目指す受講者の判断材料を提供している。"
-    },
-    {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
       "title": "A grounding conversation on what AI is not changing | Jeff Patton",
@@ -250,16 +260,6 @@
       "excerpt": "The Build: What question-led agents are teaching me about observing learning.",
       "titleJa": "正しい答えにたどり着くまで、どれだけのサポートが必要か",
       "summaryJa": "質問主導型エージェントがどのように学習を観察することに貢献するかについて考察した記事。エージェントの意思決定プロセスと支援の程度に関する洞察を提供し、プロダクト開発における学習観察の重要性を解説しています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-      "publishedAt": "2026-12-12T16:54:41.000Z",
-      "excerpt": "Community Wisdom 309",
-      "titleJa": "コミュニティの知恵:昇進後の不安、B2B調査参加者の確保、他",
-      "summaryJa": "Lennyのニュースレター309号では、ディレクターへの昇進後の対応、B2B調査参加者のリクルーティング、LinkedInでの退職発表など、プロダクトマネージャーが直面する実践的な課題と解決策をコミュニティの経験から紹介している。"
     },
     {
       "category": "PdM",
