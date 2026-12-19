@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-19T11:11:13.602Z",
+  "updatedAt": "2026-12-19T16:11:45.027Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Project Management Trends [2027 edition]",
+      "url": "https://rebelsguidetopm.com/project-management-trends/",
+      "publishedAt": "2026-12-19T15:28:02.000Z",
+      "excerpt": "There’s no denying that project management today looks different to how it did even 5 years ago. Project management trends shape our profession. We see technology evolving, new tools, consolidation, innovation and more. Trends come and go, or they stay with us and evolve into new ways of working that stick around and become “the way we do things around here.” Change is inevitable – we all know that. So what are the emerging trends in project management that are going to shape how you do your job in the future? And how can you benefit from them? Well, I have the answers for you. Read on! How pr",
+      "titleJa": "プロジェクトマネジメントの2027年トレンド",
+      "summaryJa": "プロジェクトマネジメントは過去5年で大きく変化し、今後も技術革新やツールの進化により新しい働き方へと進化していくと予想される。本記事では、業界を形作る新しいトレンドと、それらがプロフェッショナルにもたらすメリットについて解説しており、読者が今後の変化に対応するための洞察を提供している。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "What Jobs Can You Get with the Google Digital Marketing Certificate?",
+      "url": "https://rebelsguidetopm.com/google-digital-marketing-certificate-jobs/",
+      "publishedAt": "2026-12-19T14:37:34.000Z",
+      "excerpt": "The Google Digital Marketing certificate is one of the most popular of the Google Professional Certifications out there. I took the course in 2024 and earned the certificate. The TL;DR: Yes, you can get an entry-level job with a digital marketing certificate, but it will definitely help to have some experience in the field as well. Employers expect it. While I’m not a full-time digital marketer, I run a blog and manage my own online presence as an author so I know the value of this certificate firsthand. So outside of my project management day job I do have a reason to brush up on digital mark",
+      "titleJa": "Googleデジタルマーケティング認定資格で取得できる職種",
+      "summaryJa": "Googleのデジタルマーケティング認定資格は入門レベルの職業取得に有効だが、採用企業は実務経験も重視する傾向がある。著者が2024年に資格を取得した経験から、ブログ運営やオンラインでのプレゼンス管理において本資格の価値を実証している。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -210,26 +230,6 @@
       "excerpt": "Looking for Certified Associate in Project Management (CAPM)® training for your PMI certification? You’re probably checking out a lot of training options and you’re here because you want to know if Brain Sensei is right for you. It might be… I’ve been through the course and I’ve got opinions about Brain Sensei! In this review of Brain Sensei’s CAPM training, I’ll share who the course is most appropriate for, what to expect, the cost, the pros and cons and all the features you get included. I’ve been working as a project manager for over 20 years (gulp) and I’ve written a pile of books about it",
       "titleJa": "Brain Sensei CAPM試験対策講座の詳細評価",
       "summaryJa": "PMI認定資格・CAPM試験対策講座「Brain Sensei」の包括的レビュー。20年以上の実務経験を持つ著者が、コース内容、費用、メリット・デメリット、対象者を詳細に解説。試験合格を目指す受講者の判断材料を提供している。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "MPlaza PRINCE2® Foundation Online Course Review (for 2027)",
-      "url": "https://rebelsguidetopm.com/mplaza-prince2-foundation-online-course/",
-      "publishedAt": "2026-12-13T17:38:11.000Z",
-      "excerpt": "Welcome to my Mplaza PRINCE2® Foundation review! I owe a lot of my confidence as a project manager to the PRINCE2 course I took many years ago (I took it the first time in 2004). The training gave me all the basics, the jargon, and ability to plan and manage a project. BUT… it’s hugely important to choose a good quality course. I’ve lost count of the number of people who have had bad experiences with PRINCE2 training providers… and that’s a lot of wasted money. In this PRINCE2 Foundation Management Plaza review for soon-to-be project managers, I’ll share: Whether the course lives up to the hyp",
-      "titleJa": "MPlaza PRINCE2基礎講座レビューと講座選びのポイント",
-      "summaryJa": "PRINCE2基礎資格取得向けオンライン講座「MPlaza」を、2004年以来のPRINCE2実践者が評価。質の高い講座選択の重要性を強調し、講座の実態が期待値に合致しているかを実務的な視点からレビューしている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "Best PRINCE2 books for 2027 (including PRINCE2 Agile books)",
-      "url": "https://rebelsguidetopm.com/prince2-books/",
-      "publishedAt": "2026-12-13T17:37:29.000Z",
-      "excerpt": "The PRINCE2® certification exam is tricky to pass because of the style of objective testing and the number of questions you have to answer. But PRINCE2® itself is not a difficult method to learn – and the official manual is actually pretty easy to follow and understand. The latest manual, that came out in 2023 (you'll hear this called PRINCE2 7) edition is even easier to read, and I feel like I can say that with some confidence as I was one of the reviewers for the text. When I did my Foundation and Practitioner exams, I only used the two official PRINCE2® handbooks: :arrow: Managing Successfu",
-      "titleJa": "2027年版PRINCE2参考書ガイド（Agile対応）",
-      "summaryJa": "PRINCE2試験対策における推奨参考書を紹介。2023年改訂版（PRINCE2 7）が読みやすくなったこと、公式ハンドブックが実務的で理解しやすいことを強調。著者自身が試験合格時に活用した学習教材について紹介している。"
     },
     {
       "category": "PdM",
