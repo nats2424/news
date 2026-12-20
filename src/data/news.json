@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-20T02:41:46.895Z",
+  "updatedAt": "2026-12-20T11:19:32.359Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Write Cut Rewrite",
+      "url": "https://qahiccupps.blogspot.com/2026/12/write-cut-rewrite.html",
+      "publishedAt": "2026-12-20T10:56:27.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 20 Full description) Zine Pages yesterday's efforts I belatedly realised that I'd missed out an important aspect of what I wanted to say, so I traced the structure of the page, shifted it left, and redrew it with the addition of some text about projections of the system: I like this better. two pages away and replaced them with a page inspired by sketch",
+      "titleJa": "削除・修正・再作成：システム思考の実践",
+      "summaryJa": "Ruth Malanの「Advent of System Seeing 2026」の日次ワークショップに取り組んでいる著者が、20日目の実習で気付いた不足していた観点を反映させるため、ページレイアウトを見直し、システムの投影に関するテキストを追加して再構成した経験を述べている。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "When AI Does the Middle, Accountability Moves to the Ends",
+      "url": "https://www.scrum.org/resources/blog/when-ai-does-middle-accountability-moves-ends",
+      "publishedAt": "2026-12-20T07:00:00.000Z",
+      "excerpt": "Image The team I am part of right now could not keep its pace without AI. Most of the work between a product decision and a change running in production is done by AI agents, and nobody on the team pretends otherwise. What we had to settle was who answers for the result. Sanjay Saini asked the same question on Scrum.org in October, and his starting point is that Scrum \"never defined the Product Owner by the tasks they personally perform\" but \"defined them by accountability\" [1]. AI can take the tasks, he says, which leaves open what happens to the accountability when it does. In June I wrote i",
+      "titleJa": "AIが中間工程を担うとき、責任は両端へ移行する",
+      "summaryJa": "AIエージェントが製品決定から本番リリースまでの中間工程の大部分を自動化する現在、責任（アカウンタビリティ）の所在が問われている。Scrumではプロダクトオーナーが責任者として定義されているが、AIが実行タスクを引き継ぐ場合、その責任がどこに移行するのかが課題となる。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -142,16 +162,6 @@
       "summaryJa": "AIエージェントにより開発速度が大幅に向上する一方で、スプリントを短縮すべきという提案が出ることがあります。しかし成果物の納品検証と実現したアウトカム検証は区別すべきです。スプリント内の小さなループで機能を検証し、その成果が実際のビジネス価値につながったかを別途確認することが重要です。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "El Sprint valida metas y resultados, también con agentes de IA",
-      "url": "https://www.scrum.org/resources/blog/el-sprint-valida-metas-y-resultados-tambien-con-agentes-de-ia",
-      "publishedAt": "2026-12-16T11:46:25.000Z",
-      "excerpt": "Con agentes de IA, un equipo construye en una tarde lo que antes llevaba días. Y en muchos equipos aparece la misma propuesta, que parece lógica: si construimos más rápido, acortemos el Sprint. Antes de hacerlo, merece la pena separar dos cosas que el Sprint mezcla con facilidad: validar lo que entregamos y validar lo que conseguimos con ello. He preparado esta infografía para explicarlo. Dos bucles, dos validaciones Cada bucle pequeño es una funcionalidad: se analiza, se programa y se valida. Al cerrarlo comprobamos que se ha entregado bien: que funciona, que cumple la Definición de Hecho y q",
-      "titleJa": "スプリントはゴールと成果を検証する、AIエージェント時代も同様に",
-      "summaryJa": "AIエージェントにより開発速度が大幅に向上する一方で、スプリントを短縮すべきという提案が出ることがあります。しかし成果物の納品検証と実現したアウトカム検証は区別すべきです。スプリント内の小さなループで機能を検証し、その成果が実際のビジネス価値につながったかを別途確認することが重要です。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Great Value?",
@@ -210,16 +220,6 @@
       "excerpt": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
       "titleJa": "Googleの躍進:DeepMindの年間最高モデル「Neon」誕生まで",
       "summaryJa": "GoogleがDeepMindと共同で開発した年間モデル「Neon」のリリースに至るまでの過程と戦略について掘り下げたエピソード。Googleがどのようにして競争力を回復し、AI領域での優位性を確立したかが語られています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "A Wolf's Tale",
-      "url": "https://qahiccupps.blogspot.com/2026/12/a-wolfs-tale.html",
-      "publishedAt": "2026-12-15T12:48:00.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 15 Practice using causal loop diagrams based on what we learned yesterday. A series of suggested systems to model are provided. If you have time afterwards, step back and ",
-      "titleJa": "システム思考でテスト実践を深掘る",
-      "summaryJa": "Ruth Malanの「System Seeing Advent」に取り組んだ経験をもとに、システム思考とモデリング、スケッチングの実践について語られています。2026年版では毎日の練習に取り組み、因果ループ図の作成などを通じてQAスキルを磨いている様子が紹介されています。"
     },
     {
       "category": "PjM",
