@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-21T02:57:38.582Z",
+  "updatedAt": "2026-12-21T13:43:59.563Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "What Agile Practitioners Want to Learn in 2027, and What Worries Them",
+      "url": "https://www.scrum.org/resources/blog/what-agile-practitioners-want-learn-2027-and-what-worries-them",
+      "publishedAt": "2026-12-21T11:09:49.000Z",
+      "excerpt": "TL;DR: What Agile Practitioners Want to Learn in 2027 Fifty-one agile practitioners among Food for Agile Thought subscribers shared their learning priorities for 2027. Leading AI adoption and building AI assistants without coding each attracted 25 votes. Career repositioning followed with 24. However, only 12 respondents selected both leading and building, and 15 of the 16 interested in non-AI skills also wanted to improve their AI capabilities. Thesis: A late 2026 survey of 51 Agile practitioners shows their professional dilemma for 2027: they want practical AI skills, want to help their orga",
+      "titleJa": "2027年のアジャイル実践者の学習課題と懸念事項",
+      "summaryJa": "51人のアジャイル実践者を対象とした調査で、2027年の学習優先事項が明らかに。AI導入とAIアシスタント構築がそれぞれ25票で最多、次にキャリア転職が24票。ただし両方を選んだのは12人のみで、AIスキル習得への関心が業界全体で高まっている傾向が見られます。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Sticking at It",
+      "url": "https://qahiccupps.blogspot.com/2026/12/sticking-at-it.html",
+      "publishedAt": "2026-12-21T07:19:57.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 21 Full description) Analysis Reflections I haven't drawn a diagram like this before and I found myself struggling to decide who/what counted as internal and external. For example, I initially had university lecturers on the left of my diagram, outside the system, but in the end decided they are part of the university at the granularity we need. Here's ",
+      "titleJa": "継続することの大切さ",
+      "summaryJa": "Ruth Malanのシステム思考の実践練習に取り組む中で、システムの内部と外部の境界線を引くことの難しさについて考察。大学講師をシステムの内側に含めるかどうかなど、粒度によって判断が変わることを実感し、ダイアグラム作成を通じた学習プロセスを記録しています。"
+    },
     {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
@@ -150,26 +170,6 @@
       "excerpt": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered. And they feel like they",
       "titleJa": "プロダクトディスカバリーの3つの起点：ソリューション、ニーズ、アウトカム",
       "summaryJa": "多くのチームは何から始めるべきか分からず、ステークホルダーから指示されるままになっています。ディスカバリーの習慣がないよりはあった方が良いですが、本来はチームが自律的に判断し、ソリューション・ニーズ・アウトカムのいずれかを起点にディスカバリーを推進することが重要です。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Sprint Validates Goals and Outcomes, Also with Agentic AI",
-      "url": "https://www.scrum.org/resources/blog/sprint-validates-goals-and-outcomes-also-agentic-ai",
-      "publishedAt": "2026-12-16T11:53:12.000Z",
-      "excerpt": "With AI agents, a team builds in an afternoon what used to take days. And in many teams the same proposal comes up, one that sounds logical: if we build faster, let's shorten the Sprint. Before doing it, it is worth separating two things the Sprint easily mixes up: validating what we deliver and validating what we achieve with it. I prepared this infographic to explain it. Two loops, two validations Each small loop is a feature: it is analysed, coded and validated. When we close it, we check that it was delivered well: that it works, that it meets the Definition of Done and that someone on the",
-      "titleJa": "スプリントはゴールと成果を検証する、AI エージェント時代も同様に",
-      "summaryJa": "AIエージェントにより開発速度が大幅に向上する一方で、スプリントを短縮すべきという提案が出ることがあります。しかし成果物の納品検証と実現したアウトカム検証は区別すべきです。スプリント内の小さなループで機能を検証し、その成果が実際のビジネス価値につながったかを別途確認することが重要です。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Great Value?",
-      "url": "https://qahiccupps.blogspot.com/2026/12/great-value.html",
-      "publishedAt": "2026-12-16T06:52:54.000Z",
-      "excerpt": "Earlier this year I completed Ruth Malan's Advent of System Seeing for 2025 months late but had a blast exercising my systems thinking, modelling, sketching, and zine-making skills. The 2026 edition is now running and I'm trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. It's going OK so far. Day 16 Full description) Value Network Day 12 and picked entities from my map of the players in the recruitment world to create this: Some thoughts: but my gut reaction is tha",
-      "titleJa": "価値提供のあり方を考える",
-      "summaryJa": "システム思考を学ぶアドベントカレンダーに参加した著者が、採用業界の関係者マップを作成し価値ネットワークを分析。日々のエクササイズを通じてシステム設計と価値提供の本質について考察しています。"
     },
     {
       "category": "PdM",
