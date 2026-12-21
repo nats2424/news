@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-21T13:43:59.563Z",
+  "updatedAt": "2026-12-21T23:53:20.066Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "publishedAt": "2026-12-21T21:09:52.000Z",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "titleJa": "How I AI: Opus 5.6とSonnet 5.6レビュー―優れたコード生成、残念なセンス",
+      "summaryJa": "Lenny's Podcast Networkの週刊番組。ClaudeのOpus 5.6とSonnet 5.6の正直なレビューを通じて、各モデルの強みと弱点、そしてOpisを夜通し稼働させるためのプロンプト技法を紹介する。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "publishedAt": "2026-12-21T20:38:06.000Z",
+      "excerpt": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "titleJa": "Opus 5.6とSonnet 5.6の本音レビュー",
+      "summaryJa": "ClaudeのOpus 5.6とSonnet 5.6について、各モデルの得意分野と共通の弱点、効果的なプロンプト活用法を解説するポッドキャスト。AIモデルの実践的な使い分けと活用のコツを詳しく説明する。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Your Sprint doesn't have to start on Monday",
+      "url": "https://www.scrum.org/resources/blog/your-sprint-doesnt-have-start-monday",
+      "publishedAt": "2026-12-21T19:40:03.000Z",
+      "excerpt": "Image When people first learn Scrum, they often picture a Sprint that starts on Monday and ends on Friday. It sounds tidy. But many teams don't work that way. Instead, many of the Scrum teams that I have worked with have started their Sprint on Wednesday with Sprint Planning and finished the Sprint on Tuesday, usually with the Sprint Review and Sprint Retrospective on the same day but as separate meetings. 1) Fridays off, Mondays catching up The reason is simple. So many people like to take Fridays off. If your Sprint ends on a Friday, you may be holding your Sprint Review with half the room m",
+      "titleJa": "スプリント開始を月曜日に限定する必要はない",
+      "summaryJa": "Scrumチームのスプリント開始日は必ずしも月曜日である必要はない。金曜日に休みを取るチームメンバーが多い場合、スプリント開始を水曜日にしてスプリント終了を火曜日にするなど、チームのワークスタイルに合わせた柔軟なスプリント設計が実践的である。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -10,6 +40,16 @@
       "excerpt": "TL;DR: What Agile Practitioners Want to Learn in 2027 Fifty-one agile practitioners among Food for Agile Thought subscribers shared their learning priorities for 2027. Leading AI adoption and building AI assistants without coding each attracted 25 votes. Career repositioning followed with 24. However, only 12 respondents selected both leading and building, and 15 of the 16 interested in non-AI skills also wanted to improve their AI capabilities. Thesis: A late 2026 survey of 51 Agile practitioners shows their professional dilemma for 2027: they want practical AI skills, want to help their orga",
       "titleJa": "2027年のアジャイル実践者の学習課題と懸念事項",
       "summaryJa": "51人のアジャイル実践者を対象とした調査で、2027年の学習優先事項が明らかに。AI導入とAIアシスタント構築がそれぞれ25票で最多、次にキャリア転職が24票。ただし両方を選んだのは12人のみで、AIスキル習得への関心が業界全体で高まっている傾向が見られます。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Sprint Planning with AI Agents: Plan by What the Team Can Review",
+      "url": "https://www.scrum.org/resources/blog/sprint-planning-ai-agents-plan-what-team-can-review",
+      "publishedAt": "2026-12-21T09:03:07.000Z",
+      "excerpt": "With AI agents, the hard question in Sprint Planning has changed. We used to struggle to decide how much work would fit in the Sprint. Now almost everything fits, because in one week an agent can propose and build more changes than the team can look at properly. And that is the trap. A change nobody has reviewed well is not finished work. It is a problem that shows up later, almost always in production. In the previous article I explained that the limit of the Sprint is no longer what we are able to build, but what we are able to analyse and review. Here I want to bring that idea down to Sprin",
+      "titleJa": "AIエージェント時代のスプリント計画―レビュー可能な量を基準に",
+      "summaryJa": "AIエージェントの導入により、スプリント計画の課題が変わった。従来は実装量が制約だったが、今はエージェントが大量の変更を提案するため、チームがレビューできる量が真の制約になる。未レビューの変更は完了ではなく、本番環境での問題につながるリスクがある。"
     },
     {
       "category": "QA",
@@ -103,16 +143,6 @@
     },
     {
       "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Detailed instructions freeze a team",
-      "url": "https://www.scrum.org/resources/blog/detailed-instructions-freeze-team",
-      "publishedAt": "2026-12-17T23:00:00.000Z",
-      "excerpt": "Look at your team board. Who decided what's on it, and when did the team last change it? From the Scrum Guide: \"Rather than provide people with detailed instructions, the rules of Scrum guide their relationships and interactions.\" The Cambridge Dictionary defines instructions as \"information about how to do, make, or use something.\" Detailed means \"giving a lot of information with many details\", and details are \"exact and complete information about something.\" So detailed instructions are exact and complete information about how to do something. Two sentences earlier, in the same paragraph, th",
-      "titleJa": "細かい指示がチームの活動を硬直させる",
-      "summaryJa": "Scrum Guideでは詳細な指示ではなくScrumのルールがチームの関係性と相互作用を導くべきとされています。チームボードの内容や変更頻度を検証することで、チームが本当に自己組織化できているか、過度な細かい指示によって硬直していないかを評価することが重要です。"
-    },
-    {
-      "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
       "title": "The SCARF model: what it is and how to use it on projects",
       "url": "https://rebelsguidetopm.com/how-to-use-the-scarf-framework-to-manage-change-on-projects/",
@@ -130,16 +160,6 @@
       "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 17 Full description) Preparation the blind men and the elephant, a story of (lack of) systems thinking and the (potential) power of collaboration if ever there was one: ... the moral of the parable is that humans have a tendency to claim absolute truth based on their limited, subjective experience as they ignore other people's limited, subjective experi",
       "titleJa": "システム思考の盲点を越えて—異なる視点の統合",
       "summaryJa": "Ruth Malanの「2026年システム認識アドベント」の17日目の練習として、「盲人と象」の寓話を通じてシステム思考の欠如と協働の可能性を検討。限定的で主観的な経験のみに基づいた絶対的真実の主張という人間の傾向を指摘し、他者の視点を統合することの重要性を探索する。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Termine zusagen, ohne den Umfang zu kennen",
-      "url": "https://www.scrum.org/resources/blog/termine-zusagen-ohne-den-umfang-zu-kennen",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "excerpt": "Serie Produktorganisation, Teil 3: Planung & Lieferung · Erfolgsmassstab & Ergebnismessung «Ohne klaren Umfang kann ich keinen Termin zusagen.» Dieser Einwand begleitet jede Planung in Projekten. Der Artikel behandelt die Dimensionen Planung & Lieferung sowie Erfolgsmassstab & Ergebnismessung. Ein Kundenprojekt zeigt, wie sich trotzdem ein Termin zusagen lässt und woran Sie danach Erfolg messen. Wenn der Kunde Liefertermine verlangt Vor einigen Jahren traf ich an meinem ersten Arbeitstag in einer neuen Rolle einige Business Analysten in einem Sitzungszimmer an. Sie arbeiteten ebenfalls neu an ",
-      "titleJa": "スコープ不確定下での納期約束—プロダクト組織における計画と成果測定",
-      "summaryJa": "プロダクト組織シリーズ第3部として、スコープが明確でない状況下での納期設定とその成功測定について解説。顧客からの期限要求に対応するための計画と実行アプローチを、実際のプロジェクト事例を通じて提示し、スコープ不確定でも納期を約束するための実践的な方法論を紹介。"
     },
     {
       "category": "QA",
@@ -230,26 +250,6 @@
       "excerpt": "Something is changing in portfolio reporting, and it’s about who is doing the work. Or rather, what is doing the work. AI in the PMO is a given today, and yet your dashboards were probably built for a human-only workforce. I know I’m not alone in using AI tools for project work. I have scheduled jobs that run weekly and monthly, doing tasks like checking for updates in one place then taking action in another tool if an update is found, and drafting documentation to a regular schedule. The State of AI in Portfolio Management report from Tempo concludes that while 91% of organizations are piloti",
       "titleJa": "AI時代のPMOダッシュボード設計",
       "summaryJa": "ポートフォリオ管理においてAIツールが組み込まれる時代に、既存の人間中心のダッシュボード設計では対応不十分であることを指摘。AIが定期的に実行するタスクや自動化されたワークフローの可視化方法について考察し、Tempo社のレポートを引用している。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "publishedAt": "2026-12-14T16:01:57.000Z",
-      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "titleJa": "AI導入企業の実例から学ぶ最新活用法",
-      "summaryJa": "Lenny's Podcast Networkの「How I AI」シリーズで、GPT-6.3 Astraのレビューと、AI導入率90%を達成したMetaviewの事例を紹介。エンタープライズレベルでのAI活用の実態について探索するポッドキャストの週間コンテンツ。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "publishedAt": "2026-12-13T13:31:59.000Z",
-      "excerpt": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
-      "titleJa": "AIが変えていないもの：Jeff Pattonの視点",
-      "summaryJa": "Lenny's Newsletterでのポッドキャスト対談。Jeff Pattonがユーザーストーリーテンプレートの廃止や「踊るクマウェア」という概念、優れたプロダクトチームが実践すべき2つの重要事項について議論しており、AI時代におけるプロダクト開発の本質に焦点を当てています。"
     },
     {
       "category": "PdM",
