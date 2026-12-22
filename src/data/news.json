@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-22T13:06:59.429Z",
+  "updatedAt": "2026-12-22T22:36:08.490Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
+      "url": "https://testguild.com/podcast/a617-dave/",
+      "publishedAt": "2026-12-22T16:01:57.000Z",
+      "excerpt": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing […]",
+      "titleJa": "Robot Frameworkのテストをパフォーマンステストで再利用する",
+      "summaryJa": "Robot Frameworkで書かれた機能テストは、パフォーマンステストにも再利用できます。Dave Amiesの知見を通じて、既存のテストを活かしたパフォーマンステスト実装のアプローチが解説されており、テスト効率化の実践的な手法として有用です。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "publishedAt": "2026-12-22T13:31:57.000Z",
+      "excerpt": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "titleJa": "AIが生み出す新しいクリエイターエコノミーの隆盛",
+      "summaryJa": "Sunoの最高プロダクト責任者Jack Brodが、AIと音楽著作権、プロダクトマネジャーの需要増加、そして実効性のあるリテンション施策について言及。クリエイターエコノミーの変化と、AIがもたらす新たなビジネス機会の可能性が論じられています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -232,16 +252,6 @@
       "summaryJa": "Teresa TorresとPetra Willeが、2027年のプロダクト開発で学びたいテーマについてリーダーの意見を集約。すべての回答がAIに関連するもので、両者が自らの実験ノートを開いて知見を共有するエピソードです。"
     },
     {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "publishedAt": "2026-12-15T13:31:52.000Z",
-      "excerpt": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
-      "titleJa": "Googleの躍進:DeepMindの年間最高モデル「Neon」誕生まで",
-      "summaryJa": "GoogleがDeepMindと共同で開発した年間モデル「Neon」のリリースに至るまでの過程と戦略について掘り下げたエピソード。Googleがどのようにして競争力を回復し、AI領域での優位性を確立したかが語られています。"
-    },
-    {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
       "title": "The AI-ready PMO: what to track when part of your workforce is software",
@@ -340,16 +350,6 @@
       "excerpt": "Licensing data creates continuing obligations that the payload alone cannot explain.",
       "titleJa": "APIの価格設定が考慮すべきコスト要因",
       "summaryJa": "APIの価格設定には、ライセンスデータからもたらされる継続的な義務が存在し、ペイロード単体では説明できないコスト要因がある。APIのビジネスモデル構築時に、見落としやすい隠れたコストを含めた価格戦略を立てることの重要性を提示している。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
-      "url": "https://testguild.com/podcast/a614-imran/",
-      "publishedAt": "2026-12-01T15:07:15.000Z",
-      "excerpt": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
-      "titleJa": "AIテスト、一度のパスで十分ではない理由",
-      "summaryJa": "AIはすでに本番環境で広く使われているが、適切なテストが行われているのか。本エピソードではAIシステムのテストの課題と実践的なアプローチについて、Imran Aliをゲストに議論します。"
     }
   ]
 }
