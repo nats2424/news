@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-22T04:42:45.928Z",
+  "updatedAt": "2026-12-22T13:06:59.429Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Is AI Rewriting Scrum?",
+      "url": "https://www.scrum.org/resources/blog/ai-rewriting-scrum",
+      "publishedAt": "2026-12-22T09:42:24.000Z",
+      "excerpt": "Yes. The parts we built around slow, expensive code. The part that sets direction now matters more. Atlassian put product managers and designers into squads where everyone was simply an \"AI builder\". At first they moved faster than ever. About a month later, people had gone back to their old jobs. Sherif Mansour of Atlassian tells that story. The conclusion: \"We realized throughput's not our problem, direction's our problem.\" I think Scrum Teams are about to learn the same lesson. AI hit the gas. Who's steering? Faros AI looked at data from more than 10,000 developers. Teams that used AI heavi",
+      "titleJa": "AIがスクラムを変える：方向性こそが競争優位",
+      "summaryJa": "AIツール導入によってコード開発のスピードは大幅に向上した一方で、AtlassianではAIビルダーチームが方向性の欠如に直面し、当初の成果が継続しなかった事例を紹介。結論として「スループットではなく、方向性が課題」と指摘。スクラムチームもAI時代に舵取りの重要性を学ぶ転換点を迎えている。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Getting to Carnegie Hall",
+      "url": "https://qahiccupps.blogspot.com/2026/12/the-way-to-carnegie-hall.html",
+      "publishedAt": "2026-12-22T08:34:37.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 22 Today we’re going to step back, reflect on what we have covered over the past 3 weeks, take notes on what you have learned about systems during this Advent(ure) of System Seeing, and create a draft of the cover page of your zine! (Full description) Learning I had never watched or read anything by Ackoff until the short video clip on Day 4, although I",
+      "titleJa": "システムシーイング・アドベント2026：Day 22の振り返りと実践",
+      "summaryJa": "Ruth Malan氏の「System Seeing(システムシーイング)」アドベントカレンダーに取り組む著者の実践記。Day 22では過去3週間の学習内容を振り返り、システムに関する気づきをまとめ、同人誌の表紙案を作成する演習に取り組んでいる。Ackoff等の理論的背景を学びながら、実践的なシステムズシンキング能力の開発を進めている。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -122,16 +142,6 @@
       "summaryJa": "Ruth Malanの「2026年システム思考アドベント」に参加し、日々の実践課題に取り組む記事。19日目では2ページ分のzineを作成し、学習内容を整理・共有する。システムと分析層の可視化スケッチを通じて、複雑なシステムの理解を深める取り組みを紹介。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Taylor passt zu Ihren KI-Agenten, plus 6 Management-Vordenker für die Menschen, die sie steuern 🇩🇪",
-      "url": "https://www.scrum.org/resources/blog/taylor-passt-zu-ihren-ki-agenten-plus-6-management-vordenker-fur-die-menschen-die-sie-steuern",
-      "publishedAt": "2026-12-18T08:53:43.000Z",
-      "excerpt": "In Kürze: Taylorismus und KI Wenn Sie Ihre KI-Agenten nur vage spezifizieren, während Sie Ihre Mitarbeiter an Lizenznutzung, Prompt-Volumen und KI-generiertem Output messen, dann wenden Sie Taylors Scientific Management auf die falsche Hälfte des Systems an. Der Taylorismus beruht auf expliziten Aufgaben, definierten Standards und systematischen Experimenten, was gut zu KI-Agenten passt. Die Menschen, die diese Agenten steuern und prüfen, brauchen jedoch etwas anderes, was sechs andere Management-Vordenker, Mary Parker Follett, Peter Drucker, Russell Ackoff, Eliyahu M. Goldratt, Edgar Schein u",
-      "titleJa": "AI時代のテーラー経営管理: 人と機構のアンバランス",
-      "summaryJa": "AI・エージェントにテーラー主義(Scientific Management)を適用する場合、仕様定義・基準設定・実験という手法はAIシステムに適しているが、それを操作・検証する人間側には異なるマネジメント思想が必要。Mary Parker Follett、Peter Drucker、Russell Ackoff等の6人の経営思想家の知見が重要であることを指摘している。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Wheel Work it Out",
@@ -150,16 +160,6 @@
       "excerpt": "Carole Osterweil This article features an edited extract from Project Delivery, Uncertainty and Neuroscience by Carole Osterweil, who explains the SCARF model and the brain science behind it. After Carole’s extract, I’ve added my own take on using SCARF on a live project. Managers should have a basic understanding of how the human brain works because it helps you navigate difficult situations. A bit of brain science goes a long way. Unconvinced? Think about the projects you’re working on. How often have you seen a team member becoming defensive or a client getting wound up and quite aggressive",
       "titleJa": "SCARFモデルとは何か、プロジェクトでの活用方法",
       "summaryJa": "SCARFモデルは脳科学に基づいたプロジェクト管理の枠組みです。本記事では、プロジェクトマネージャーが人間の脳の仕組みを理解することの重要性を解説し、難しい状況への対応やチームの防御的な態度、クライアントの感情的な反応を管理する際にSCARFモデルを実践的に活用する方法を紹介しています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Dragon Drop",
-      "url": "https://qahiccupps.blogspot.com/2026/12/dragon.html",
-      "publishedAt": "2026-12-17T08:31:02.000Z",
-      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 17 Full description) Preparation the blind men and the elephant, a story of (lack of) systems thinking and the (potential) power of collaboration if ever there was one: ... the moral of the parable is that humans have a tendency to claim absolute truth based on their limited, subjective experience as they ignore other people's limited, subjective experi",
-      "titleJa": "システム思考の盲点を越えて—異なる視点の統合",
-      "summaryJa": "Ruth Malanの「2026年システム認識アドベント」の17日目の練習として、「盲人と象」の寓話を通じてシステム思考の欠如と協働の可能性を検討。限定的で主観的な経験のみに基づいた絶対的真実の主張という人間の傾向を指摘し、他者の視点を統合することの重要性を探索する。"
     },
     {
       "category": "QA",
