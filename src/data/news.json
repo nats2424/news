@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-23T03:54:15.017Z",
+  "updatedAt": "2026-12-23T12:50:11.225Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Learning Scrum By Playing It (Gamified Learning)",
+      "url": "https://www.scrum.org/resources/blog/learning-scrum-playing-it-gamified-learning",
+      "publishedAt": "2026-12-23T09:37:53.000Z",
+      "excerpt": "Image Knowing is not the same as doing Scrum is founded on empiricism: knowledge comes from experience and making decisions based on what is observed. We teach that sentence in almost every class. And then we often teach Scrum itself in the least empirical way possible: by explaining it. There is nothing wrong with explanation. People need the words and the structure. But behaviour changes when people have been in a situation, made a decision, seen the consequences and talked about what happened. That is transparency, inspection and adaptation, applied to learning. A game creates exactly that ",
+      "titleJa": "ゲーム化学習でスクラムを習得する",
+      "summaryJa": "スクラムの実践的学習にはゲーミフィケーションが効果的であることを説く。経験を通じた意思決定と結果の観察、振り返りこそが、スクラムの根本原理である経験主義の学習に不可欠であり、ゲームはそうした環境を実現するツールとなる。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "What is Adventure?",
+      "url": "https://qahiccupps.blogspot.com/2026/12/what-is-adventure.html",
+      "publishedAt": "2026-12-23T06:16:13.000Z",
+      "excerpt": "Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 23 Full description) Quote I don't think I have taken less time to do one of Ruth's exercises. As soon as I read the brief I knew what I wanted to have on my back cover. At the weekend I was reading an article in The Guardian about Jost Kobusch, a German mountaineer, who is attempting to climb Everest solo, with minimal equipment, using a difficult route, without",
+      "titleJa": "アドベンチャーとは何か：システム思考の実践",
+      "summaryJa": "Ruth Malanのシステム思考に関する日次エクササイズの実践記録。15〜30分の時間制限の中で、各演習に取り組みながらブログで体験を共有しており、ドイツの登山家Jost Kobuschesがエベレスト単独登頂を試みる記事を読んだことが題材になっている。"
+    },
     {
       "category": "QA",
       "sourceName": "TestGuild",
@@ -73,6 +93,16 @@
     },
     {
       "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "What’s The Future of Project Management in 2027 and beyond?",
+      "url": "https://rebelsguidetopm.com/project-management-the-next-10-years/",
+      "publishedAt": "2026-12-21T15:42:11.000Z",
+      "excerpt": "What is the future of project management? Let’s look ahead and see what the next 10 years will bring for project management software, jobs, and the role itself. Does project management have a future? If you're asking yourself if project management has a future, then I think you might be asking the wrong question! The question is: what kind of future is it going to be for project professionals? The project management role isn't going anywhere. The World Economic Forum's Future of Jobs report 2027 says 82% of employers expect AI literacy to be used more by 2032, and 24% expect programming skills",
+      "titleJa": "2027年以降のプロジェクトマネジメントの将来像",
+      "summaryJa": "プロジェクトマネジメントの役割は今後も重要性を保つとされている。World Economic Forumの2027年版レポートでは、2032年までにAIリテラシーやプログラミングスキルへの需要が高まることが予測されており、プロジェクト専門職の変化する役割について考察する。"
+    },
+    {
+      "category": "PjM",
       "sourceName": "Scrum.org Blog",
       "title": "What Agile Practitioners Want to Learn in 2027, and What Worries Them",
       "url": "https://www.scrum.org/resources/blog/what-agile-practitioners-want-learn-2027-and-what-worries-them",
@@ -110,16 +140,6 @@
       "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 20 Full description) Zine Pages yesterday's efforts I belatedly realised that I'd missed out an important aspect of what I wanted to say, so I traced the structure of the page, shifted it left, and redrew it with the addition of some text about projections of the system: I like this better. two pages away and replaced them with a page inspired by sketch",
       "titleJa": "削除・修正・再作成：システム思考の実践",
       "summaryJa": "Ruth Malanの「Advent of System Seeing 2026」の日次ワークショップに取り組んでいる著者が、20日目の実習で気付いた不足していた観点を反映させるため、ページレイアウトを見直し、システムの投影に関するテキストを追加して再構成した経験を述べている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "When AI Does the Middle, Accountability Moves to the Ends",
-      "url": "https://www.scrum.org/resources/blog/when-ai-does-middle-accountability-moves-ends",
-      "publishedAt": "2026-12-20T07:00:00.000Z",
-      "excerpt": "Image The team I am part of right now could not keep its pace without AI. Most of the work between a product decision and a change running in production is done by AI agents, and nobody on the team pretends otherwise. What we had to settle was who answers for the result. Sanjay Saini asked the same question on Scrum.org in October, and his starting point is that Scrum \"never defined the Product Owner by the tasks they personally perform\" but \"defined them by accountability\" [1]. AI can take the tasks, he says, which leaves open what happens to the accountability when it does. In June I wrote i",
-      "titleJa": "AIが中間工程を担うとき、責任は両端へ移行する",
-      "summaryJa": "AIエージェントが製品決定から本番リリースまでの中間工程の大部分を自動化する現在、責任（アカウンタビリティ）の所在が問われている。Scrumではプロダクトオーナーが責任者として定義されているが、AIが実行タスクを引き継ぐ場合、その責任がどこに移行するのかが課題となる。"
     },
     {
       "category": "PdM",
@@ -160,16 +180,6 @@
       "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 19 We'll spend two days working on the next two-page spread of our zine, as a mechanism to distil and share what we've been learning. (Full description) Pages I read the description and knew immediately what I wanted to show: the system plus layers of projected analysis. I pulled out the various sketches I've done over the last couple of weeks and made ",
       "titleJa": "システム思考の可視化レイヤー",
       "summaryJa": "Ruth Malanの「2026年システム思考アドベント」に参加し、日々の実践課題に取り組む記事。19日目では2ページ分のzineを作成し、学習内容を整理・共有する。システムと分析層の可視化スケッチを通じて、複雑なシステムの理解を深める取り組みを紹介。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Wheel Work it Out",
-      "url": "https://qahiccupps.blogspot.com/2026/12/wheel-work-it-out.html",
-      "publishedAt": "2026-12-18T08:08:56.000Z",
-      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 18 Full description) Wheel To be honest I wouldn't like to ride a bike with a wheel this shape 🤪 but... cause of that trend and there's no way to represent it explicitly on the diagram except by adding more words to the centre node. AI bubble expands to Boom in AI use to show how the boom feeds the boom (until it doesn't). But how? I feel like I might ",
-      "titleJa": "ホイール・ワークアウト: システム思考の実践",
-      "summaryJa": "Ruth Malanの「Advent of System Seeing 2026」の18日目の演習に取り組んだ記事。システム図でホイール形状を用いて、AIブームがどのように自己増強されるメカニズムを表現するかを検討。15〜30分の制限時間内に図示の課題と因果関係の表現方法を探索している。"
     },
     {
       "category": "PjM",
@@ -250,16 +260,6 @@
       "excerpt": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI. So for the final episode of the year, she and Petra open up their own lab notebooks. In this year-",
       "titleJa": "2026年振り返り:プロダクトリーダーたちのAI実験ノート",
       "summaryJa": "Teresa TorresとPetra Willeが、2027年のプロダクト開発で学びたいテーマについてリーダーの意見を集約。すべての回答がAIに関連するもので、両者が自らの実験ノートを開いて知見を共有するエピソードです。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "The AI-ready PMO: what to track when part of your workforce is software",
-      "url": "https://rebelsguidetopm.com/ai-ready-pmo/",
-      "publishedAt": "2026-12-14T16:54:22.000Z",
-      "excerpt": "Something is changing in portfolio reporting, and it’s about who is doing the work. Or rather, what is doing the work. AI in the PMO is a given today, and yet your dashboards were probably built for a human-only workforce. I know I’m not alone in using AI tools for project work. I have scheduled jobs that run weekly and monthly, doing tasks like checking for updates in one place then taking action in another tool if an update is found, and drafting documentation to a regular schedule. The State of AI in Portfolio Management report from Tempo concludes that while 91% of organizations are piloti",
-      "titleJa": "AI時代のPMOダッシュボード設計",
-      "summaryJa": "ポートフォリオ管理においてAIツールが組み込まれる時代に、既存の人間中心のダッシュボード設計では対応不十分であることを指摘。AIが定期的に実行するタスクや自動化されたワークフローの可視化方法について考察し、Tempo社のレポートを引用している。"
     },
     {
       "category": "PdM",
