@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-23T12:50:11.225Z",
+  "updatedAt": "2026-12-23T22:22:54.702Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "publishedAt": "2026-12-23T13:02:43.000Z",
+      "excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "titleJa": "Copilotの改善成功事例：より優れたモデルより文脈理解がAI活用を左右する",
+      "summaryJa": "Microsoftの Jacob Andreou が登壇し、Copilot の改善プロセスと、職場での AI 活用において「より高度なモデル」よりも「適切な文脈」が重要である理由を解説する。20分間のセッション。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -220,16 +230,6 @@
       "excerpt": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered. And they feel like they",
       "titleJa": "プロダクトディスカバリーの3つの起点：ソリューション、ニーズ、アウトカム",
       "summaryJa": "多くのチームは何から始めるべきか分からず、ステークホルダーから指示されるままになっています。ディスカバリーの習慣がないよりはあった方が良いですが、本来はチームが自律的に判断し、ソリューション・ニーズ・アウトカムのいずれかを起点にディスカバリーを推進することが重要です。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "I want your feedback",
-      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
-      "publishedAt": "2026-12-15T20:02:30.000Z",
-      "excerpt": "Take the 2026 readers’ survey—fabulous prizes await!",
-      "titleJa": "2026年読者アンケートにご協力ください",
-      "summaryJa": "Lennyのニュースレターが読者フィードバック調査を実施中。読者からの意見収集を通じて、プロダクト関連情報の質向上を目指しています。"
     },
     {
       "category": "QA",
