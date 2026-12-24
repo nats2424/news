@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-24T03:57:56.119Z",
+  "updatedAt": "2026-12-24T12:54:42.913Z",
   "items": [
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "Looking & Seeing",
+      "url": "https://qahiccupps.blogspot.com/2026/12/looking-seeing.html",
+      "publishedAt": "2026-12-24T06:13:29.000Z",
+      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 24 Full description) The Zine last time was Explore It! and this time Signals and Levers. I changed the title to Looking and Seeing because that's what we've been doing in this series of exercises: finding ways to view the system under study and then being careful to understand what that shows us. Looking is necessary, but it's not sufficient. Here's th",
+      "titleJa": "見る力と理解する力",
+      "summaryJa": "Ruth Malanの「System Seeing Advent 2026」の日次練習に取り組んでいる記事。システムを観察するための様々な視点の見つけ方と、その観察結果を正しく理解することの重要性について探索。単なる「見る」だけでなく「理解する」ことの必要性を強調している。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -180,16 +190,6 @@
       "excerpt": "The Google Digital Marketing certificate is one of the most popular of the Google Professional Certifications out there. I took the course in 2024 and earned the certificate. The TL;DR: Yes, you can get an entry-level job with a digital marketing certificate, but it will definitely help to have some experience in the field as well. Employers expect it. While I’m not a full-time digital marketer, I run a blog and manage my own online presence as an author so I know the value of this certificate firsthand. So outside of my project management day job I do have a reason to brush up on digital mark",
       "titleJa": "Googleデジタルマーケティング認定資格で取得できる職種",
       "summaryJa": "Googleのデジタルマーケティング認定資格は入門レベルの職業取得に有効だが、採用企業は実務経験も重視する傾向がある。著者が2024年に資格を取得した経験から、ブログ運営やオンラインでのプレゼンス管理において本資格の価値を実証している。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Seeya Layer",
-      "url": "https://qahiccupps.blogspot.com/2026/12/seeya-layer.html",
-      "publishedAt": "2026-12-19T06:57:30.000Z",
-      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 19 We'll spend two days working on the next two-page spread of our zine, as a mechanism to distil and share what we've been learning. (Full description) Pages I read the description and knew immediately what I wanted to show: the system plus layers of projected analysis. I pulled out the various sketches I've done over the last couple of weeks and made ",
-      "titleJa": "システム思考の可視化レイヤー",
-      "summaryJa": "Ruth Malanの「2026年システム思考アドベント」に参加し、日々の実践課題に取り組む記事。19日目では2ページ分のzineを作成し、学習内容を整理・共有する。システムと分析層の可視化スケッチを通じて、複雑なシステムの理解を深める取り組みを紹介。"
     },
     {
       "category": "PjM",
