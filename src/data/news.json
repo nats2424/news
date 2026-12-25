@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-25T03:43:43.839Z",
+  "updatedAt": "2026-12-25T12:46:28.157Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Truth About AI and the Firing of Scrum Masters",
+      "url": "https://www.scrum.org/resources/blog/truth-about-ai-and-firing-scrum-masters",
+      "publishedAt": "2026-12-25T11:35:16.000Z",
+      "excerpt": "Image Many Scrum Masters are asking me the same question: is AI taking our jobs? I recently put it to John Summers, a long-time Scrum Master based in Poland. Seven months before we spoke, all he had done with AI was generate an image or two. Today he is one of the heavier AI users in his Scrum Master community. I expected him to say \"learn AI or leave\". He did say something close to that. But he also said that AI itself gets the Scrum Master wrong. AI is a convenient explanation John does not deny that the market is tough. He just doubts that AI is the main cause. IT hired heavily during the C",
+      "titleJa": "AIはスクラムマスターの仕事を奪うのか？",
+      "summaryJa": "スクラムマスターたちがAIによる失業を懸念する中、実際にAIを活用しているスクラムマスターの事例を紹介。AIツールの急速な導入が進む一方で、AIはスクラムマスターの役割を正確に理解できていないという課題が指摘されており、市場の変化と技術導入の実態を探る記事。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -130,16 +140,6 @@
       "excerpt": "What is the future of project management? Let’s look ahead and see what the next 10 years will bring for project management software, jobs, and the role itself. Does project management have a future? If you're asking yourself if project management has a future, then I think you might be asking the wrong question! The question is: what kind of future is it going to be for project professionals? The project management role isn't going anywhere. The World Economic Forum's Future of Jobs report 2027 says 82% of employers expect AI literacy to be used more by 2032, and 24% expect programming skills",
       "titleJa": "2027年以降のプロジェクトマネジメントの将来像",
       "summaryJa": "プロジェクトマネジメントの役割は今後も重要性を保つとされている。World Economic Forumの2027年版レポートでは、2032年までにAIリテラシーやプログラミングスキルへの需要が高まることが予測されており、プロジェクト専門職の変化する役割について考察する。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "What Agile Practitioners Want to Learn in 2027, and What Worries Them",
-      "url": "https://www.scrum.org/resources/blog/what-agile-practitioners-want-learn-2027-and-what-worries-them",
-      "publishedAt": "2026-12-21T11:09:49.000Z",
-      "excerpt": "TL;DR: What Agile Practitioners Want to Learn in 2027 Fifty-one agile practitioners among Food for Agile Thought subscribers shared their learning priorities for 2027. Leading AI adoption and building AI assistants without coding each attracted 25 votes. Career repositioning followed with 24. However, only 12 respondents selected both leading and building, and 15 of the 16 interested in non-AI skills also wanted to improve their AI capabilities. Thesis: A late 2026 survey of 51 Agile practitioners shows their professional dilemma for 2027: they want practical AI skills, want to help their orga",
-      "titleJa": "2027年のアジャイル実践者の学習課題と懸念事項",
-      "summaryJa": "51人のアジャイル実践者を対象とした調査で、2027年の学習優先事項が明らかに。AI導入とAIアシスタント構築がそれぞれ25票で最多、次にキャリア転職が24票。ただし両方を選んだのは12人のみで、AIスキル習得への関心が業界全体で高まっている傾向が見られます。"
     },
     {
       "category": "QA",
