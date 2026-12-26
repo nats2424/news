@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-26T12:02:58.651Z",
+  "updatedAt": "2026-12-26T21:10:54.043Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Silicon Valley Product Group",
+      "title": "2027 – The Year of the Product Model",
+      "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+      "publishedAt": "2026-12-26T18:48:05.000Z",
+      "excerpt": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that... The post 2027 – The Year of the Product Model appeared first on Silicon Valley Product Group.",
+      "titleJa": "2027年はプロダクトモデルの時代へ",
+      "summaryJa": "2027年の市場トレンドに関する予測記事。プロダクト開発の中心となるプロダクトモデルの重要性が高まることを示す市場シグナルが存在すると著者は指摘しており、今後のプロダクト戦略の方向性を考察している。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
