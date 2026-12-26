@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:41:34.032Z",
+  "updatedAt": "2026-12-26T12:02:58.651Z",
   "items": [
     {
       "category": "PjM",
@@ -340,16 +340,6 @@
       "excerpt": "The Build: How I connected decisions by phone to work across Product Coalition.",
       "titleJa": "代理人の電話報告では不十分、実績証明が必須",
       "summaryJa": "Product Coalitionにおいて、電話を通じた意思決定とその実績証明プロセスの重要性について考察。組織内での信頼構築とアカウンタビリティの向上に向けた具体的なアプローチを紹介している。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "What Your API Price Has to Cover",
-      "url": "https://www.productcoalition.com/p/what-your-api-price-has-to-cover",
-      "publishedAt": "2026-12-05T09:01:36.000Z",
-      "excerpt": "Licensing data creates continuing obligations that the payload alone cannot explain.",
-      "titleJa": "APIの価格設定が考慮すべきコスト要因",
-      "summaryJa": "APIの価格設定には、ライセンスデータからもたらされる継続的な義務が存在し、ペイロード単体では説明できないコスト要因がある。APIのビジネスモデル構築時に、見落としやすい隠れたコストを含めた価格戦略を立てることの重要性を提示している。"
     }
   ]
 }
