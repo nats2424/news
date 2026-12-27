@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-27T03:13:54.636Z",
+  "updatedAt": "2026-12-27T12:17:16.241Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Bain's 60 Percent Is an Output Number",
+      "url": "https://www.scrum.org/resources/blog/bains-60-percent-output-number",
+      "publishedAt": "2026-12-27T07:00:00.000Z",
+      "excerpt": "Image Bain's page on the product operating model in consumer products says that companies using it \"have achieved up to a 60% reduction in product development time and a 36% reduction in development costs\" [1]. I read that sentence twice, because the team I am part of has improved the same kind of number, in software and not in consumer products, and I know what such numbers leave out. We track lead time, cycle time and work item aging, using Actionable Agile in Jira plus some tools we vibe coded ourselves. All of it has improved, and all of it also measures output, which tells us how quickly ",
+      "titleJa": "Bainの60%削減は出力指標にすぎない",
+      "summaryJa": "Bainの製品オペレーティングモデルは開発時間60%削減、開発コスト36%削減を謳っているが、これらは出力指標であり、実際の価値創造を完全には示していない。リードタイム、サイクルタイム、ワークアイテムエイジングなどの測定指標で改善は見られるが、スピードだけでなく本質的な成果の質を測定することの重要性が指摘されている。"
+    },
     {
       "category": "PdM",
       "sourceName": "Silicon Valley Product Group",
@@ -130,16 +140,6 @@
       "excerpt": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
       "titleJa": "Opus 5.6とSonnet 5.6の本音レビュー",
       "summaryJa": "ClaudeのOpus 5.6とSonnet 5.6について、各モデルの得意分野と共通の弱点、効果的なプロンプト活用法を解説するポッドキャスト。AIモデルの実践的な使い分けと活用のコツを詳しく説明する。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Your Sprint doesn't have to start on Monday",
-      "url": "https://www.scrum.org/resources/blog/your-sprint-doesnt-have-start-monday",
-      "publishedAt": "2026-12-21T19:40:03.000Z",
-      "excerpt": "Image When people first learn Scrum, they often picture a Sprint that starts on Monday and ends on Friday. It sounds tidy. But many teams don't work that way. Instead, many of the Scrum teams that I have worked with have started their Sprint on Wednesday with Sprint Planning and finished the Sprint on Tuesday, usually with the Sprint Review and Sprint Retrospective on the same day but as separate meetings. 1) Fridays off, Mondays catching up The reason is simple. So many people like to take Fridays off. If your Sprint ends on a Friday, you may be holding your Sprint Review with half the room m",
-      "titleJa": "スプリント開始を月曜日に限定する必要はない",
-      "summaryJa": "Scrumチームのスプリント開始日は必ずしも月曜日である必要はない。金曜日に休みを取るチームメンバーが多い場合、スプリント開始を水曜日にしてスプリント終了を火曜日にするなど、チームのワークスタイルに合わせた柔軟なスプリント設計が実践的である。"
     },
     {
       "category": "PjM",
@@ -340,16 +340,6 @@
       "excerpt": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
       "titleJa": "段階的改善から次へ：『継続的ディスカバリー』最終章",
       "summaryJa": "Product Talkの「Continuous Discovery Habits」読書会の最終月。第14・15章で扱う段階的改善と反復プロセスについて、1年間の学習を総括しながら、実務でのプロダクト開発継続について考察します。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "My Agents Can Call Me. They Still Have to Prove the Work Is Done.",
-      "url": "https://www.productcoalition.com/p/my-agents-can-call-me-they-still",
-      "publishedAt": "2026-12-06T09:00:49.000Z",
-      "excerpt": "The Build: How I connected decisions by phone to work across Product Coalition.",
-      "titleJa": "代理人の電話報告では不十分、実績証明が必須",
-      "summaryJa": "Product Coalitionにおいて、電話を通じた意思決定とその実績証明プロセスの重要性について考察。組織内での信頼構築とアカウンタビリティの向上に向けた具体的なアプローチを紹介している。"
     }
   ]
 }
