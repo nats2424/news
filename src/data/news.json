@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-28T03:45:31.971Z",
+  "updatedAt": "2026-12-28T15:00:07.597Z",
   "items": [
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "publishedAt": "2026-12-28T13:02:52.000Z",
+      "excerpt": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "titleJa": "Loomが実践するAI戦略：Codex、Cursor、小規模チーム",
+      "summaryJa": "LoomのZach WaughとRick Messerが、AIを活用して6週間でLoom Macアプリを完全にリビルドした経験を共有。AIツールとリーンなチーム構成による開発の効率化と実装手法について解説しています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -172,16 +182,6 @@
       "summaryJa": "Ruth Malanの「Advent of System Seeing 2026」の日次ワークショップに取り組んでいる著者が、20日目の実習で気付いた不足していた観点を反映させるため、ページレイアウトを見直し、システムの投影に関するテキストを追加して再構成した経験を述べている。"
     },
     {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
-      "publishedAt": "2026-12-19T16:10:03.000Z",
-      "excerpt": "Community Wisdom 310",
-      "titleJa": "コミュニティの知恵：AI生成コンテンツの制御、AI時代のキャリア不安、非PM職からのPM転職など",
-      "summaryJa": "Lenny's Newsletterのコミュニティセッション310では、AI技術の活用における課題管理、キャリアの不確実性への対処、職種転換時の戦略、企業ツール開発の判断基準など、プロダクトマネジメントにおける複数の実践的なテーマについて、コミュニティからの知見が共有されます。"
-    },
-    {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
       "title": "Project Management Trends [2027 edition]",
@@ -330,16 +330,6 @@
       "excerpt": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
       "titleJa": "AWSの新ツール、他のAIモデルが見落とした800以上のバグを発見",
       "summaryJa": "AWSが開発した新しいツールが、高度なAIモデルでも見落とす800以上のバグを検出したと発表。QAテストの精度向上を実現し、業界内で注目を集めている取り組みについて紹介される。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "Chs. 14 & 15: Start Small and Iterate",
-      "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
-      "publishedAt": "2026-12-07T14:00:00.000Z",
-      "excerpt": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
-      "titleJa": "段階的改善から次へ：『継続的ディスカバリー』最終章",
-      "summaryJa": "Product Talkの「Continuous Discovery Habits」読書会の最終月。第14・15章で扱う段階的改善と反復プロセスについて、1年間の学習を総括しながら、実務でのプロダクト開発継続について考察します。"
     }
   ]
 }
