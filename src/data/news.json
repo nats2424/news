@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-28T15:00:07.597Z",
+  "updatedAt": "2026-12-29T01:20:23.919Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "The Case Against Spikes",
+      "url": "https://www.scrum.org/resources/blog/case-against-spikes",
+      "publishedAt": "2026-12-28T17:21:33.000Z",
+      "excerpt": "Image I recommend against using spikes - at all! I don't normally draw such a hard line, and if I'm going to do that, I want to define my terms first. When I say \"spike\", I mean that I don't want to be creating a separate Product Backlog item or User Story for requirements and a separate one for development and a separate one for testing and so on. There should be one Product Backlog item (or User Story if you prefer that term) that should describe what I want. And that Product Backlog item (or User Story) should move across the Scrum board so that I can see where it is at any given step of th",
+      "titleJa": "スパイクを避けるべき理由",
+      "summaryJa": "Scrum における スパイク の使用に反対する主張。要件、開発、テストなど異なる目的で複数のバックログアイテムを作成するのではなく、単一の Product Backlog Item で統合管理し、Scrum ボード上で進捗を可視化すべきであると主張しています。"
+    },
+    {
+      "category": "PdM",
+      "sourceName": "Lenny's Newsletter",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "publishedAt": "2026-12-28T16:01:03.000Z",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "titleJa": "Microsoftの AI コワーカー戦略と Loom の AI 活用事例",
+      "summaryJa": "Lenny's Podcast Network の How I AI シリーズから、Microsoft が推進する AI コワーカー構想と、Loom が実践する AI 活用のプレイブックを紹介するポッドキャストエピソード。両社の AI 導入戦略と実装事例から、プロダクトマネージャーが学べる知見を提供します。"
+    },
     {
       "category": "PdM",
       "sourceName": "Lenny's Newsletter",
@@ -112,16 +132,6 @@
       "summaryJa": "Sunoの最高プロダクト責任者Jack Brodが、AIと音楽著作権、プロダクトマネジャーの需要増加、そして実効性のあるリテンション施策について言及。クリエイターエコノミーの変化と、AIがもたらす新たなビジネス機会の可能性が論じられています。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Is AI Rewriting Scrum?",
-      "url": "https://www.scrum.org/resources/blog/ai-rewriting-scrum",
-      "publishedAt": "2026-12-22T09:42:24.000Z",
-      "excerpt": "Yes. The parts we built around slow, expensive code. The part that sets direction now matters more. Atlassian put product managers and designers into squads where everyone was simply an \"AI builder\". At first they moved faster than ever. About a month later, people had gone back to their old jobs. Sherif Mansour of Atlassian tells that story. The conclusion: \"We realized throughput's not our problem, direction's our problem.\" I think Scrum Teams are about to learn the same lesson. AI hit the gas. Who's steering? Faros AI looked at data from more than 10,000 developers. Teams that used AI heavi",
-      "titleJa": "AIがスクラムを変える：方向性こそが競争優位",
-      "summaryJa": "AIツール導入によってコード開発のスピードは大幅に向上した一方で、AtlassianではAIビルダーチームが方向性の欠如に直面し、当初の成果が継続しなかった事例を紹介。結論として「スループットではなく、方向性が課題」と指摘。スクラムチームもAI時代に舵取りの重要性を学ぶ転換点を迎えている。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Getting to Carnegie Hall",
@@ -140,16 +150,6 @@
       "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
       "titleJa": "How I AI: Opus 5.6とSonnet 5.6レビュー―優れたコード生成、残念なセンス",
       "summaryJa": "Lenny's Podcast Networkの週刊番組。ClaudeのOpus 5.6とSonnet 5.6の正直なレビューを通じて、各モデルの強みと弱点、そしてOpisを夜通し稼働させるためのプロンプト技法を紹介する。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Lenny's Newsletter",
-      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "publishedAt": "2026-12-21T20:38:06.000Z",
-      "excerpt": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-      "titleJa": "Opus 5.6とSonnet 5.6の本音レビュー",
-      "summaryJa": "ClaudeのOpus 5.6とSonnet 5.6について、各モデルの得意分野と共通の弱点、効果的なプロンプト活用法を解説するポッドキャスト。AIモデルの実践的な使い分けと活用のコツを詳しく説明する。"
     },
     {
       "category": "PjM",
@@ -320,16 +320,6 @@
       "excerpt": "Three archive moments show how reasoning survives the people who approved it",
       "titleJa": "意思決定は会議の後も生き続ける",
       "summaryJa": "組織内で承認された意思決定とその根拠は、決定者を超えて影響を与え続ける。3つのアーカイブ事例から、判断基準やその推論がいかに組織の資産として機能するかを分析している。意思決定記録を残すことの重要性が示唆される。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
-      "url": "https://testguild.com/podcast/n201-dec07/",
-      "publishedAt": "2026-12-07T21:15:36.000Z",
-      "excerpt": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What […]",
-      "titleJa": "AWSの新ツール、他のAIモデルが見落とした800以上のバグを発見",
-      "summaryJa": "AWSが開発した新しいツールが、高度なAIモデルでも見落とす800以上のバグを検出したと発表。QAテストの精度向上を実現し、業界内で注目を集めている取り組みについて紹介される。"
     }
   ]
 }
