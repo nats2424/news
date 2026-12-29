@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:08:51.704Z",
+  "updatedAt": "2026-12-29T22:55:10.456Z",
   "items": [
     {
       "category": "PjM",
@@ -290,16 +290,6 @@
       "excerpt": "Separate the price concession from the future capacity your agreement spends",
       "titleJa": "ディスカウントは契約の一部に過ぎない",
       "summaryJa": "価格割引と将来の実行能力をどう関連付けるかが重要。割引だけに目を向けず、契約全体の価値と容量について整理することが必要。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
-      "url": "https://testguild.com/podcast/a615-tommy/",
-      "publishedAt": "2026-12-08T18:01:46.000Z",
-      "excerpt": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
-      "titleJa": "AI生成テストがCIを遅くしている？削除するのは間違った対策です",
-      "summaryJa": "AIエージェントが何も検出しないテストを書いている場合、その対策について解説するエピソード。単にテストを削除するのではなく、AI生成テストの質と有効性を見直す必要があることを強調しています。"
     }
   ]
 }
