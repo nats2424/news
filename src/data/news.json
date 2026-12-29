@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-29T01:20:23.919Z",
+  "updatedAt": "2026-12-29T14:08:51.704Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "AI Works All Night. Who Checks It in the Morning?",
+      "url": "https://www.scrum.org/resources/blog/ai-works-all-night-who-checks-it-morning",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "excerpt": "Plan your Sprint around the hours people have, not the hours agents run. Picture Monday morning. Your agents finished 50 items over the weekend. Nobody has looked at a single one. And Sprint Planning starts in ten minutes. Image More than triple the commits. 30% more releases. Developers who used AI tools, including agents that work on their own, made about 240% more commits than similar developers who didn't. They shipped about 30% more releases. The figures come from a study of more than 500,000 developers on GitHub by Mert Demirer, Leon Musolff and Liyuan Yang. The number of projects went u",
+      "titleJa": "AIが夜間に動作する場合、朝の検証プロセスをどう組織するか",
+      "summaryJa": "AIエージェントが自動で夜間に処理を進める場合、スプリント計画をAIの稼働時間ではなく人間の作業時間に合わせて立案する必要があります。GitHub上の50万人以上の開発者を対象とした調査では、AIツールを活用する開発者はそうでない開発者比べてコミット数が240%、リリース数が30%増加することが報告されています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -90,16 +100,6 @@
       "excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
       "titleJa": "Copilotの改善成功事例：より優れたモデルより文脈理解がAI活用を左右する",
       "summaryJa": "Microsoftの Jacob Andreou が登壇し、Copilot の改善プロセスと、職場での AI 活用において「より高度なモデル」よりも「適切な文脈」が重要である理由を解説する。20分間のセッション。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Learning Scrum By Playing It (Gamified Learning)",
-      "url": "https://www.scrum.org/resources/blog/learning-scrum-playing-it-gamified-learning",
-      "publishedAt": "2026-12-23T09:37:53.000Z",
-      "excerpt": "Image Knowing is not the same as doing Scrum is founded on empiricism: knowledge comes from experience and making decisions based on what is observed. We teach that sentence in almost every class. And then we often teach Scrum itself in the least empirical way possible: by explaining it. There is nothing wrong with explanation. People need the words and the structure. But behaviour changes when people have been in a situation, made a decision, seen the consequences and talked about what happened. That is transparency, inspection and adaptation, applied to learning. A game creates exactly that ",
-      "titleJa": "ゲーム化学習でスクラムを習得する",
-      "summaryJa": "スクラムの実践的学習にはゲーミフィケーションが効果的であることを説く。経験を通じた意思決定と結果の観察、振り返りこそが、スクラムの根本原理である経験主義の学習に不可欠であり、ゲームはそうした環境を実現するツールとなる。"
     },
     {
       "category": "QA",
@@ -300,26 +300,6 @@
       "excerpt": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
       "titleJa": "AI生成テストがCIを遅くしている？削除するのは間違った対策です",
       "summaryJa": "AIエージェントが何も検出しないテストを書いている場合、その対策について解説するエピソード。単にテストを削除するのではなく、AI生成テストの質と有効性を見直す必要があることを強調しています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "excerpt": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she's back with the start of an answer — and it begins by admitting a popular belief might be wrong. Petra",
-      "titleJa": "ソリューション・ファースト・ディスカバリー - テレサ・トーレスとペトラ・ヴィレのポッドキャスト",
-      "summaryJa": "継続的ディスカバリーが組織レベルで機能するかという問いに対し、テレサ・トーレスが新たな視点を提示。従来の信念に異議を唱えながら、プロダクト開発における発見プロセスのあり方を再検討する内容のポッドキャスト回。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "The Decision That Outlives the Meeting",
-      "url": "https://www.productcoalition.com/p/the-decision-that-outlives-the-meeting",
-      "publishedAt": "2026-12-08T09:01:56.000Z",
-      "excerpt": "Three archive moments show how reasoning survives the people who approved it",
-      "titleJa": "意思決定は会議の後も生き続ける",
-      "summaryJa": "組織内で承認された意思決定とその根拠は、決定者を超えて影響を与え続ける。3つのアーカイブ事例から、判断基準やその推論がいかに組織の資産として機能するかを分析している。意思決定記録を残すことの重要性が示唆される。"
     }
   ]
 }
