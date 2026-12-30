@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-30T13:18:57.496Z",
+  "updatedAt": "2026-12-30T23:02:53.209Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "What we want from project management software in 2027",
+      "url": "https://rebelsguidetopm.com/what-we-want-from-project-management-tools-in-2020/",
+      "publishedAt": "2026-12-30T14:30:00.000Z",
+      "excerpt": "I don't often wear a watch, but when I do it's a very unassuming watch with real hands. Not a smart watch. I've been a little bit in awe at colleagues who get WhatsApp messages and pay for things with a flick of the wrist. I'm not sure if I would want that, but I do love the simplicity of it. And then I log into my PM software and suddenly that simplicity that exists elsewhere disappears... Here are my wishes for the PM software industry for 2027. 1. Give us more usable data Projects generate huge amounts of data. We have forecast and actual dates, timesheets, budgets, databases of lessons lea",
+      "titleJa": "2027年のプロジェクト管理ツールに求めるもの",
+      "summaryJa": "プロジェクト管理ソフトウェアは多くのデータを生成するにもかかわらず、使いづらさが課題となっている。本記事は2027年までにPMツール業界が実現すべき改善要望を提示しており、より実用的で使いやすいデータ管理機能の充実を重要な改善点として挙げている。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -260,16 +270,6 @@
       "excerpt": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
       "titleJa": "Playwright MCPとAIテスティングエージェント：ツールは実行手段に過ぎない",
       "summaryJa": "Playwrightとai駆動型テスティングエージェントの違いについて、Dan Belcherへのインタビューを通じて解説。AIテスティングツールにおいて、実際のテスト実行は単なる手段であり、戦略と判断が重要であることを強調しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "Plan the Year at a Glance: Free Annual Timeline Template for PowerPoint",
-      "url": "https://rebelsguidetopm.com/annual-planning-timeline-template-powerpoint/",
-      "publishedAt": "2026-12-15T17:42:09.000Z",
-      "excerpt": "If you’ve ever sat down to plan the year ahead and thought, “Where do I even start?” you’re not alone. Annual planning can feel overwhelming, especially when you’re balancing long-term strategy with day-to-day delivery. Whether you’re in a PMO, or working as a project manager on a longer-term project and trying to get a sense of what the next 12 months will bring, sometimes we need that bigger picture view. Perhaps you’re preparing an annual strategic planning deck for execs or mapping out team-level initiatives across a portfolio. Having a clear timeline makes it easier to tell the story of w",
-      "titleJa": "年間計画を一目で把握：PowerPoint年間タイムラインテンプレート",
-      "summaryJa": "プロジェクト計画立案の際に活用できる無料の年間タイムラインテンプレートを提供。PMOやプロジェクトマネージャーが12ヶ月の全体像を把握し、長期戦略と日次業務のバランスを取りながら、幹部向けの戦略立案資料やポートフォリオレベルの施策マッピングを効果的に進めるのに役立つツール。"
     },
     {
       "category": "PdM",
