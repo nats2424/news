@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-30T03:59:13.114Z",
+  "updatedAt": "2026-12-30T13:18:57.496Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "When Experience Gets in the Way of Scrum Mastery",
+      "url": "https://www.scrum.org/resources/blog/when-experience-gets-way-scrum-mastery",
+      "publishedAt": "2026-12-30T12:11:47.000Z",
+      "excerpt": "Image Having taught numerous Professional Scrum Master and Professional Scrum Master Advanced classes over the years, I've noticed something rather fascinating. When I speak with experienced Scrum Masters, the conversation often gravitates towards increasingly sophisticated topics. KPIs, OKRs, scaling Agile, organisational network analysis, complex adaptive systems, quantitative flow modelling, systemic impediments, enterprise portfolio management and organisational design. All fascinating subjects. And admittedly, I enjoy discussing them too. However, what often surprises me is that the bigge",
+      "titleJa": "経験がスクラムマスタリーの妨げになる理由",
+      "summaryJa": "多くの経験豊富なスクラムマスターは、KPI やスケーリング Agile などの高度なトピックに注目しがちだが、実は基本的な課題解決こそが重要である。経験が邪魔になり、本来取り組むべき根本的な問題を見落とす傾向がある。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Daily Scrum with AI Agents: What to Look at When the Work Was Done Overnight",
+      "url": "https://www.scrum.org/resources/blog/daily-scrum-ai-agents-what-look-when-work-was-done-overnight",
+      "publishedAt": "2026-12-30T10:26:41.000Z",
+      "excerpt": "When a team starts working with AI agents, the Daily Scrum changes without anyone having decided it. In the morning the board has new work that was done overnight, and the most natural thing in the world is to start going through it. Ten minutes later, the Daily Scrum has turned into a reading of the agent's report, and what is really blocking the Sprint Goal still hasn't come up. In the first article in this series I said that what the agents did overnight is already on the board and there is no need to read it out in the Daily Scrum. Here I want to take it more slowly: what the Daily Scrum d",
+      "titleJa": "AI エージェントとのデイリースクラム：夜間の自動化作業の見直し方",
+      "summaryJa": "AI エージェントを導入するとデイリースクラムの進め方が自動的に変わり、エージェントの作業レポート確認に時間を消費してしまう。スプリントゴールへの実際の障害や課題を見落とさないよう、デイリースクラムの本来の目的を改めて考える必要がある。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain",
+      "url": "https://testguild.com/podcast/a618-naresh/",
+      "publishedAt": "2026-12-30T06:53:27.000Z",
+      "excerpt": "About This Episode: Does adding a harness always make AI coding agents better? Not always, says Naresh Jain of Specmatic, […]",
+      "titleJa": "AI コーディングエージェントを決定論的仕様で信頼できるものにする方法",
+      "summaryJa": "Specmatic の Naresh Jain によると、AI コーディングエージェントの精度向上には必ずしもハーネスの追加が有効とは限らない。決定論的な仕様を活用することで、AI エージェントの動作を検証可能にし、より信頼性の高い開発を実現できる。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -60,26 +90,6 @@
       "excerpt": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that... The post 2027 – The Year of the Product Model appeared first on Silicon Valley Product Group.",
       "titleJa": "2027年：プロダクトモデルの時代の到来",
       "summaryJa": "著者が2027年の市場予測を提示する記事。プロダクトモデルが業界の中心になるという予測であり、著者も認める通り以前から同じ予測をしているが、市場に意味のあるシグナルが見られるという。プロダクトマネジメントの進化と業界の変化への洞察を提供している。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "The Truth About AI and the Firing of Scrum Masters",
-      "url": "https://www.scrum.org/resources/blog/truth-about-ai-and-firing-scrum-masters",
-      "publishedAt": "2026-12-25T11:35:16.000Z",
-      "excerpt": "Image Many Scrum Masters are asking me the same question: is AI taking our jobs? I recently put it to John Summers, a long-time Scrum Master based in Poland. Seven months before we spoke, all he had done with AI was generate an image or two. Today he is one of the heavier AI users in his Scrum Master community. I expected him to say \"learn AI or leave\". He did say something close to that. But he also said that AI itself gets the Scrum Master wrong. AI is a convenient explanation John does not deny that the market is tough. He just doubts that AI is the main cause. IT hired heavily during the C",
-      "titleJa": "AIはスクラムマスターの仕事を奪うのか？",
-      "summaryJa": "スクラムマスターたちがAIによる失業を懸念する中、実際にAIを活用しているスクラムマスターの事例を紹介。AIツールの急速な導入が進む一方で、AIはスクラムマスターの役割を正確に理解できていないという課題が指摘されており、市場の変化と技術導入の実態を探る記事。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Scrum shows whether your management succeeds or only controls",
-      "url": "https://www.scrum.org/resources/blog/scrum-shows-whether-your-management-succeeds-or-only-controls",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "excerpt": "Think of the last approval your team had to wait for. Who was it for: the team, or the person who gave it? From the Scrum Guide: \"Scrum makes visible the relative efficacy of current management, environment, and work techniques, so that improvements can be made.\" The Cambridge Dictionary gives management two meanings: \"the group of people responsible for controlling and organizing a company\", and \"the control and organization of something.\" Most readers hear the first. The sentence works just as well with the second, how things are controlled and organized today, by whoever does it. A manager ",
-      "titleJa": "Scrumが明かす、真の経営と統制の違い",
-      "summaryJa": "Scrumガイドによれば、Scrumは現在の経営手法・環境・作業技法の有効性を可視化し、改善を促すフレームワークです。本記事は、承認プロセスを例に挙げ、管理が「チームのため」なのか「管理者自身のため」なのかを問い直し、真の経営とは何かについて考察しています。"
     },
     {
       "category": "QA",
