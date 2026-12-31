@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:09:21.644Z",
+  "updatedAt": "2026-12-31T13:37:13.726Z",
   "items": [
     {
       "category": "PjM",
@@ -290,16 +290,6 @@
       "excerpt": "The Build: What question-led agents are teaching me about observing learning.",
       "titleJa": "正しい答えにたどり着くまで、どれだけのサポートが必要か",
       "summaryJa": "質問主導型エージェントがどのように学習を観察することに貢献するかについて考察した記事。エージェントの意思決定プロセスと支援の程度に関する洞察を提供し、プロダクト開発における学習観察の重要性を解説しています。"
-    },
-    {
-      "category": "PdM",
-      "sourceName": "Product Coalition",
-      "title": "The Discount Is Only Half the Deal",
-      "url": "https://www.productcoalition.com/p/the-discount-is-only-half-the-deal",
-      "publishedAt": "2026-12-10T09:01:11.000Z",
-      "excerpt": "Separate the price concession from the future capacity your agreement spends",
-      "titleJa": "ディスカウントは契約の一部に過ぎない",
-      "summaryJa": "価格割引と将来の実行能力をどう関連付けるかが重要。割引だけに目を向けず、契約全体の価値と容量について整理することが必要。"
     }
   ]
 }
