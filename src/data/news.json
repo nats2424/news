@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:05:50.856Z",
+  "updatedAt": "2027-01-01T22:58:37.356Z",
   "items": [
     {
       "category": "PjM",
@@ -10,6 +10,16 @@
       "excerpt": "Day after day, your Daily Scrum ends with \"we're on track.\" Two days before the end of the Sprint, the Sprint Goal is out of reach. What had you been inspecting? From the Scrum Guide: \"Transparency enables inspection. Inspection without transparency is misleading and wasteful.\" From the Cambridge Dictionary: Misleading is \"causing someone to believe something that is not true.\" Wasteful is \"being a bad use of something valuable that you have only a limited amount of\", and waste is \"an unnecessary or wrong use of money, substances, time, energy, abilities, etc.\" Misleading is about what you bel",
       "titleJa": "透明性なき検査は時間を浪費し、間違った確信をもたらす",
       "summaryJa": "Scrumにおいて、透明性なき検査は誤解と浪費につながります。毎日のDaily Scrumで「予定通り」と報告されていても、スプリント終盤になってSprint Goalが達成不可能になることがあります。Scrum Guideで述べられているように、「透明性が検査を可能にする」という原則の重要性を強調しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Project Management Conferences in Europe 2027",
+      "url": "https://rebelsguidetopm.com/project-management-conferences-in-europe/",
+      "publishedAt": "2026-12-31T11:35:34.000Z",
+      "excerpt": "Looking for project management conferences in Europe to attend? We have compiled a list specific to Europe for events where you can network with other project managers and improve your skills. Several of the regular events have moved this year, both in location and timing, so do double-check before you book travel. We also have lists for project management conferences in the US and Canada and project management conferences in the UK, Asia, and Oceania. PPM Summit: Barcelona, Spain, 16-17 February 2027 The 38th European PPM Summit is for people managing projects, programmes and portfolios in ph",
+      "titleJa": "2027年ヨーロッパのプロジェクトマネジメント国際会議ガイド",
+      "summaryJa": "2027年にヨーロッパで開催されるプロジェクトマネジメント関連の主要会議をまとめたガイド。2月にバルセロナで開催される第38回European PPM Summitをはじめ、複数の定例イベントが場所と時期を変更しているため、参加前に最新情報の確認が必要。プロジェクトマネージャー同士のネットワーキングとスキル向上の機会が提供される。"
     },
     {
       "category": "PjM",
@@ -220,16 +230,6 @@
       "excerpt": "The Google Digital Marketing certificate is one of the most popular of the Google Professional Certifications out there. I took the course in 2024 and earned the certificate. The TL;DR: Yes, you can get an entry-level job with a digital marketing certificate, but it will definitely help to have some experience in the field as well. Employers expect it. While I’m not a full-time digital marketer, I run a blog and manage my own online presence as an author so I know the value of this certificate firsthand. So outside of my project management day job I do have a reason to brush up on digital mark",
       "titleJa": "Googleデジタルマーケティング認定資格で取得できる職種",
       "summaryJa": "Googleのデジタルマーケティング認定資格は入門レベルの職業取得に有効だが、採用企業は実務経験も重視する傾向がある。著者が2024年に資格を取得した経験から、ブログ運営やオンラインでのプレゼンス管理において本資格の価値を実証している。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "The SCARF model: what it is and how to use it on projects",
-      "url": "https://rebelsguidetopm.com/how-to-use-the-scarf-framework-to-manage-change-on-projects/",
-      "publishedAt": "2026-12-17T16:40:37.000Z",
-      "excerpt": "Carole Osterweil This article features an edited extract from Project Delivery, Uncertainty and Neuroscience by Carole Osterweil, who explains the SCARF model and the brain science behind it. After Carole’s extract, I’ve added my own take on using SCARF on a live project. Managers should have a basic understanding of how the human brain works because it helps you navigate difficult situations. A bit of brain science goes a long way. Unconvinced? Think about the projects you’re working on. How often have you seen a team member becoming defensive or a client getting wound up and quite aggressive",
-      "titleJa": "SCARFモデルとは何か、プロジェクトでの活用方法",
-      "summaryJa": "SCARFモデルは脳科学に基づいたプロジェクト管理の枠組みです。本記事では、プロジェクトマネージャーが人間の脳の仕組みを理解することの重要性を解説し、難しい状況への対応やチームの防御的な態度、クライアントの感情的な反応を管理する際にSCARFモデルを実践的に活用する方法を紹介しています。"
     },
     {
       "category": "QA",
