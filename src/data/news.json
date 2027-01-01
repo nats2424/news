@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T22:55:20.828Z",
+  "updatedAt": "2027-01-01T04:27:39.239Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Scrum.org Blog",
+      "title": "Inspecting without transparency takes your time and leaves you sure, but wrong",
+      "url": "https://www.scrum.org/resources/blog/inspecting-without-transparency-takes-your-time-and-leaves-you-sure-wrong",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "excerpt": "Day after day, your Daily Scrum ends with \"we're on track.\" Two days before the end of the Sprint, the Sprint Goal is out of reach. What had you been inspecting? From the Scrum Guide: \"Transparency enables inspection. Inspection without transparency is misleading and wasteful.\" From the Cambridge Dictionary: Misleading is \"causing someone to believe something that is not true.\" Wasteful is \"being a bad use of something valuable that you have only a limited amount of\", and waste is \"an unnecessary or wrong use of money, substances, time, energy, abilities, etc.\" Misleading is about what you bel",
+      "titleJa": "透明性なき検査は時間を浪費し、間違った確信をもたらす",
+      "summaryJa": "Scrumにおいて、透明性なき検査は誤解と浪費につながります。毎日のDaily Scrumで「予定通り」と報告されていても、スプリント終盤になってSprint Goalが達成不可能になることがあります。Scrum Guideで述べられているように、「透明性が検査を可能にする」という原則の重要性を強調しています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Rebel's Guide to Project Management",
@@ -80,16 +90,6 @@
       "excerpt": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
       "titleJa": "Loomが実践するAI戦略：Codex、Cursor、小規模チーム",
       "summaryJa": "LoomのZach WaughとRick Messerが、AIを活用して6週間でLoom Macアプリを完全にリビルドした経験を共有。AIツールとリーンなチーム構成による開発の効率化と実装手法について解説しています。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Scrum.org Blog",
-      "title": "Bain's 60 Percent Is an Output Number",
-      "url": "https://www.scrum.org/resources/blog/bains-60-percent-output-number",
-      "publishedAt": "2026-12-27T07:00:00.000Z",
-      "excerpt": "Image Bain's page on the product operating model in consumer products says that companies using it \"have achieved up to a 60% reduction in product development time and a 36% reduction in development costs\" [1]. I read that sentence twice, because the team I am part of has improved the same kind of number, in software and not in consumer products, and I know what such numbers leave out. We track lead time, cycle time and work item aging, using Actionable Agile in Jira plus some tools we vibe coded ourselves. All of it has improved, and all of it also measures output, which tells us how quickly ",
-      "titleJa": "Bainの60%削減は出力指標にすぎない",
-      "summaryJa": "Bainの製品オペレーティングモデルは開発時間60%削減、開発コスト36%削減を謳っているが、これらは出力指標であり、実際の価値創造を完全には示していない。リードタイム、サイクルタイム、ワークアイテムエイジングなどの測定指標で改善は見られるが、スピードだけでなく本質的な成果の質を測定することの重要性が指摘されている。"
     },
     {
       "category": "PdM",
