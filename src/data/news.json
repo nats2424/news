@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2027-01-02T03:56:04.004Z",
+  "updatedAt": "2027-01-02T12:45:11.639Z",
   "items": [
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "10 PowerPoint timeline tips that will save you hours",
+      "url": "https://rebelsguidetopm.com/10-powerpoint-timeline-tips-that-will-save-you-hours/",
+      "publishedAt": "2027-01-02T10:54:39.000Z",
+      "excerpt": "Wondering how to use Lucen (previously Office Timeline)? If you want to get the best out of this PowerPoint plugin that creates project schedules, easy Gantt charts, roadmaps, plans on a page and more, this is for you! Creating professional timelines in PowerPoint shouldn't take your entire afternoon. This free collaborative webinar between Rebel's Guide to Project Management and Office Timeline shows you how to transform timeline creation from frustration to efficiency. Elizabeth Harrin, author and APM Fellow from Rebel's Guide to Project Management, shares why timeline communication matters ",
+      "titleJa": "PowerPointタイムライン作成の10個の時短テクニック",
+      "summaryJa": "PowerPointプラグイン（Office Timeline）を使用したプロフェッショナルなタイムライン、ガントチャート、ロードマップの効率的な作成方法を紹介します。プロジェクトスケジュール作成の生産性向上に役立つ実践的なコンテンツです。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "RAG (and BRAG) status and how to use them on projects",
+      "url": "https://rebelsguidetopm.com/understanding-rag-in-project-management/",
+      "publishedAt": "2027-01-02T10:50:15.000Z",
+      "excerpt": "Have you seen project status reports with colored boxes in different shades of green, amber, and red? Or project names written in those colors where the rest of the text is black? That’s the RAG status of the project. According to PMI, 11.4% of investment is wasted due to poor project performance. RAG reporting is a good way to draw management's attention to projects that need support. When this support is provided and the project is brought back under control, less of your investment will be wasted. RAG in project management is used because it’s a really useful, visual way of communicating pr",
+      "titleJa": "RAG・BRAG ステータスレポートの活用方法",
+      "summaryJa": "プロジェクト管理における視覚的なステータス報告手法（RAG：赤・琥珀・緑）について解説。PMIデータに基づき、適切なステータス報告がプロジェクト投資の無駄を削減することの重要性を説明しています。"
+    },
+    {
+      "category": "PjM",
+      "sourceName": "Rebel's Guide to Project Management",
+      "title": "Executive Timeline Template: Present Your Project at a Glance",
+      "url": "https://rebelsguidetopm.com/executive-timeline-template/",
+      "publishedAt": "2027-01-02T10:24:11.000Z",
+      "excerpt": "Sometimes a single slide is all you get. When you need to present key milestones and progress to senior stakeholders, you don’t want to drown them in detail. You want a simple, clear, executive summary timeline. This free template is designed for exactly that: a one-slide overview of major milestones and dates, perfect for reporting, board decks, or project reviews. Download the Executive Timeline Template Get the template You can fully customise this slide and make it exactly what you need Can you really get away with one slide? Yes! And frankly, sometimes you have to. As a project manager, t",
+      "titleJa": "エグゼクティブ向けタイムラインテンプレート",
+      "summaryJa": "経営層向けの1枚スライドで主要マイルストーンと進捗を効果的に伝えるテンプレートを提供します。報告書やボードデック、プロジェクトレビューに最適な、シンプルで明確なサマリータイムラインの作成方法です。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "QA Hiccupps (James Thomas)",
+      "title": "AI and I, not Testing and Testing",
+      "url": "https://qahiccupps.blogspot.com/2027/01/ai-and-i-not-testing-and-testing.html",
+      "publishedAt": "2027-01-02T06:58:07.000Z",
+      "excerpt": "I'm extremely precious about testing and particularly extremely particularly precious about my own testing. I'm also extremely enthusiastic about using tools to extend my testing which means I have approached any combination of testing and AI with interest, open-mindedness, and a healthy degree of scepticism and caution. How To Test Anything, I showed the picture at the top here and said this : You are watching a robot and me — a tester — interacting with the same system. Our actions are, to the extent that you can tell, identical and the system is in the same state at each point in the sequen",
+      "titleJa": "テスティングとAI：両立の現実",
+      "summaryJa": "テスト実務とAI導入の組み合わせについて、懐疑的かつ開放的なアプローチで探求します。テスターとロボットが同じシステムと相互作用する場面を通じ、テスト品質とAI活用の関係性を検討しています。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "12 BEST AI Test Automation Tools for 2027 The Third Wave",
+      "url": "https://testguild.com/7-innovative-ai-test-automation-tools-future-third-wave/",
+      "publishedAt": "2027-01-02T06:30:20.000Z",
+      "excerpt": "The Bottom Line for 2027: The best AI test automation tools for 2027, by category: agentic testing with no script […]",
+      "titleJa": "2027年のAIテスト自動化ツール12選",
+      "summaryJa": "2027年に注目されるAIテスト自動化ツールをカテゴリ別に紹介しています。スクリプト不要のエージェンティックテストなど、最新のテスト自動化ソリューションの動向をまとめた内容です。"
+    },
+    {
+      "category": "QA",
+      "sourceName": "TestGuild",
+      "title": "11 Automation Testing Trends for 2027 (1,000+ Survey Responses)",
+      "url": "https://testguild.com/automation-testing-trends/",
+      "publishedAt": "2027-01-01T13:00:10.000Z",
+      "excerpt": "I’ve been told I’d be replaced my whole career. First it was offshore. Then it was test automation, which was […]",
+      "titleJa": "2027年のテスト自動化トレンド11選",
+      "summaryJa": "1000件以上のアンケート回答に基づいた2027年のテスト自動化業界トレンドを解説。テスト自動化エンジニアのキャリアとツール進化の関係性について考察しています。"
+    },
     {
       "category": "PjM",
       "sourceName": "Scrum.org Blog",
@@ -182,16 +242,6 @@
       "summaryJa": "Lenny's Podcast Networkの週刊番組。ClaudeのOpus 5.6とSonnet 5.6の正直なレビューを通じて、各モデルの強みと弱点、そしてOpisを夜通し稼働させるためのプロンプト技法を紹介する。"
     },
     {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "What’s The Future of Project Management in 2027 and beyond?",
-      "url": "https://rebelsguidetopm.com/project-management-the-next-10-years/",
-      "publishedAt": "2026-12-21T15:42:11.000Z",
-      "excerpt": "What is the future of project management? Let’s look ahead and see what the next 10 years will bring for project management software, jobs, and the role itself. Does project management have a future? If you're asking yourself if project management has a future, then I think you might be asking the wrong question! The question is: what kind of future is it going to be for project professionals? The project management role isn't going anywhere. The World Economic Forum's Future of Jobs report 2027 says 82% of employers expect AI literacy to be used more by 2032, and 24% expect programming skills",
-      "titleJa": "2027年以降のプロジェクトマネジメントの将来像",
-      "summaryJa": "プロジェクトマネジメントの役割は今後も重要性を保つとされている。World Economic Forumの2027年版レポートでは、2032年までにAIリテラシーやプログラミングスキルへの需要が高まることが予測されており、プロジェクト専門職の変化する役割について考察する。"
-    },
-    {
       "category": "QA",
       "sourceName": "QA Hiccupps (James Thomas)",
       "title": "Sticking at It",
@@ -200,36 +250,6 @@
       "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 21 Full description) Analysis Reflections I haven't drawn a diagram like this before and I found myself struggling to decide who/what counted as internal and external. For example, I initially had university lecturers on the left of my diagram, outside the system, but in the end decided they are part of the university at the granularity we need. Here's ",
       "titleJa": "継続することの大切さ",
       "summaryJa": "Ruth Malanのシステム思考の実践練習に取り組む中で、システムの内部と外部の境界線を引くことの難しさについて考察。大学講師をシステムの内側に含めるかどうかなど、粒度によって判断が変わることを実感し、ダイアグラム作成を通じた学習プロセスを記録しています。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "QA Hiccupps (James Thomas)",
-      "title": "Write Cut Rewrite",
-      "url": "https://qahiccupps.blogspot.com/2026/12/write-cut-rewrite.html",
-      "publishedAt": "2026-12-20T10:56:27.000Z",
-      "excerpt": "I'm doing Ruth Malan's Advent of System Seeing for 2026 and trying to work through each daily practice on the day it's released. There's a limit of 15-30 minutes per exercise and I'm aiming for the lower end of that to give me time to blog. Day 20 Full description) Zine Pages yesterday's efforts I belatedly realised that I'd missed out an important aspect of what I wanted to say, so I traced the structure of the page, shifted it left, and redrew it with the addition of some text about projections of the system: I like this better. two pages away and replaced them with a page inspired by sketch",
-      "titleJa": "削除・修正・再作成：システム思考の実践",
-      "summaryJa": "Ruth Malanの「Advent of System Seeing 2026」の日次ワークショップに取り組んでいる著者が、20日目の実習で気付いた不足していた観点を反映させるため、ページレイアウトを見直し、システムの投影に関するテキストを追加して再構成した経験を述べている。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "Project Management Trends [2027 edition]",
-      "url": "https://rebelsguidetopm.com/project-management-trends/",
-      "publishedAt": "2026-12-19T15:28:02.000Z",
-      "excerpt": "There’s no denying that project management today looks different to how it did even 5 years ago. Project management trends shape our profession. We see technology evolving, new tools, consolidation, innovation and more. Trends come and go, or they stay with us and evolve into new ways of working that stick around and become “the way we do things around here.” Change is inevitable – we all know that. So what are the emerging trends in project management that are going to shape how you do your job in the future? And how can you benefit from them? Well, I have the answers for you. Read on! How pr",
-      "titleJa": "プロジェクトマネジメントの2027年トレンド",
-      "summaryJa": "プロジェクトマネジメントは過去5年で大きく変化し、今後も技術革新やツールの進化により新しい働き方へと進化していくと予想される。本記事では、業界を形作る新しいトレンドと、それらがプロフェッショナルにもたらすメリットについて解説しており、読者が今後の変化に対応するための洞察を提供している。"
-    },
-    {
-      "category": "PjM",
-      "sourceName": "Rebel's Guide to Project Management",
-      "title": "What Jobs Can You Get with the Google Digital Marketing Certificate?",
-      "url": "https://rebelsguidetopm.com/google-digital-marketing-certificate-jobs/",
-      "publishedAt": "2026-12-19T14:37:34.000Z",
-      "excerpt": "The Google Digital Marketing certificate is one of the most popular of the Google Professional Certifications out there. I took the course in 2024 and earned the certificate. The TL;DR: Yes, you can get an entry-level job with a digital marketing certificate, but it will definitely help to have some experience in the field as well. Employers expect it. While I’m not a full-time digital marketer, I run a blog and manage my own online presence as an author so I know the value of this certificate firsthand. So outside of my project management day job I do have a reason to brush up on digital mark",
-      "titleJa": "Googleデジタルマーケティング認定資格で取得できる職種",
-      "summaryJa": "Googleのデジタルマーケティング認定資格は入門レベルの職業取得に有効だが、採用企業は実務経験も重視する傾向がある。著者が2024年に資格を取得した経験から、ブログ運営やオンラインでのプレゼンス管理において本資格の価値を実証している。"
     },
     {
       "category": "QA",
@@ -260,16 +280,6 @@
       "excerpt": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered. And they feel like they",
       "titleJa": "プロダクトディスカバリーの3つの起点：ソリューション、ニーズ、アウトカム",
       "summaryJa": "多くのチームは何から始めるべきか分からず、ステークホルダーから指示されるままになっています。ディスカバリーの習慣がないよりはあった方が良いですが、本来はチームが自律的に判断し、ソリューション・ニーズ・アウトカムのいずれかを起点にディスカバリーを推進することが重要です。"
-    },
-    {
-      "category": "QA",
-      "sourceName": "TestGuild",
-      "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
-      "url": "https://testguild.com/podcast/a616-dan/",
-      "publishedAt": "2026-12-15T19:21:32.000Z",
-      "excerpt": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
-      "titleJa": "Playwright MCPとAIテスティングエージェント：ツールは実行手段に過ぎない",
-      "summaryJa": "Playwrightとai駆動型テスティングエージェントの違いについて、Dan Belcherへのインタビューを通じて解説。AIテスティングツールにおいて、実際のテスト実行は単なる手段であり、戦略と判断が重要であることを強調しています。"
     },
     {
       "category": "PdM",
